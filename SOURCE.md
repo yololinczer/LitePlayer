@@ -4,7 +4,7 @@ LitePlayer is free software under the GNU General Public License,
 version 3 only ([`LICENSE`](LICENSE)). The complete corresponding source for
 each release is the repository at that release's tag:
 
-- repository: <https://github.com/lwin/LitePlayer>
+- repository: <https://github.com/yololinczer/LitePlayer>
 - release 0.6.0: tag `v0.6.0`, also downloadable as the tag's source
   archive from the release page.
 

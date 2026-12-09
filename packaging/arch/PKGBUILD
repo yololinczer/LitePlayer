@@ -1,4 +1,4 @@
-# Maintainer: lwin <https://github.com/lwin>
+# Maintainer: yololinczer <https://github.com/yololinczer>
 #
 # Builds the native Rust/Slint LitePlayer from the release tag. It installs
 # only the native application, never the legacy Python/PyQt one. It does not
@@ -9,7 +9,7 @@ pkgver=0.6.0
 pkgrel=1
 pkgdesc='Desktop music player for local libraries, written in Rust and Slint'
 arch=('x86_64')
-url='https://github.com/lwin/LitePlayer'
+url='https://github.com/yololinczer/LitePlayer'
 # LitePlayer is GPL-3.0-only. The binary statically includes Rust crates
 # (permissive licenses, see THIRD-PARTY-LICENSES.md) and OFL-1.1 fonts.
 license=('GPL-3.0-only' 'OFL-1.1')
