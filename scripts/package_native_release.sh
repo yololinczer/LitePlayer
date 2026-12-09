@@ -22,10 +22,10 @@ trap 'rm -rf -- "$stage"; if [[ -n $tmp_archive ]]; then rm -f -- "$tmp_archive"
 package="liteplayer-native-$(uname -m)"
 resources="$root/native/liteplayer-app/resources"
 install -Dm755 "$target_dir/release/liteplayer-app" "$stage/$package/bin/liteplayer"
-install -Dm644 "$resources/io.github.lwin.LitePlayer.desktop" \
-    "$stage/$package/share/applications/io.github.lwin.LitePlayer.desktop"
+install -Dm644 "$resources/io.github.yololinczer.LitePlayer.desktop" \
+    "$stage/$package/share/applications/io.github.yololinczer.LitePlayer.desktop"
 install -Dm644 "$resources/icons/play.svg" \
-    "$stage/$package/share/icons/hicolor/scalable/apps/io.github.lwin.LitePlayer.svg"
+    "$stage/$package/share/icons/hicolor/scalable/apps/io.github.yololinczer.LitePlayer.svg"
 install -Dm644 "$root/docs/release/native-install.md" "$stage/$package/README.md"
 for notice in LICENSE THIRD-PARTY-LICENSES.md SOURCE.md; do
     install -Dm644 "$root/$notice" "$stage/$package/$notice"
@@ -37,7 +37,7 @@ for font_license in OFL-SourceSerif4.txt OFL-NotoSans.txt README.md; do
     install -Dm644 "$resources/fonts/$font_license" "$stage/$package/licenses/fonts/$font_license"
 done
 if command -v desktop-file-validate >/dev/null; then
-    desktop-file-validate "$stage/$package/share/applications/io.github.lwin.LitePlayer.desktop"
+    desktop-file-validate "$stage/$package/share/applications/io.github.yololinczer.LitePlayer.desktop"
 fi
 env -u LD_LIBRARY_PATH -u LD_PRELOAD "$stage/$package/bin/liteplayer" --help >/dev/null
 env -u LD_LIBRARY_PATH -u LD_PRELOAD ldd "$stage/$package/bin/liteplayer" \

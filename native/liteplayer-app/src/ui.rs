@@ -67,7 +67,7 @@ slint::include_modules!();
 
 /// A launcher-visible startup failure, without constructing an application/audio owner.
 /// Wayland app_id / X11 WM_CLASS; matches the installed desktop entry and icon name.
-pub const APP_ID: &str = "io.github.lwin.LitePlayer";
+pub const APP_ID: &str = "io.github.yololinczer.LitePlayer";
 
 /// Album rows number tracks in the index column: "1.02" with a disc tag,
 /// plain "2" without; empty (the row position is shown) when untagged.

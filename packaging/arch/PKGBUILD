@@ -74,10 +74,10 @@ package() {
   root="$(_srcdir)"
   cd "$root"
   install -Dm755 native/target/release/liteplayer-app "$pkgdir/usr/bin/liteplayer"
-  install -Dm644 native/liteplayer-app/resources/io.github.lwin.LitePlayer.desktop \
-    "$pkgdir/usr/share/applications/io.github.lwin.LitePlayer.desktop"
+  install -Dm644 native/liteplayer-app/resources/io.github.yololinczer.LitePlayer.desktop \
+    "$pkgdir/usr/share/applications/io.github.yololinczer.LitePlayer.desktop"
   install -Dm644 native/liteplayer-app/resources/icons/play.svg \
-    "$pkgdir/usr/share/icons/hicolor/scalable/apps/io.github.lwin.LitePlayer.svg"
+    "$pkgdir/usr/share/icons/hicolor/scalable/apps/io.github.yololinczer.LitePlayer.svg"
   install -Dm644 README.md CHANGELOG.md SOURCE.md -t "$pkgdir/usr/share/doc/$pkgname/"
   install -Dm644 docs/release/native-install.md "$pkgdir/usr/share/doc/$pkgname/native-install.md"
 

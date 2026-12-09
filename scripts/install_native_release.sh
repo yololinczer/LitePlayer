@@ -25,7 +25,7 @@ if [[ -e $target || -L $target ]] && ! head -c 4 -- "$target" | cmp -s - <(print
         'Pass another ABSOLUTE_BIN_DIRECTORY or remove that file first.' >&2
     exit 1
 fi
-desktop=io.github.lwin.LitePlayer
+desktop=io.github.yololinczer.LitePlayer
 install -Dm644 "$package/share/applications/$desktop.desktop" "$data_dir/applications/$desktop.desktop"
 install -Dm644 "$package/share/icons/hicolor/scalable/apps/$desktop.svg" \
     "$data_dir/icons/hicolor/scalable/apps/$desktop.svg"

@@ -155,7 +155,7 @@ choices remain associated with the individual imported playlist entries.
 
 0.6 keeps the catalog directory and the local queue format of earlier
 native versions. Its launcher is now `liteplayer` with the desktop entry
-`io.github.lwin.LitePlayer`. If you installed 0.5 or earlier, remove the old
+`io.github.yololinczer.LitePlayer`. If you installed 0.5 or earlier, remove the old
 `liteplayer-app-0.2` launcher and `io.liteplayer.Native.v02` desktop entry and
 icon as shown under Uninstall (with those old names). Check a copy of a newly
 upgraded profile using
@@ -179,8 +179,8 @@ Quit LitePlayer and remove the installed files:
 data_dir=$HOME/.local/share
 case ${XDG_DATA_HOME:-} in /*) data_dir=$XDG_DATA_HOME ;; esac
 rm -- "$HOME/.local/bin/liteplayer" \
-  "$data_dir/applications/io.github.lwin.LitePlayer.desktop" \
-  "$data_dir/icons/hicolor/scalable/apps/io.github.lwin.LitePlayer.svg"
+  "$data_dir/applications/io.github.yololinczer.LitePlayer.desktop" \
+  "$data_dir/icons/hicolor/scalable/apps/io.github.yololinczer.LitePlayer.svg"
 ```
 
 The catalog, saved queue and original music stay on disk.

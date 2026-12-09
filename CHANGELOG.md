@@ -31,7 +31,7 @@ to 0.5 were internal. These notes summarize the 0.5 interface work and the
   - a Queue screen grouped by origin, with durations.
 - Fonts (Source Serif 4, Noto Sans) and icons are bundled.
 - The launcher is now `liteplayer` and the desktop/app ID is
-  `io.github.lwin.LitePlayer`, replacing `liteplayer-app-0.2` and
+  `io.github.yololinczer.LitePlayer`, replacing `liteplayer-app-0.2` and
   `io.liteplayer.Native.v02`.
 - FFmpeg compatibility is checked by ABI. LitePlayer accepts FFmpeg runtime
   libraries with the build's major version and an equal or newer
