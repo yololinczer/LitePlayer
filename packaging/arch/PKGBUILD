@@ -19,7 +19,7 @@ depends=(
   'pipewire'
   'fontconfig'
   'sqlite'
-  'gcc-libs'
+  'libgcc'
   'glibc'
   # Loaded at run time by the windowing backend (winit).
   'wayland'
