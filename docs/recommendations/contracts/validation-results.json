@@ -1,0 +1,52 @@
+{
+  "phase": "REC-CONTRACTS-0",
+  "contract_version": 1,
+  "date": "2026-10-26",
+  "timezone": "Asia/Almaty",
+  "verdict": "COMPLETE — DATA CONTRACTS FROZEN; NO PRODUCTION COLLECTION CERTIFICATION",
+  "pytest": {
+    "command": ".venv/bin/python -m pytest -q tests/test_rec_contract_events.py tests/test_rec_contract_history.py tests/test_canonical_foundation.py tests/test_mapping_foundation.py tests/test_provider_trust.py tests/test_provider_capabilities.py tests/test_search_provider_contracts.py tests/test_playback_observation.py tests/test_pipewire_server_loss.py tests/test_output_route.py",
+    "passed": 3936,
+    "failed": 0,
+    "elapsed_seconds": 12.69,
+    "contract_tests": 1579,
+    "existing_regression_cases": 2357,
+    "event_test_cases": 1515,
+    "history_test_cases": 64,
+    "truth_table_rows": 1440,
+    "generated_causal_sequences_inside_one_test": 1000,
+    "uuid_samples": 10000
+  },
+  "independent_review_retests": {
+    "round_1": "PASS",
+    "round_2": "PASS",
+    "round_3": "PASS",
+    "contract_tests": 1579
+  },
+  "ruff": {
+    "check": "PASS",
+    "format_check": "PASS",
+    "files": [
+      "core/recommendation_contracts.py",
+      "scripts/export_rec_contract_schemas.py",
+      "tests/test_rec_contract_events.py",
+      "tests/rec_contract_reference.py",
+      "tests/test_rec_contract_history.py"
+    ]
+  },
+  "sha256": {
+    "core/recommendation_contracts.py": "9af347de400bdf78d9f8d37283f1280c396329dca854c90e6e2ff6fcc0a9f781",
+    "scripts/export_rec_contract_schemas.py": "fff9c00b91a77ebe86c2a4c53309b9a3a528a9b152c57cd9f0ffd4e7bb862a4e",
+    "tests/test_rec_contract_events.py": "ad54fa217398afd04dcdb747933f6791a51c4afd3e4251d53dc8332018c8b04d",
+    "tests/rec_contract_reference.py": "af37e295d6e58ce63dd54776b8c30560fbee375728cd0f11cf7854290c284bfc",
+    "tests/test_rec_contract_history.py": "ee3f6cadda95fac3531b496f3f492a2605405d215744f7108f9b8e2dd4be47ed",
+    "docs/recommendations/contracts/schemas/contracts-v1.json": "c224dc0d59d72b6f4668f2a9159d4b8655f26178a59f5f613acd5e89b18473d6"
+  },
+  "limitations": [
+    "test-only semantic oracles",
+    "one replica-local fixture clock; production sync not implemented",
+    "no persistent store or collector",
+    "no production policy/erasure or recommendation behavior implemented",
+    "full application suite and Native build not run"
+  ]
+}

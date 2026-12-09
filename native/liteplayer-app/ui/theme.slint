@@ -1,0 +1,233 @@
+// LitePlayer design tokens. Every colour, size and spacing value used by the
+// interface comes from here; components never hard-code a palette.
+//
+// Both themes share one set of semantic names. Paper Light is the default;
+// Warm Dark is the additional theme (`dark: true`). Contrast of every text
+// pair is checked by the `design_tokens` test in src/ui.rs.
+
+// Bundled static faces (resources/fonts, OFL 1.1). The software renderer does
+// not synthesise bold or italic, so each weight/style used below is a file.
+import "../resources/fonts/SourceSerif4-Regular.ttf";
+import "../resources/fonts/SourceSerif4-It.ttf";
+import "../resources/fonts/SourceSerif4-Semibold.ttf";
+import "../resources/fonts/NotoSans-Regular.ttf";
+import "../resources/fonts/NotoSans-Medium.ttf";
+import "../resources/fonts/NotoSans-SemiBold.ttf";
+
+export global Theme {
+    in-out property <bool> dark: false;
+
+    // Surfaces, lowest to highest. Warm paper / warm charcoal.
+    out property <color> background: dark ? #111310 : #f5f2ed;     // window canvas
+    out property <color> surface: dark ? #1b1e19 : #fbf9f5;        // sidebar, transport bar
+    out property <color> surface-raised: dark ? #252921 : #fffdf9; // fields, cards, dialogs
+    out property <color> surface-hover: dark ? #30352c : #ece8e0;
+    out property <color> surface-pressed: dark ? #393f34 : #e2ddd3;
+    out property <color> placeholder: dark ? #2a2e26 : #e8e3d9;    // empty artwork
+    out property <color> scrim: dark ? #050604c7 : #28271f59;
+    out property <color> shadow: dark ? #00000073 : #28271f2e;     // dialog drop shadow
+
+    // Lines.
+    out property <color> border: dark ? #353a31 : #e2ddd3;
+    out property <color> border-strong: dark ? #4a5044 : #c9c3b6;
+
+    // Text. Every text colour stays >= 4.5:1 on all surfaces, hover and marked.
+    out property <color> text: dark ? #eeeae0 : #28271f;
+    out property <color> text-secondary: dark ? #c0c3b6 : #4f5347;
+    out property <color> text-muted: dark ? #adb2a5 : #576052;
+    out property <color> text-disabled: dark ? #646a5d : #a9a59b;
+
+    // The single accent: olive, used sparingly. `accent` fills, bars and
+    // icons (>= 3:1); `accent-text` is the accent as text (>= 4.5:1).
+    out property <color> accent: dark ? #adbc84 : #647445;
+    out property <color> accent-hover: dark ? #bdca97 : #53623b;
+    out property <color> accent-text: dark ? #adbc84 : #53623b;
+    out property <color> on-accent: dark ? #161a10 : #fbf9f5;
+    out property <color> accent-muted: dark ? #adbc8429 : #6474451f;
+    // Keyboard focus is neutral ink, never the accent, so focus, selection
+    // and the playing track never read as the same thing.
+    out property <color> focus: dark ? #d8d4c8 : #5a5c51;
+
+    // Semantic states.
+    out property <color> danger: dark ? #ec9483 : #a3372b;
+    out property <color> danger-muted: dark ? #ec948324 : #a3372b17;
+    out property <color> warning: dark ? #dcbc6a : #765800;
+    out property <color> warning-muted: dark ? #dcbc6a24 : #76580017;
+
+    // List row states. One shared system for every music list (rows.slint);
+    // each state owns a channel so combinations never collide:
+    //   hover     – neutral overlay, stacked on top of any fill
+    //   selected  – stronger neutral fill (the cursor row)
+    //   focused   – neutral focus ring, only while navigating by keyboard
+    //   marked    – accent tint + check (multi-selection)
+    //   playing   – level icon + accent-text title, no fill
+    //   paused    – the current track with a pause glyph instead of levels
+    //   next      – hollow ring (the occurrence after the current one)
+    //   offline   – muted title + "Offline" label, never colour alone
+    // Playing and paused reuse `accent` / `accent-text`: the glyph, not a
+    // second olive, tells them apart.
+    out property <color> row-hover: dark ? #ffffff09 : #28271f0a;
+    out property <color> row-selected: dark ? #ffffff17 : #28271f1a;
+    out property <color> row-marked: accent-muted;
+    out property <color> next: dark ? #8c9a68 : #6e7c52;
+
+    // Artwork placeholders. Six quiet tones per theme, chosen per album by
+    // a stable hash of its name (Rust: artwork::placeholder_tone); the
+    // monogram is drawn in `cover-ink`. Index -1 (no usable name) is the
+    // neutral `placeholder`. Tones stay near the surface lightness so a
+    // grid without artwork reads as typeset, not as missing images.
+    out property <color> cover-ink: text-secondary;
+    public pure function cover-tone(index: int) -> color {
+        if index == 0 { return dark ? #2c3125 : #e4e5d4; } // olive
+        if index == 1 { return dark ? #352b25 : #ecdfd5; } // clay
+        if index == 2 { return dark ? #252c31 : #dde2e3; } // slate
+        if index == 3 { return dark ? #33301f : #ede4cc; } // ochre
+        if index == 4 { return dark ? #322a2f : #e7dde0; } // heather
+        if index == 5 { return dark ? #232f2a : #d9e3dc; } // sage
+        return placeholder;
+    }
+
+    // Quiet cover-derived field (Now Playing's artwork mat only):
+    // at most `quiet-field-strength` of a colour over the canvas, so any
+    // text token keeps its contrast whatever the artwork's colour is.
+    out property <float> quiet-field-strength: 0.10;
+    public pure function quiet-field(tone: color) -> color {
+        return background.mix(tone, 1 - quiet-field-strength);
+    }
+}
+
+// Type scale. Two roles: serif for content (headings, titles, album names),
+// sans for the interface. Weight and colour carry the hierarchy as much as
+// size does; bold (700) is not part of the scale. Serif sizes are one step
+// larger than sans because Source Serif 4 has a smaller x-height.
+export global Type {
+    out property <string> serif: "Source Serif 4";
+    out property <string> sans: "Noto Sans";
+    out property <length> spread: 44px;     // album title in the spread
+    out property <length> spread-compact: 32px;
+    // Now Playing title: the largest text on the screen, stepped down by
+    // length (Size.now-title-long / -longer characters) and always wrapped,
+    // never elided. `now-narrow` is the compact-window scale.
+    out property <length> now: 52px;
+    out property <length> now-long: 40px;
+    out property <length> now-longer: 32px;
+    out property <length> now-narrow: 40px;
+    out property <length> now-narrow-long: 32px;
+    out property <length> now-narrow-longer: 26px;
+    out property <length> now-artist: 18px; // sans, secondary colour
+    out property <length> now-album: 18px;  // serif italic
+    out property <length> display: 30px;    // page headings
+    out property <length> heading: 20px;    // dialog titles
+    out property <length> title: 16px;      // track and card titles
+    out property <length> album: 14px;      // album names (serif italic)
+    out property <length> card: 18px;       // album titles under grid covers
+    out property <length> body: 14px;       // default reading text, fields
+    out property <length> control: 13px;    // button and navigation labels
+    out property <length> secondary: 13px;  // artist, supporting metadata
+    out property <length> caption: 12px;    // counts, durations, column labels
+    out property <length> label: 11px;      // uppercase section labels
+
+    out property <int> regular: 400;
+    out property <int> medium: 500;
+    out property <int> semibold: 600;
+
+    out property <length> display-tracking: -0.4px;
+    out property <length> label-tracking: 0.8px;
+}
+
+// 4 px spacing grid.
+export global Space {
+    out property <length> xxs: 2px;
+    out property <length> xs: 4px;
+    out property <length> sm: 8px;
+    out property <length> md: 12px;
+    out property <length> lg: 16px;
+    out property <length> xl: 24px;
+    out property <length> xxl: 32px;
+}
+
+export global Radius {
+    out property <length> sm: 4px;
+    out property <length> md: 6px;
+    out property <length> lg: 10px;
+    out property <length> xl: 14px;
+}
+
+export global Stroke {
+    out property <length> hairline: 1px;
+    out property <length> focus: 2px;
+}
+
+// Control and component sizes. Row heights and card pitches are geometry the
+// Rust side and qualification tooling rely on; change them together.
+export global Size {
+    out property <length> control-sm: 28px;
+    out property <length> control: 32px;
+    out property <length> control-lg: 40px;
+    out property <length> nav-item: 38px;
+    out property <length> icon-sm: 16px;
+    out property <length> icon: 18px;
+    out property <length> icon-lg: 20px;
+    out property <length> row: 56px;
+    out property <length> row-dense: 40px;
+    out property <length> row-album: 44px;  // one-line album tracklist
+    out property <length> queue-row: 62px;
+    // Origin header inside the first row of a queue group; queue geometry
+    // (queue-row-center) adds one per header above the row.
+    out property <length> queue-group: 34px;
+    out property <length> queue-max: 960px; // queue screen list measure
+    out property <length> sidebar: 184px;
+    out property <length> sidebar-compact: 56px;
+    out property <length> transport: 83px;
+    // Playback position bar in the transport: never narrower than this, so
+    // a long title or artist line elides instead of squeezing seeking away.
+    out property <length> seek-min: 200px;
+
+    // Artwork display sizes. Lists, transport and the album grid are served
+    // by the small decode tier (256 px), the album header and Now Playing by
+    // the large tier (768 px);
+    // see src/artwork.rs.
+    out property <length> cover-transport: 42px;
+    out property <length> cover-list: 48px;
+    out property <length> cover-header: 84px;
+    out property <length> cover-card: 118px;
+    out property <length> cover-next: 56px;
+
+    // Album grid (Library). Columns are as many as fit at `grid-column`
+    // (`grid-column-wide` on very wide windows); the cover is the full
+    // column width, so a small library fills the page with artwork rather
+    // than gaps. The caption block holds one title and one detail line.
+    out property <length> grid-column: 184px;
+    out property <length> grid-column-wide: 230px;
+    out property <length> grid-wide-from: 1800px;
+    out property <length> grid-gap: 20px;
+    out property <length> grid-row-gap: 28px;
+    out property <length> grid-caption: 50px;
+
+    // Album spread: the cover column takes `spread-cover-share` of the
+    // content width up to `spread-cover-max`; compact windows put a
+    // `album-cover-compact` cover beside the title instead.
+    out property <float> spread-cover-share: 0.34;
+    out property <length> spread-cover-max: 440px;
+    out property <length> album-cover-compact: 184px;
+
+    // Now Playing spread: artwork | text column, centred as one group.
+    // The cover takes `now-cover-share` of the screen width, within
+    // `now-cover-min`..`now-cover-max` (the large tier is 768 px, so the
+    // maximum stays sharp at 1x) and the screen height. It sits on a mat
+    // (`now-mat` padding, quiet cover tone) that is the same size with or
+    // without artwork. Below `now-stack-below` of screen width the text
+    // moves under the cover instead of shrinking beside it.
+    out property <float> now-cover-share: 0.44;
+    out property <length> now-cover-min: 200px;
+    out property <length> now-cover-max: 560px;
+    out property <length> now-mat: 28px;
+    out property <length> now-mat-compact: 18px;
+    out property <length> now-gap: 56px;
+    out property <length> now-gap-compact: 36px;
+    out property <length> now-text-min: 300px;
+    out property <length> now-text-max: 520px;
+    out property <length> now-stack-below: 720px;
+    out property <int> now-title-long: 28;    // characters
+    out property <int> now-title-longer: 60;
+}

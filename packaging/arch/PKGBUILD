@@ -1,0 +1,90 @@
+# Maintainer: lwin <https://github.com/lwin>
+#
+# Builds the native Rust/Slint LitePlayer from the release tag. It installs
+# only the native application, never the legacy Python/PyQt one. It does not
+# touch user profiles (~/.local/share/liteplayer-0.2) or audio settings.
+
+pkgname=liteplayer
+pkgver=0.6.0
+pkgrel=1
+pkgdesc='Desktop music player for local libraries, written in Rust and Slint'
+arch=('x86_64')
+url='https://github.com/lwin/LitePlayer'
+# LitePlayer is GPL-3.0-only. The binary statically includes Rust crates
+# (permissive licenses, see THIRD-PARTY-LICENSES.md) and OFL-1.1 fonts.
+license=('GPL-3.0-only' 'OFL-1.1')
+# LitePlayer checks the FFmpeg ABI by major version: rebuild on FFmpeg 10.
+depends=(
+  'ffmpeg>=2:9' 'ffmpeg<2:10'
+  'pipewire'
+  'fontconfig'
+  'sqlite'
+  'gcc-libs'
+  'glibc'
+  # Loaded at run time by the windowing backend (winit).
+  'wayland'
+  'libxkbcommon'
+  'libxkbcommon-x11'
+  'libx11'
+  'libxcursor'
+  'libxi'
+  'hicolor-icon-theme'
+)
+makedepends=('cargo' 'clang' 'pkgconf' 'python')
+optdepends=(
+  'zenity: graphical music folder chooser'
+  'yt-dlp: YouTube search, playback and downloads'
+)
+# makepkg's C LTO turns ring's C/asm objects into bitcode the final link
+# cannot resolve (undefined ring_core_* symbols).
+options=('!lto')
+source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
+# Fill in with `updpkgsums` once the v0.6.0 tag is published.
+sha256sums=('SKIP')
+
+_srcdir() {
+  printf '%s\n' "$srcdir/LitePlayer-$pkgver"
+}
+
+prepare() {
+  cd "$(_srcdir)/native"
+  export CARGO_HOME="$srcdir/cargo-home"
+  cargo fetch --locked --target "$(rustc -vV | sed -n 's/^host: //p')"
+}
+
+build() {
+  cd "$(_srcdir)/native"
+  export CARGO_HOME="$srcdir/cargo-home"
+  export CARGO_TARGET_DIR=target
+  # native/.cargo/config.toml sets BINDGEN_EXTRA_CLANG_ARGS for FFmpeg 9.1;
+  # it applies because cargo runs inside native/.
+  SLINT_STYLE=fluent cargo build --frozen --release -p liteplayer-app
+}
+
+check() {
+  cd "$(_srcdir)/native"
+  export CARGO_HOME="$srcdir/cargo-home"
+  export CARGO_TARGET_DIR=target
+  "target/release/liteplayer-app" --version
+  cargo test --frozen -p liteplayer-ffmpeg --lib version
+}
+
+package() {
+  local root
+  root="$(_srcdir)"
+  cd "$root"
+  install -Dm755 native/target/release/liteplayer-app "$pkgdir/usr/bin/liteplayer"
+  install -Dm644 native/liteplayer-app/resources/io.github.lwin.LitePlayer.desktop \
+    "$pkgdir/usr/share/applications/io.github.lwin.LitePlayer.desktop"
+  install -Dm644 native/liteplayer-app/resources/icons/play.svg \
+    "$pkgdir/usr/share/icons/hicolor/scalable/apps/io.github.lwin.LitePlayer.svg"
+  install -Dm644 README.md CHANGELOG.md SOURCE.md -t "$pkgdir/usr/share/doc/$pkgname/"
+  install -Dm644 docs/release/native-install.md "$pkgdir/usr/share/doc/$pkgname/native-install.md"
+
+  local licenses="$pkgdir/usr/share/licenses/$pkgname"
+  install -Dm644 LICENSE THIRD-PARTY-LICENSES.md -t "$licenses/"
+  install -Dm644 native/liteplayer-app/resources/fonts/OFL-SourceSerif4.txt \
+    native/liteplayer-app/resources/fonts/OFL-NotoSans.txt -t "$licenses/fonts/"
+  CARGO_HOME="$srcdir/cargo-home" python3 scripts/collect_native_licenses.py \
+    "$root/native/Cargo.toml" "$licenses/dependencies"
+}

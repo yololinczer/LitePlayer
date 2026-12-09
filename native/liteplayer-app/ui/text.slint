@@ -1,0 +1,74 @@
+// Text styles: one component per step of the type scale.
+// Content (headings, titles, album names) is serif; everything else inherits
+// the window's sans default. Track titles stay at regular weight so long
+// lists scan calmly; the playing track is marked by colour, not weight.
+import { Theme, Type } from "theme.slint";
+
+// Page headings ("Tracks", album title).
+export component DisplayText inherits Text {
+    font-family: Type.serif;
+    font-size: Type.display;
+    font-weight: Type.regular;
+    letter-spacing: Type.display-tracking;
+    color: Theme.text;
+    overflow: elide;
+}
+
+// Dialog titles, the app name.
+export component HeadingText inherits Text {
+    font-family: Type.serif;
+    font-size: Type.heading;
+    font-weight: Type.semibold;
+    color: Theme.text;
+    overflow: elide;
+}
+
+// Track and card titles.
+export component TitleText inherits Text {
+    font-family: Type.serif;
+    font-size: Type.title;
+    font-weight: Type.regular;
+    color: Theme.text;
+    overflow: elide;
+}
+
+// Album names: serif italic, secondary colour.
+export component AlbumText inherits Text {
+    font-family: Type.serif;
+    font-italic: true;
+    font-size: Type.album;
+    font-weight: Type.regular;
+    color: Theme.text-secondary;
+    overflow: elide;
+}
+
+// Default reading text.
+export component BodyText inherits Text {
+    font-size: Type.body;
+    font-weight: Type.regular;
+    color: Theme.text;
+}
+
+// Artist names and supporting metadata.
+export component SecondaryText inherits Text {
+    font-size: Type.secondary;
+    font-weight: Type.regular;
+    color: Theme.text-secondary;
+    overflow: elide;
+}
+
+// Counts, durations, column labels, status.
+export component CaptionText inherits Text {
+    font-size: Type.caption;
+    font-weight: Type.regular;
+    color: Theme.text-muted;
+    overflow: elide;
+}
+
+// Uppercase section labels ("LIBRARY").
+export component LabelText inherits Text {
+    font-size: Type.label;
+    font-weight: Type.semibold;
+    letter-spacing: Type.label-tracking;
+    color: Theme.text-muted;
+}

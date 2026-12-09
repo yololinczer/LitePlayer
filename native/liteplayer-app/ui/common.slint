@@ -1,0 +1,117 @@
+// Shared surfaces: artwork, dividers, inline status banners.
+import { Theme, Type, Space, Radius, Stroke, Size } from "theme.slint";
+import { Icons } from "icons.slint";
+import { BodyText } from "text.slint";
+import { IconButton } from "buttons.slint";
+
+// Placeholder identity for artwork that is missing. Rust implements both
+// (src/artwork.rs: placeholder_monogram / placeholder_tone) so the same
+// name always gives the same letter and tone; without handlers (tests,
+// startup error window) every placeholder is the neutral icon.
+export global CoverArt {
+    pure callback monogram(string) -> string;
+    pure callback tone(string) -> int;
+}
+
+// Album artwork. With no picture it is typeset, not "broken": a tone from
+// the album name and its serif-italic initial. No usable name (empty,
+// punctuation only) gives the neutral placeholder with an icon. The picture
+// keeps the tone underneath, so a loading cover never flashes.
+export component Cover inherits Rectangle {
+    in property <image> icon: Icons.albums;
+    in property <image> picture;
+    // Album (or collection) name; the placeholder key. Leave empty for
+    // entities that are not albums: they keep the neutral icon.
+    in property <string> name;
+    // `contain` shows a non-square cover whole on its tone (Now Playing);
+    // tiles and rows crop to the square.
+    in property <ImageFit> fit: cover;
+    property <bool> has-picture: root.picture.width > 0;
+    property <string> letter: root.name == "" ? "" : CoverArt.monogram(root.name);
+    background: root.letter == "" ? Theme.placeholder : Theme.cover-tone(CoverArt.tone(root.name));
+    border-radius: Radius.md;
+    clip: true;
+    Image {
+        source: root.picture;
+        visible: root.has-picture;
+        width: parent.width;
+        height: parent.height;
+        image-fit: root.fit;
+        accessible-role: none;
+    }
+    Text {
+        visible: !root.has-picture && root.letter != "";
+        text: root.letter;
+        font-family: Type.serif;
+        font-italic: true;
+        font-weight: Type.regular;
+        // Optical size: about two fifths of the cover, never below caption
+        // size; capped so a large grid tile stays a cover, not a poster.
+        font-size: max(Type.caption, min(96px, min(parent.width, parent.height) * 0.4));
+        color: Theme.cover-ink;
+        width: parent.width;
+        height: parent.height;
+        horizontal-alignment: center;
+        vertical-alignment: center;
+        accessible-role: none;
+    }
+    Image {
+        source: root.icon;
+        colorize: Theme.text-muted;
+        visible: !root.has-picture && root.letter == "";
+        width: min(36px, parent.width / 2);
+        height: self.width;
+        x: (parent.width - self.width) / 2;
+        y: (parent.height - self.height) / 2;
+        accessible-role: none;
+    }
+}
+
+export component Divider inherits Rectangle {
+    height: Stroke.hairline;
+    background: Theme.border;
+}
+
+export component VerticalDivider inherits Rectangle {
+    width: Stroke.hairline;
+    background: Theme.border;
+}
+
+// Inline message with an icon and a dismiss button.
+export enum BannerKind { danger, warning }
+export component Banner inherits Rectangle {
+    in property <string> text;
+    in property <BannerKind> kind: BannerKind.danger;
+    callback dismiss();
+    property <color> tone: root.kind == BannerKind.danger ? Theme.danger : Theme.warning;
+    min-height: Size.control-lg;
+    border-radius: Radius.md;
+    background: root.kind == BannerKind.danger ? Theme.danger-muted : Theme.warning-muted;
+    HorizontalLayout {
+        padding-left: Space.md;
+        padding-right: Space.xs;
+        padding-top: Space.xs;
+        padding-bottom: Space.xs;
+        spacing: Space.sm;
+        Image {
+            source: Icons.alert;
+            colorize: root.tone;
+            width: Size.icon;
+            image-fit: contain;
+            accessible-role: none;
+        }
+        BodyText {
+            text: root.text;
+            color: root.tone;
+            wrap: word-wrap;
+            vertical-alignment: center;
+            horizontal-stretch: 1;
+        }
+        IconButton {
+            icon: Icons.close;
+            label: "Dismiss message";
+            icon-size: Size.icon-sm;
+            clicked => { root.dismiss(); }
+        }
+    }
+}

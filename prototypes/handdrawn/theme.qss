@@ -1,0 +1,40 @@
+QWidget { background: transparent; color: @text; font-size: 13px; }
+QFrame#sidebar { background: @deep; }
+QFrame#player { background: @surface; }
+QFrame#drawer { background: @elevated; }
+QLabel { background: transparent; }
+QLabel#muted { color: @muted; }
+QLabel#secondary { color: @secondary; }
+QPushButton { color: @ink; background: transparent; border: none; border-radius: 6px; padding: 6px; }
+QPushButton:hover { background: @elevated; }
+QPushButton:pressed { background: @selected; }
+QPushButton:checked { color: @ink; }
+QPushButton:disabled { color: @muted; }
+QComboBox { background: @elevated; border: 1px solid @border; border-radius: 6px; padding: 5px 8px; }
+QComboBox:focus { border-color: @focus; }
+QComboBox QAbstractItemView { background: @elevated; selection-background-color: @selected; }
+QCheckBox { spacing: 8px; background: transparent; color: @text; }
+QCheckBox:focus { color: @focus; }
+QListView { border: none; background: @base; outline: none; }
+QScrollBar:vertical { width: 8px; background: @base; }
+QScrollBar::handle:vertical { background: @border; border-radius: 4px; min-height: 24px; }
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; }
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical { background: transparent; }
+QSlider::groove:horizontal { height: 3px; background: transparent; }
+QSlider::handle:horizontal { width: 14px; margin: -6px 0; background: transparent; }
+QFrame#player QWidget { background: transparent; }
+QFrame#drawer QWidget { background: transparent; }
+
+QLabel#wordmark { font-size: 22px; font-weight: bold; }
+
+QWidget#demo { background: @base; }
+
+QPushButton#retry { background: @button_surface; color: @ink; }
+QPushButton#retry:hover { background: @elevated; }
+
+QLabel#queueCurrent { color: @ink; font-weight: bold; }
+
+QCheckBox::indicator:checked { background: @accent; border: 1px solid @ink; }
+QCheckBox::indicator:unchecked { background: @surface; border: 1px solid @border; }
+QComboBox { color: @text; }
+QComboBox:disabled { color: @muted; }

@@ -1,0 +1,24 @@
+[package]
+name = "liteplayer-python"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "Bounded command/snapshot Python bridge; no PCM or Python callbacks."
+
+[lib]
+name = "liteplayer_python"
+crate-type = ["cdylib", "rlib"]
+
+[features]
+diagnostics = ["liteplayer-runtime/diagnostics", "dep:liteplayer-pipewire"]
+
+[dependencies]
+liteplayer-pipewire = { path = "../liteplayer-pipewire", features = ["diagnostics"], optional = true }
+pyo3 = { version = "=0.27.2", features = ["abi3-py311"] }
+liteplayer-core = { path = "../liteplayer-core" }
+liteplayer-runtime = { path = "../liteplayer-runtime" }
+liteplayer-ffmpeg = { path = "../liteplayer-ffmpeg" }
+liteplayer-http = { path = "../liteplayer-http" }
+
+[lints]
+workspace = true

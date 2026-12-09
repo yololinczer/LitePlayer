@@ -1,0 +1,6 @@
+[env]
+# ffmpeg-sys-next 9.0.1 cannot bind the FFmpeg >= 9.1 hwcontext_cuda.h
+# (CUarray, CUDA_ARRAY3D_DESCRIPTOR). LitePlayer uses no CUDA API, so skip
+# that header through its include guard. An explicitly set environment
+# variable takes precedence and must then carry this define itself.
+BINDGEN_EXTRA_CLANG_ARGS = "-DAVUTIL_HWCONTEXT_CUDA_H"

@@ -1,0 +1,199 @@
+{
+  "provenance": "Synthetic sine/color; self-generated, no copyrighted media. CLI only at fixture creation, never during Cargo tests.",
+  "ffmpeg_cli": "8.1.3",
+  "generation_commands": [
+    [
+      "ffmpeg",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-f",
+      "lavfi",
+      "-i",
+      "sine=frequency=440:sample_rate=48000:duration=0.2",
+      "-ac",
+      "2",
+      "-c:a",
+      "aac",
+      "-profile:a",
+      "aac_low",
+      "-b:a",
+      "96k",
+      "-flags:a",
+      "+bitexact",
+      "-map_metadata",
+      "-1",
+      "-fflags",
+      "+bitexact",
+      "-y",
+      "native/liteplayer-ffmpeg/tests/fixtures/ae2.3/stereo.m4a"
+    ],
+    [
+      "ffmpeg",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-f",
+      "lavfi",
+      "-i",
+      "sine=frequency=660:sample_rate=48000:duration=0.2",
+      "-f",
+      "lavfi",
+      "-i",
+      "color=c=black:s=16x16:r=10:d=0.2",
+      "-map",
+      "0:a",
+      "-map",
+      "1:v",
+      "-ac",
+      "2",
+      "-c:a",
+      "aac",
+      "-profile:a",
+      "aac_low",
+      "-b:a",
+      "96k",
+      "-c:v",
+      "ffv1",
+      "-flags:a",
+      "+bitexact",
+      "-flags:v",
+      "+bitexact",
+      "-map_metadata",
+      "-1",
+      "-fflags",
+      "+bitexact",
+      "-y",
+      "native/liteplayer-ffmpeg/tests/fixtures/ae2.3/mixed.mkv"
+    ],
+    [
+      "ffmpeg",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-f",
+      "lavfi",
+      "-i",
+      "sine=frequency=220:sample_rate=48000:duration=0.1",
+      "-ac",
+      "2",
+      "-c:a",
+      "pcm_s16le",
+      "-map_metadata",
+      "-1",
+      "-fflags",
+      "+bitexact",
+      "-y",
+      "native/liteplayer-ffmpeg/tests/fixtures/ae2.3/unsupported.wav"
+    ]
+  ],
+  "corruption": "ffprobe locates encoded audio packet extents; fill each payload with 0xff while preserving MP4 metadata and extradata",
+  "packet_extent_probe": {
+    "packets": [
+      {
+        "size": "238",
+        "pos": "44",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "size": "292",
+        "pos": "282"
+      },
+      {
+        "size": "215",
+        "pos": "574"
+      },
+      {
+        "size": "233",
+        "pos": "789"
+      },
+      {
+        "size": "231",
+        "pos": "1022"
+      },
+      {
+        "size": "285",
+        "pos": "1253"
+      },
+      {
+        "size": "267",
+        "pos": "1538"
+      },
+      {
+        "size": "244",
+        "pos": "1805"
+      },
+      {
+        "size": "241",
+        "pos": "2049"
+      },
+      {
+        "size": "316",
+        "pos": "2290"
+      },
+      {
+        "size": "7",
+        "pos": "2606"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "corrupt.m4a",
+      "bytes": 3383,
+      "sha256": "329885ee51fa1dd0920144d749cafe77f26b6359d36d1e99f9528349c3adf230",
+      "container": "M4A/MP4",
+      "codec": "AAC-LC",
+      "profile": "LC",
+      "sample_rate": 48000,
+      "channels": 2,
+      "source_duration_seconds": 0.2
+    },
+    {
+      "path": "mixed.mkv",
+      "bytes": 3607,
+      "sha256": "04aeb1c5680fc930224b8caccdd5e0a09242cd88bdce1a23ed37324415bd57de",
+      "container": "Matroska",
+      "codec": "AAC-LC + FFV1",
+      "profile": "LC",
+      "sample_rate": 48000,
+      "channels": 2,
+      "source_duration_seconds": 0.2
+    },
+    {
+      "path": "stereo.m4a",
+      "bytes": 3383,
+      "sha256": "6b11f7a0d404cabb8c80d52ad03e85733598f291047d7819d1b9e15d201cd61a",
+      "container": "M4A/MP4",
+      "codec": "AAC-LC",
+      "profile": "LC",
+      "sample_rate": 48000,
+      "channels": 2,
+      "source_duration_seconds": 0.2
+    },
+    {
+      "path": "truncated.m4a",
+      "bytes": 80,
+      "sha256": "91e92fe2526a60082bb411a30a9b72f525802b0f674c51f47f3a833c6ab8eeaf",
+      "container": "M4A/MP4",
+      "codec": "AAC-LC",
+      "profile": "LC",
+      "sample_rate": 48000,
+      "channels": 2,
+      "source_duration_seconds": 0.2
+    },
+    {
+      "path": "unsupported.wav",
+      "bytes": 19244,
+      "sha256": "7ae4814733aee0a62d5a45ed1ca539a249fb9f12e7968f9edc4ad6c127915a30",
+      "container": "WAV",
+      "codec": "PCM S16LE",
+      "profile": null,
+      "sample_rate": 48000,
+      "channels": 2,
+      "source_duration_seconds": 0.1
+    }
+  ]
+}

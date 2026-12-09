@@ -1,0 +1,15 @@
+# Time and availability contract v1
+
+`EventTime` stores nullable `wall_time_utc`, signed-minute `utc_offset_at_event` (null when not supplied), `timestamp_semantics`, optional local monotonic nanoseconds, clock epoch, device sequence, confidence, uncertainty bound and original provider timestamp. UTC values have an explicit zero offset; never assume host timezone. Preserve the event-time offset across timezone/DST changes. Unknown event time requires `imported_unknown`, not import time pretending to be a play.
+
+Semantics include `event_time`, `play_started_at`, `play_ended_at`, `provider_reported_start`, `provider_reported_end`, `imported_unknown`. Unknown provider semantics must use a `provider:` namespace plus preserved original value and are ineligible for exact replay until a versioned normalizer defines them. Provider end-time scrobbles may yield a derived start interval using known duration/uncertainty, but original semantics and value remain untouched. Null time/duration never becomes an exact start. Aggregates such as last_played remain aggregate facts.
+
+Monotonic timestamps only compare inside `(device_id, clock_epoch_id)`. Reboot, process restart or counter reset creates a new epoch. A device sequence resolves local ordering where supplied; sparse imported records need not fabricate it. UUID order, merge order, wall time and source position do not prove command causality. Clock drift is representable through low confidence, uncertainty and incomparable order.
+
+## Availability is independent
+
+Envelope `known_at_utc` records origin availability, not universal knowledge. Every importing replica appends `IngestionReceipt(event_id, replica_id, known_at_utc, knowledge_revision)` atomically on first durable acceptance; exact duplicate imports do not advance first-known membership. Receipt revisions are strictly increasing durable local commit sequences and cannot be supplied/backdated by a provider. Capture the replica and high-water mark in a feature context at request time.
+
+Historical eligibility requires event occurred by T AND receipt membership at the declared high-water mark AND receipt time by the knowledge cutoff. A source-provided old timestamp cannot defeat this fence. Receipt timestamps are local evidence with clock limitations; the saved revision prevents a late merge with a skewed/backdated wall time from appearing in an earlier snapshot. A caller reconstructing an arbitrary T without a saved trustworthy availability boundary must mark that reconstruction uncertain/ineligible, not claim exact production replay. Cross-device synchronization transports facts and creates new local receipts; it never copies a foreign receipt as local availability.
+
+Clock confidence does not repair clocks. Overlapping uncertain intervals or concurrent playlist changes remain unresolved when order matters. A replay can conservatively exclude ambiguous facts. Presentation duration is measured separately from both wall and monotonic elapsed time, and never inferred by subtracting start/end wall timestamps.

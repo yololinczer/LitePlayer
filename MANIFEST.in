@@ -1,0 +1,33 @@
+include pyproject.toml README.md requirements.txt
+include main.py cache_manager.py
+recursive-include audio *.py
+recursive-include core *.py
+include core/fixtures/version_classifier.json
+recursive-include integrations *.py
+recursive-include services *.py
+recursive-include ui *.py
+recursive-include utils *.py
+recursive-include assets *.py *.qss *.png *.svg *.ico
+prune tests
+prune docs
+prune scripts
+prune .git
+prune .venv
+prune .syncedlyrics
+prune cache
+prune data
+prune logs
+prune .pytest_cache
+global-exclude __pycache__ *.py[cod] *.db *.sqlite* *.log .env* config.json .migrated portable.flag
+
+include docs/legacy/v1.0-rc1-checklist.md scripts/rc_smoke.py
+recursive-include docs/release *.md
+
+include native/Cargo.toml native/Cargo.lock
+recursive-include native/*/src *.rs *.c *.h
+include native/*/Cargo.toml native/*/build.rs
+recursive-exclude native */tests/*
+
+include assets/prepared-cre.profile
+
+recursive-include native/*/src *.rs *.c *.h

@@ -1,0 +1,1187 @@
+{
+  "schema_version": 1,
+  "verified_at": "2026-10-06",
+  "phase": "14.1",
+  "runtime_implemented": false,
+  "recommendation": "PHASE 14.1 NEEDS POLICY REVIEW BEFORE IMPLEMENTATION",
+  "sources": {
+    "terms": {
+      "title": "Developer Terms",
+      "source_url": "https://developer.spotify.com/terms",
+      "verified_at": "2026-10-06",
+      "facts_used": "Definitions II.7–15; IV.3 retention; V consent; Appendix A.5 deletion within five days."
+    },
+    "policy": {
+      "title": "Developer Policy",
+      "source_url": "https://developer.spotify.com/policy",
+      "verified_at": "2026-10-06",
+      "facts_used": "III.5 cross-service restriction; III.9 transfer exception; III.11/13/14 replacement, analysis, AI restrictions; II.4/5 attribution."
+    },
+    "branding": {
+      "title": "Design & Branding Guidelines",
+      "source_url": "https://developer.spotify.com/documentation/design",
+      "verified_at": "2026-10-06",
+      "facts_used": "Original artwork, no crops/overlays/blur; 4/8px corners; logo/link; separate Spotify shelves. Partner guidance is not an exception to Policy."
+    },
+    "auth": {
+      "title": "Authorization",
+      "source_url": "https://developer.spotify.com/documentation/web-api/concepts/authorization",
+      "verified_at": "2026-10-06",
+      "facts_used": "Public desktop application selects authorization code with PKCE; client credentials cannot read user library."
+    },
+    "pkce": {
+      "title": "Authorization Code with PKCE",
+      "source_url": "https://developer.spotify.com/documentation/web-api/tutorials/code-pkce-flow",
+      "verified_at": "2026-10-06",
+      "facts_used": "Public client_id, S256, verifier 43–128 characters; state recommended; code/token request parameters."
+    },
+    "redirect": {
+      "title": "Redirect URIs",
+      "source_url": "https://developer.spotify.com/documentation/web-api/concepts/redirect_uri",
+      "verified_at": "2026-10-06",
+      "facts_used": "HTTPS except HTTP loopback IP literals; localhost forbidden; dynamic loopback port registration without port."
+    },
+    "refresh": {
+      "title": "Refreshing tokens",
+      "source_url": "https://developer.spotify.com/documentation/web-api/tutorials/refreshing-tokens",
+      "verified_at": "2026-10-06",
+      "facts_used": "Access token one hour/expires_in; refresh token six months, refresh does not extend it; optional rotated refresh token; invalid_grant requires authorization."
+    },
+    "me": {
+      "title": "Get Current User's Profile",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/get-current-users-profile",
+      "verified_at": "2026-10-06",
+      "facts_used": "account_id immutable account linking; id not suitable; nullable display_name; gated deprecated country/email; minimum identity-only scope ambiguous."
+    },
+    "track": {
+      "title": "Get Track",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/get-track",
+      "verified_at": "2026-10-06",
+      "facts_used": "Track fields, optional external_ids.isrc, duration_ms, market/relink restrictions; no raw audio URL contract."
+    },
+    "search": {
+      "title": "Search for Item",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/search",
+      "verified_at": "2026-10-06",
+      "facts_used": "q/type, field filters including isrc; OAuth without endpoint-specific scopes in schema; default 5/max 10, offset max 1000."
+    },
+    "saved": {
+      "title": "Get User's Saved Tracks",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/get-users-saved-tracks",
+      "verified_at": "2026-10-06",
+      "facts_used": "GET /me/tracks is current; user-library-read; offset pages 20/50, items[].added_at and track."
+    },
+    "contains": {
+      "title": "Check User's Saved Items",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/check-library-contains",
+      "verified_at": "2026-10-06",
+      "facts_used": "GET /me/library/contains takes up to 40 URIs; boolean array; lists three scopes without clearly explaining per-type minimum."
+    },
+    "save": {
+      "title": "Save Items to Library",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/save-library-items",
+      "verified_at": "2026-10-06",
+      "facts_used": "PUT /me/library, 40 URIs, lists library/follow/playlist scopes; writes not planned."
+    },
+    "remove": {
+      "title": "Remove Items from Library",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/remove-library-items",
+      "verified_at": "2026-10-06",
+      "facts_used": "DELETE /me/library; current counterpart to deprecated type-specific delete endpoints."
+    },
+    "playlists": {
+      "title": "Get Current User's Playlists",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/get-a-list-of-current-users-playlists",
+      "verified_at": "2026-10-06",
+      "facts_used": "GET /me/playlists; user account collection, offset pages; playlist image URLs expire within a day."
+    },
+    "playlist": {
+      "title": "Get Playlist",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/get-playlist",
+      "verified_at": "2026-10-06",
+      "facts_used": "Playlist metadata/snapshot; contents not generally available for arbitrary public playlists."
+    },
+    "items": {
+      "title": "Get Playlist Items",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/get-playlists-items",
+      "verified_at": "2026-10-06",
+      "facts_used": "GET /playlists/{playlist_id}/items; owner/collaborator restriction, otherwise 403; nullable/mixed track/episode item."
+    },
+    "scopes": {
+      "title": "Scopes",
+      "source_url": "https://developer.spotify.com/documentation/web-api/concepts/scopes",
+      "verified_at": "2026-10-06",
+      "facts_used": "Library/private/collaborative/write scope meanings; descriptions may retain old endpoint names."
+    },
+    "feb": {
+      "title": "February 2026 Changelog",
+      "source_url": "https://developer.spotify.com/documentation/web-api/references/changes/february-2026",
+      "verified_at": "2026-10-06",
+      "facts_used": "Dev-mode endpoint/field changes, current library/items endpoints; batch and legacy APIs removed there, deprecated in schema."
+    },
+    "mar": {
+      "title": "March 2026 Changelog",
+      "source_url": "https://developer.spotify.com/documentation/web-api/references/changes/march-2026",
+      "verified_at": "2026-10-06",
+      "facts_used": "Reverted external_ids removal for track and album; ISRC not automatically lost."
+    },
+    "may": {
+      "title": "May 2026 Changelog",
+      "source_url": "https://developer.spotify.com/documentation/web-api/references/changes/may-2026",
+      "verified_at": "2026-10-06",
+      "facts_used": "Added public immutable account_id."
+    },
+    "jul": {
+      "title": "July 2026 Changelog",
+      "source_url": "https://developer.spotify.com/documentation/web-api/references/changes/july-2026",
+      "verified_at": "2026-10-06",
+      "facts_used": "25 apps per developer; dev quota shared per developer account; QUOTA_EXCEEDED reason on 429."
+    },
+    "rate": {
+      "title": "Rate Limits",
+      "source_url": "https://developer.spotify.com/documentation/web-api/concepts/rate-limits",
+      "verified_at": "2026-10-06",
+      "facts_used": "Rolling 30-second window; varying limits; Retry-After normally seconds; lazy loading and playlist snapshot_id."
+    },
+    "quota": {
+      "title": "Quota modes",
+      "source_url": "https://developer.spotify.com/documentation/web-api/concepts/quota-modes",
+      "verified_at": "2026-10-06",
+      "facts_used": "Premium owner, five allowlisted users; non-allowlisted API 403; separate quota buckets; extended-mode eligibility not guaranteed."
+    },
+    "revoke": {
+      "title": "Spotify on other apps",
+      "source_url": "https://support.spotify.com/article/spotify-on-other-apps/",
+      "verified_at": "2026-10-06",
+      "facts_used": "User revocation via account Apps page / Remove Access; local deletion is not server revocation."
+    },
+    "schema": {
+      "title": "Official Web API OpenAPI schema",
+      "source_url": "https://developer.spotify.com/reference/web-api/open-api-schema.yaml",
+      "verified_at": "2026-10-06",
+      "facts_used": "Machine-checked operation deprecation, security scope listings and parameter limits; not a live API certification."
+    },
+    "android_auth": {
+      "title": "Android Authorization",
+      "source_url": "https://developer.spotify.com/documentation/android/tutorials/authorization",
+      "verified_at": "2026-10-06",
+      "facts_used": "Android-specific WebView fallback exists; cannot claim universal Spotify ban on embedded auth. Desktop design nevertheless forbids WebView."
+    }
+  },
+  "oauth": {
+    "selected_flow": "authorization_code_pkce",
+    "public_client_id": true,
+    "client_secret_bundled": false,
+    "challenge_method": "S256",
+    "verifier_min": 43,
+    "verifier_max": 128,
+    "state_required_by_liteplayer": true,
+    "browser": "system",
+    "embedded_browser": false,
+    "embedded_browser_ban_basis": "LitePlayer security decision, not universal Spotify prohibition",
+    "registered_redirect": "http://127.0.0.1/callback",
+    "dynamic_loopback_port": true,
+    "localhost_allowed": false,
+    "custom_scheme_selected": false,
+    "initial_scopes": null,
+    "initial_scopes_status": "REVIEW_REQUIRED",
+    "account_only_candidate_scopes": [],
+    "account_link_field": "account_id",
+    "email_needed": false,
+    "scope_expansion": "incremental consent for implemented feature only",
+    "pkce_transaction_lifecycle": "single pending attempt; bounded timeout; invalidate on logout/close; state exact match before token exchange; never log callback query"
+  },
+  "api_base": "https://api.spotify.com/v1",
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/me",
+      "purpose": "get-current-users-profile",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/get-current-users-profile",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [
+        "user-read-private",
+        "user-read-email"
+      ],
+      "scope_interpretation": "minimum_unresolved",
+      "deprecated": false,
+      "status": "scope_review_required",
+      "phase": "14.2",
+      "implemented": false,
+      "pagination": {
+        "kind": "none"
+      },
+      "responses_listed": [
+        "200",
+        "401",
+        "403",
+        "429"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/tracks/{id}",
+      "purpose": "get-track",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/get-track",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [],
+      "scope_interpretation": "see_feature_scope_matrix",
+      "deprecated": false,
+      "status": "documented_not_implemented",
+      "phase": "later_read",
+      "implemented": false,
+      "pagination": {
+        "kind": "none"
+      },
+      "responses_listed": [
+        "200",
+        "401",
+        "403",
+        "429"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/tracks",
+      "purpose": "get-several-tracks",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/get-several-tracks",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [],
+      "scope_interpretation": "see_feature_scope_matrix",
+      "deprecated": true,
+      "status": "deprecated_do_not_implement",
+      "phase": "audit_only",
+      "implemented": false,
+      "pagination": {
+        "kind": "none"
+      },
+      "responses_listed": [
+        "200",
+        "401",
+        "403",
+        "429"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/search",
+      "purpose": "search",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/search",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [],
+      "scope_interpretation": "see_feature_scope_matrix",
+      "deprecated": false,
+      "status": "documented_not_implemented",
+      "phase": "later_read",
+      "implemented": false,
+      "pagination": {
+        "kind": "offset",
+        "default_limit": 5,
+        "max_limit": 10,
+        "chosen_min_limit": 1,
+        "offset_max": 1000,
+        "next_nullable": true
+      },
+      "responses_listed": [
+        "200",
+        "401",
+        "403",
+        "429"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/me/tracks",
+      "purpose": "get-users-saved-tracks",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/get-users-saved-tracks",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [
+        "user-library-read"
+      ],
+      "scope_interpretation": "see_feature_scope_matrix",
+      "deprecated": false,
+      "status": "documented_not_implemented",
+      "phase": "later_read",
+      "implemented": false,
+      "pagination": {
+        "kind": "offset",
+        "default_limit": 20,
+        "max_limit": 50,
+        "chosen_min_limit": 1,
+        "offset_max": null,
+        "next_nullable": true
+      },
+      "responses_listed": [
+        "200",
+        "401",
+        "403",
+        "429"
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/me/tracks",
+      "purpose": "save-tracks-user",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/save-tracks-user",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [
+        "user-library-modify"
+      ],
+      "scope_interpretation": "see_feature_scope_matrix",
+      "deprecated": true,
+      "status": "deprecated_do_not_implement",
+      "phase": "audit_only",
+      "implemented": false,
+      "pagination": {
+        "kind": "none"
+      },
+      "responses_listed": [
+        "200",
+        "401",
+        "403",
+        "429"
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/me/tracks",
+      "purpose": "remove-tracks-user",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/remove-tracks-user",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [
+        "user-library-modify"
+      ],
+      "scope_interpretation": "see_feature_scope_matrix",
+      "deprecated": true,
+      "status": "deprecated_do_not_implement",
+      "phase": "audit_only",
+      "implemented": false,
+      "pagination": {
+        "kind": "none"
+      },
+      "responses_listed": [
+        "200",
+        "401",
+        "403",
+        "429"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/me/tracks/contains",
+      "purpose": "check-users-saved-tracks",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/check-users-saved-tracks",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [
+        "user-library-read"
+      ],
+      "scope_interpretation": "see_feature_scope_matrix",
+      "deprecated": true,
+      "status": "deprecated_do_not_implement",
+      "phase": "audit_only",
+      "implemented": false,
+      "pagination": {
+        "kind": "none"
+      },
+      "responses_listed": [
+        "200",
+        "401",
+        "403",
+        "429"
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/me/library",
+      "purpose": "save-library-items",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/save-library-items",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [
+        "user-library-modify",
+        "user-follow-modify",
+        "playlist-modify-public"
+      ],
+      "scope_interpretation": "minimum_unresolved",
+      "deprecated": false,
+      "status": "scope_review_required",
+      "phase": "audit_only",
+      "implemented": false,
+      "pagination": {
+        "kind": "none"
+      },
+      "responses_listed": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429"
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/me/library",
+      "purpose": "remove-library-items",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/remove-library-items",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [
+        "user-library-modify",
+        "user-follow-modify",
+        "playlist-modify-public"
+      ],
+      "scope_interpretation": "minimum_unresolved",
+      "deprecated": false,
+      "status": "scope_review_required",
+      "phase": "audit_only",
+      "implemented": false,
+      "pagination": {
+        "kind": "none"
+      },
+      "responses_listed": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/me/library/contains",
+      "purpose": "check-library-contains",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/check-library-contains",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [
+        "user-library-read",
+        "user-follow-read",
+        "playlist-read-private"
+      ],
+      "scope_interpretation": "minimum_unresolved",
+      "deprecated": false,
+      "status": "scope_review_required",
+      "phase": "later_read",
+      "implemented": false,
+      "pagination": {
+        "kind": "none"
+      },
+      "responses_listed": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/me/playlists",
+      "purpose": "get-a-list-of-current-users-playlists",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/get-a-list-of-current-users-playlists",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [
+        "playlist-read-private"
+      ],
+      "scope_interpretation": "see_feature_scope_matrix",
+      "deprecated": false,
+      "status": "documented_not_implemented",
+      "phase": "later_read",
+      "implemented": false,
+      "pagination": {
+        "kind": "offset",
+        "default_limit": 20,
+        "max_limit": 50,
+        "chosen_min_limit": 1,
+        "offset_max": null,
+        "next_nullable": true
+      },
+      "responses_listed": [
+        "200",
+        "401",
+        "403",
+        "429"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/me/playlists",
+      "purpose": "create-playlist",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/create-playlist",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [
+        "playlist-modify-public",
+        "playlist-modify-private"
+      ],
+      "scope_interpretation": "see_feature_scope_matrix",
+      "deprecated": false,
+      "status": "documented_not_implemented",
+      "phase": "audit_only",
+      "implemented": false,
+      "pagination": {
+        "kind": "none"
+      },
+      "responses_listed": [
+        "201",
+        "401",
+        "403",
+        "429"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/users/{user_id}/playlists",
+      "purpose": "get-list-users-playlists",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/get-list-users-playlists",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [
+        "playlist-read-private",
+        "playlist-read-collaborative"
+      ],
+      "scope_interpretation": "see_feature_scope_matrix",
+      "deprecated": true,
+      "status": "deprecated_do_not_implement",
+      "phase": "audit_only",
+      "implemented": false,
+      "pagination": {
+        "kind": "offset",
+        "default_limit": 20,
+        "max_limit": 50,
+        "chosen_min_limit": 1,
+        "offset_max": null,
+        "next_nullable": true
+      },
+      "responses_listed": [
+        "200",
+        "401",
+        "403",
+        "429"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/users/{user_id}/playlists",
+      "purpose": "create-playlist-for-user",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/create-playlist-for-user",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [
+        "playlist-modify-public",
+        "playlist-modify-private"
+      ],
+      "scope_interpretation": "see_feature_scope_matrix",
+      "deprecated": true,
+      "status": "deprecated_do_not_implement",
+      "phase": "audit_only",
+      "implemented": false,
+      "pagination": {
+        "kind": "none"
+      },
+      "responses_listed": [
+        "201",
+        "401",
+        "403",
+        "429"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/playlists/{playlist_id}",
+      "purpose": "get-playlist",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/get-playlist",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [],
+      "scope_interpretation": "see_feature_scope_matrix",
+      "deprecated": false,
+      "status": "documented_not_implemented",
+      "phase": "later_read",
+      "implemented": false,
+      "pagination": {
+        "kind": "none"
+      },
+      "responses_listed": [
+        "200",
+        "401",
+        "403",
+        "429"
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/playlists/{playlist_id}",
+      "purpose": "change-playlist-details",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/change-playlist-details",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [
+        "playlist-modify-public",
+        "playlist-modify-private"
+      ],
+      "scope_interpretation": "see_feature_scope_matrix",
+      "deprecated": false,
+      "status": "documented_not_implemented",
+      "phase": "audit_only",
+      "implemented": false,
+      "pagination": {
+        "kind": "none"
+      },
+      "responses_listed": [
+        "200",
+        "401",
+        "403",
+        "429"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/playlists/{playlist_id}/items",
+      "purpose": "get-playlists-items",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/get-playlists-items",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [
+        "playlist-read-private"
+      ],
+      "scope_interpretation": "see_feature_scope_matrix",
+      "deprecated": false,
+      "status": "documented_not_implemented",
+      "phase": "later_read",
+      "implemented": false,
+      "pagination": {
+        "kind": "offset",
+        "default_limit": 20,
+        "max_limit": 50,
+        "chosen_min_limit": 1,
+        "offset_max": null,
+        "next_nullable": true
+      },
+      "responses_listed": [
+        "200",
+        "401",
+        "403",
+        "429"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/playlists/{playlist_id}/items",
+      "purpose": "add-items-to-playlist",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/add-items-to-playlist",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [
+        "playlist-modify-public",
+        "playlist-modify-private"
+      ],
+      "scope_interpretation": "see_feature_scope_matrix",
+      "deprecated": false,
+      "status": "documented_not_implemented",
+      "phase": "audit_only",
+      "implemented": false,
+      "pagination": {
+        "kind": "none"
+      },
+      "responses_listed": [
+        "201",
+        "401",
+        "403",
+        "429"
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/playlists/{playlist_id}/items",
+      "purpose": "reorder-or-replace-playlists-items",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/reorder-or-replace-playlists-items",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [
+        "playlist-modify-public",
+        "playlist-modify-private"
+      ],
+      "scope_interpretation": "see_feature_scope_matrix",
+      "deprecated": false,
+      "status": "documented_not_implemented",
+      "phase": "audit_only",
+      "implemented": false,
+      "pagination": {
+        "kind": "none"
+      },
+      "responses_listed": [
+        "200",
+        "401",
+        "403",
+        "429"
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/playlists/{playlist_id}/items",
+      "purpose": "remove-items-playlist",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/remove-items-playlist",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [
+        "playlist-modify-public",
+        "playlist-modify-private"
+      ],
+      "scope_interpretation": "see_feature_scope_matrix",
+      "deprecated": false,
+      "status": "documented_not_implemented",
+      "phase": "audit_only",
+      "implemented": false,
+      "pagination": {
+        "kind": "none"
+      },
+      "responses_listed": [
+        "200",
+        "401",
+        "403",
+        "429"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/playlists/{playlist_id}/tracks",
+      "purpose": "get-playlists-tracks",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/get-playlists-tracks",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [
+        "playlist-read-private"
+      ],
+      "scope_interpretation": "see_feature_scope_matrix",
+      "deprecated": true,
+      "status": "deprecated_do_not_implement",
+      "phase": "audit_only",
+      "implemented": false,
+      "pagination": {
+        "kind": "offset",
+        "default_limit": 20,
+        "max_limit": 50,
+        "chosen_min_limit": 1,
+        "offset_max": null,
+        "next_nullable": true
+      },
+      "responses_listed": [
+        "200",
+        "401",
+        "403",
+        "429"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/playlists/{playlist_id}/tracks",
+      "purpose": "add-tracks-to-playlist",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/add-tracks-to-playlist",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [
+        "playlist-modify-public",
+        "playlist-modify-private"
+      ],
+      "scope_interpretation": "see_feature_scope_matrix",
+      "deprecated": true,
+      "status": "deprecated_do_not_implement",
+      "phase": "audit_only",
+      "implemented": false,
+      "pagination": {
+        "kind": "none"
+      },
+      "responses_listed": [
+        "201",
+        "401",
+        "403",
+        "429"
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/playlists/{playlist_id}/tracks",
+      "purpose": "reorder-or-replace-playlists-tracks",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/reorder-or-replace-playlists-tracks",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [
+        "playlist-modify-public",
+        "playlist-modify-private"
+      ],
+      "scope_interpretation": "see_feature_scope_matrix",
+      "deprecated": true,
+      "status": "deprecated_do_not_implement",
+      "phase": "audit_only",
+      "implemented": false,
+      "pagination": {
+        "kind": "none"
+      },
+      "responses_listed": [
+        "200",
+        "401",
+        "403",
+        "429"
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/playlists/{playlist_id}/tracks",
+      "purpose": "remove-tracks-playlist",
+      "source_url": "https://developer.spotify.com/documentation/web-api/reference/remove-tracks-playlist",
+      "verified_at": "2026-10-06",
+      "scopes_listed": [
+        "playlist-modify-public",
+        "playlist-modify-private"
+      ],
+      "scope_interpretation": "see_feature_scope_matrix",
+      "deprecated": true,
+      "status": "deprecated_do_not_implement",
+      "phase": "audit_only",
+      "implemented": false,
+      "pagination": {
+        "kind": "none"
+      },
+      "responses_listed": [
+        "200",
+        "401",
+        "403",
+        "429"
+      ]
+    }
+  ],
+  "scope_matrix": [
+    {
+      "feature": "account_identity",
+      "endpoint": "GET /me",
+      "scopes": [],
+      "status": "minimum_unresolved",
+      "now": false,
+      "future": "14.2 after policy clearance",
+      "note": "No-scope is a candidate, not certified. Reference/schema list private+email; account_id not field-gated. Do not add email to bypass ambiguity."
+    },
+    {
+      "feature": "saved_tracks",
+      "endpoint": "GET /me/tracks",
+      "scopes": [
+        "user-library-read"
+      ],
+      "status": "documented",
+      "now": false,
+      "future": "library read phase",
+      "note": "Not needed for account-only 14.2."
+    },
+    {
+      "feature": "catalog_metadata_search",
+      "endpoint": "GET /tracks/{id}, GET /search",
+      "scopes": [],
+      "status": "documented",
+      "now": false,
+      "future": "metadata phase",
+      "note": "OAuth bearer required; reference/schema specify no custom scope. Scopes guide also associates user-read-private with Search: documentation discrepancy to recheck, not permission to silently expand consent. Market prerequisites remain."
+    },
+    {
+      "feature": "unified_contains_tracks",
+      "endpoint": "GET /me/library/contains",
+      "scopes": [
+        "user-library-read"
+      ],
+      "status": "minimum_unresolved",
+      "now": false,
+      "future": "optional library phase",
+      "note": "Track-only candidate. Docs/schema also list user-follow-read, playlist-read-private; no per-type minimal rule proven. Use paged saved tracks first."
+    },
+    {
+      "feature": "private_playlists",
+      "endpoint": "GET /me/playlists, GET /playlists/{playlist_id}/items",
+      "scopes": [
+        "playlist-read-private"
+      ],
+      "status": "documented",
+      "now": false,
+      "future": "playlist read phase",
+      "note": "Items limited to owned/collaborative playlists."
+    },
+    {
+      "feature": "include_collaborative",
+      "endpoint": "GET /me/playlists",
+      "scopes": [
+        "playlist-read-collaborative"
+      ],
+      "status": "documented_scope_purpose",
+      "now": false,
+      "future": "only when feature needed",
+      "note": "Scopes page names this inclusion permission; current endpoint schema lists only private. Recheck combination before implementation."
+    },
+    {
+      "feature": "library_write",
+      "endpoint": "PUT/DELETE /me/library",
+      "scopes": [
+        "user-library-modify"
+      ],
+      "status": "minimum_unresolved",
+      "now": false,
+      "future": "not planned in 14.1/14.2",
+      "note": "Candidate for tracks only; mixed entity permissions must be verified; no write consent now."
+    },
+    {
+      "feature": "private_playlist_write",
+      "endpoint": "POST/PUT/DELETE /playlists/{playlist_id}/items",
+      "scopes": [
+        "playlist-modify-private"
+      ],
+      "status": "documented_scope_purpose",
+      "now": false,
+      "future": "separate write phase",
+      "note": "Public playlists require playlist-modify-public instead; not blindly both."
+    },
+    {
+      "feature": "public_playlist_write",
+      "endpoint": "POST/PUT/DELETE /playlists/{playlist_id}/items",
+      "scopes": [
+        "playlist-modify-public"
+      ],
+      "status": "documented_scope_purpose",
+      "now": false,
+      "future": "separate write phase",
+      "note": "No consent now."
+    }
+  ],
+  "metadata_mapping": [
+    {
+      "spotify": "id",
+      "target": "ProviderIdentity(provider=SPOTIFY, entity_type=track, provider_id=id)",
+      "rule": "nonempty catalog track ID; local/episode/null items excluded"
+    },
+    {
+      "spotify": "name",
+      "target": "title",
+      "rule": "retain raw display value/provenance; normalize separately"
+    },
+    {
+      "spotify": "artists[].name",
+      "target": "artists",
+      "rule": "ordered full tuple, not one concatenated artist"
+    },
+    {
+      "spotify": "album.name",
+      "target": "album",
+      "rule": "empty/missing -> None; no guess from YT/local"
+    },
+    {
+      "spotify": "duration_ms",
+      "target": "duration_ms",
+      "rule": "positive integer ms within SQLite range; zero/missing/invalid -> None, no seconds conversion"
+    },
+    {
+      "spotify": "external_ids.isrc",
+      "target": "isrc",
+      "rule": "optional string -> normalized validated ISRC or None"
+    },
+    {
+      "spotify": "uri, external_urls.spotify",
+      "target": "provider context/navigation",
+      "rule": "neither canonical_id nor provider_id"
+    },
+    {
+      "spotify": "album.images[]",
+      "target": "provider artwork context",
+      "rule": "not CanonicalTrack field; original artwork, expiry/provenance"
+    },
+    {
+      "spotify": "explicit, disc_number, track_number",
+      "target": "provider context",
+      "rule": "no new canonical fields now"
+    },
+    {
+      "spotify": "is_playable, restrictions, market",
+      "target": "source/runtime availability context",
+      "rule": "not capability/trust/identity; no assumed external playability"
+    },
+    {
+      "spotify": "is_local",
+      "target": "unsupported Spotify local-item boundary",
+      "rule": "not filesystem path on this computer; never create local ProviderIdentity from this flag"
+    }
+  ],
+  "isrc": {
+    "path": "external_ids.isrc",
+    "required": false,
+    "schema_nullable_declared": false,
+    "adapter_accepts_missing_or_null": true,
+    "in_track_object": true,
+    "search_saved_share_track_object": true,
+    "extra_fetch_required_for_isrc": false,
+    "removed_in_february_then_restored_in_march": true
+  },
+  "account": {
+    "identity_field": "account_id",
+    "track_identity_model_used_for_account": false,
+    "missing_account_id": "unsupported response; do not silently bind id/display_name/email",
+    "display_name_nullable": true
+  },
+  "pagination": {
+    "strategy": "lazy bounded offset pages; next=null stops",
+    "not_snapshot_atomic": true,
+    "resume": "account+query+market+generation; reject stale responses; no eager whole-library startup sync",
+    "safety": "HTTPS api.spotify.com/v1 allowlist before forwarding bearer to next; detect loops; bounded pages; reconcile only complete successful enumeration"
+  },
+  "retry": {
+    "max_get_attempts": 3,
+    "refresh_on_401_max": 1,
+    "403": "no blind retry; denied scope/allowlist/entity restriction",
+    "429": "honor Retry-After seconds; absent/malformed header -> bounded backoff; QUOTA_EXCEEDED -> stop automatic retry and surface quota",
+    "5xx_timeout": "bounded backoff with jitter, cancellation/generation checked; GET only",
+    "writes": "no automatic replay of non-idempotent request after ambiguous failure",
+    "invalid_grant": "erase invalid session and reauthorize, no refresh loop",
+    "basis": "Spotify status/header facts; numeric retry budgets and jitter are LitePlayer design decisions"
+  },
+  "token_lifecycle": {
+    "access_lifetime_seconds_documented": 3600,
+    "access_deadline_from": "actual expires_in",
+    "refresh_lifetime_months": 6,
+    "refresh_extends_lifetime": false,
+    "refresh_rotation": "replace only if returned; otherwise preserve old; do not assume new lifetime",
+    "storage": "OS secure backend, verified unlocked; session-only explicit alternative; never plaintext JSON/QSettings fallback",
+    "logged_secret_values": false,
+    "disconnect": "invalidate workers first, delete tokens and account data; local cleanup is not remote revocation"
+  },
+  "retention_matrix": [
+    {
+      "data": "tokens",
+      "category": "SECRET",
+      "persist": "secure_backend_only",
+      "location": "OS secret service/keychain, future TokenStore",
+      "disconnect": "delete immediately",
+      "ttl": "access expires_in; refresh six months from authorization",
+      "sources": [
+        "refresh",
+        "terms"
+      ]
+    },
+    {
+      "data": "account_id",
+      "category": "ACCOUNT_DATA",
+      "persist": "only while connected if needed",
+      "location": "future account-scoped store",
+      "disconnect": "delete account association",
+      "ttl": "no independent permanent retention",
+      "sources": [
+        "me",
+        "terms"
+      ]
+    },
+    {
+      "data": "library_membership",
+      "category": "ACCOUNT_DATA",
+      "persist": "bounded account-scoped sync state",
+      "location": "future store, not generic history",
+      "disconnect": "delete membership and sync state",
+      "ttl": "refresh and reconcile; never interpret partial failure as removed items",
+      "sources": [
+        "saved",
+        "terms"
+      ]
+    },
+    {
+      "data": "track_metadata",
+      "category": "CONTENT_METADATA",
+      "persist": "temporary only; exact TTL product decision after review",
+      "location": "future provenance-aware bounded cache",
+      "disconnect": "clear account-derived snapshot; independently sourced canonical data retained",
+      "ttl": "not indefinite",
+      "sources": [
+        "terms"
+      ]
+    },
+    {
+      "data": "track_id_mapping",
+      "category": "CANONICAL_MAPPING",
+      "persist": "REVIEW_REQUIRED",
+      "location": "no Spotify writes in CanonicalStore now",
+      "disconnect": "account-derived mapping removed conservatively; global mapping retention needs review",
+      "ttl": "no blanket permanent-ID exemption documented",
+      "sources": [
+        "terms",
+        "policy"
+      ]
+    },
+    {
+      "data": "artwork",
+      "category": "CONTENT_METADATA",
+      "persist": "temporary performance cache only",
+      "location": "future bounded provenance-aware cache",
+      "disconnect": "delete Spotify account cache",
+      "ttl": "refresh expired URLs; playlist URLs expire within a day",
+      "sources": [
+        "terms",
+        "branding",
+        "playlists"
+      ]
+    },
+    {
+      "data": "search_results",
+      "category": "TRANSIENT_RESPONSE",
+      "persist": "memory preferred; no permanent result DB",
+      "location": "future bounded query/session cache",
+      "disconnect": "invalidate account session",
+      "ttl": "short bounded lifetime; no duration mandated here",
+      "sources": [
+        "terms"
+      ]
+    }
+  ],
+  "policy_gates": {
+    "oauth_account": {
+      "status": "REVIEW_REQUIRED",
+      "technical": "PKCE suitable; identity-only scope unresolved",
+      "product": "Policy III.5 applies to product, not merely one endpoint",
+      "sources": [
+        "policy",
+        "pkce",
+        "me"
+      ]
+    },
+    "library_read": {
+      "status": "REVIEW_REQUIRED",
+      "technical": "GET /me/tracks + user-library-read documented",
+      "product": "Existing multi-service product requires policy clearance and account-data deletion contract",
+      "sources": [
+        "policy",
+        "saved",
+        "terms"
+      ]
+    },
+    "canonical_mapping": {
+      "status": "REVIEW_REQUIRED",
+      "technical": "Generic ProviderIdentity can represent Spotify track ID",
+      "product": "No blanket exemption for permanent ID mappings or content analysis",
+      "sources": [
+        "terms",
+        "policy"
+      ]
+    },
+    "spotify_display": {
+      "status": "REVIEW_REQUIRED",
+      "technical": "Attribution/link and original artwork required",
+      "product": "Branding mentions partner multi-provider shelves; does not override III.5",
+      "sources": [
+        "branding",
+        "policy"
+      ]
+    },
+    "metadata_external_playback": {
+      "status": "BLOCKED",
+      "technical": "No resolver integration in this phase",
+      "product": "Engineering release gate: do not implement cross-service substitution without written clarification/permission",
+      "sources": [
+        "policy",
+        "branding",
+        "terms"
+      ]
+    }
+  },
+  "spotify_capabilities": {
+    "search": "unknown",
+    "metadata": "unknown",
+    "playback": "unknown",
+    "library_read": "unknown",
+    "playlist_read": "unknown",
+    "playlist_write": "unknown"
+  },
+  "streaming": {
+    "spotify_audio_implemented": false,
+    "raw_audio_web_api": false,
+    "non_streaming_candidate": "account/metadata-only functions do not use Spotify Platform streaming; product classification still REVIEW_REQUIRED",
+    "external_audio_permission": "not established by Non-Streaming classification"
+  },
+  "production_changes": false,
+  "db_schema_changes": false,
+  "next_phase_started": false
+}

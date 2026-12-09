@@ -1,0 +1,3 @@
+Upstream: https://github.com/mondeja/rspolib at commit 8170d99ebad29d894712ccb3dc6d0be2198d3055 (crate path rust/, from .cargo_vcs_info.json)
+File: LICENSE copied unchanged from the repository root at that commit.
+The published crate contains no license file.

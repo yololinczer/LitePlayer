@@ -1,0 +1,20 @@
+[package]
+name = "liteplayer-http"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "Owned, bounded HTTP byte source; one current-thread network executor per source."
+
+[features]
+diagnostics = ["liteplayer-ffmpeg/diagnostics"]
+
+[dependencies]
+liteplayer-ffmpeg = { path = "../liteplayer-ffmpeg" }
+reqwest = { version = "=0.12.28", default-features = false, features = ["rustls-tls-webpki-roots", "hickory-dns"] }
+tokio = { version = "=1.50.0", default-features = false, features = ["rt", "net", "time", "sync", "macros"] }
+
+[dev-dependencies]
+liteplayer-core = { path = "../liteplayer-core" }
+
+[lints]
+workspace = true

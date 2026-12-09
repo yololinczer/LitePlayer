@@ -1,0 +1,114 @@
+{
+  "provenance": "Synthetic/self-generated, no third-party media; FFmpeg CLI used only once during fixture creation. Tests use linked libraries and checked-in bytes, never CLI/network.",
+  "generator_cli": "8.1.3",
+  "generation_commands": [
+    [
+      "ffmpeg",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-f",
+      "lavfi",
+      "-i",
+      "sine=frequency=440:sample_rate=48000:duration=0.125",
+      "-c:a",
+      "aac",
+      "-b:a",
+      "64k",
+      "-map_metadata",
+      "-1",
+      "-fflags",
+      "+bitexact",
+      "-flags:a",
+      "+bitexact",
+      "-y",
+      "native/liteplayer-ffmpeg/tests/fixtures/audio.m4a"
+    ],
+    [
+      "ffmpeg",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-f",
+      "lavfi",
+      "-i",
+      "color=c=black:s=16x16:r=10:d=0.2",
+      "-c:v",
+      "ffv1",
+      "-map_metadata",
+      "-1",
+      "-fflags",
+      "+bitexact",
+      "-flags:v",
+      "+bitexact",
+      "-y",
+      "native/liteplayer-ffmpeg/tests/fixtures/video.mkv"
+    ]
+  ],
+  "files": [
+    {
+      "path": "audio.m4a",
+      "bytes": 2091,
+      "sha256": "663a1fc49d88157f5d7758a00e5b9389fcf71ce5d456348e327e1bdd9bcc0103",
+      "container": "MOV/M4A",
+      "codec": "AAC LC",
+      "expected_streams": [
+        "Audio"
+      ],
+      "duration_seconds": 0.125,
+      "expected_result": "open/audio/packet drain/EOF"
+    },
+    {
+      "path": "empty.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "container": "invalid binary",
+      "codec": null,
+      "expected_streams": [],
+      "duration_seconds": null,
+      "expected_result": "typed error"
+    },
+    {
+      "path": "network.m3u8",
+      "bytes": 94,
+      "sha256": "3efaa1ec101203f4b33aaca0fe8d4ead3980a522b9cf8ff123cc005ee5e3a420",
+      "container": "HLS playlist (blocked network reference)",
+      "codec": null,
+      "expected_streams": [],
+      "duration_seconds": null,
+      "expected_result": "typed error"
+    },
+    {
+      "path": "random.bin",
+      "bytes": 512,
+      "sha256": "110009dcee21620b166f3abfecb5eff7a873be729d1c2d53822e7acc5f34eb9b",
+      "container": "invalid binary",
+      "codec": null,
+      "expected_streams": [],
+      "duration_seconds": null,
+      "expected_result": "typed error"
+    },
+    {
+      "path": "truncated.m4a",
+      "bytes": 64,
+      "sha256": "d716db16baa8ff1f62de2ab662cc40e360605dc759ee75b02e5dbbb29f764cc5",
+      "container": "truncated MOV/M4A",
+      "codec": null,
+      "expected_streams": [],
+      "duration_seconds": null,
+      "expected_result": "typed error"
+    },
+    {
+      "path": "video.mkv",
+      "bytes": 725,
+      "sha256": "e4e6efc81fd51d6f0013d1efed0f3a3ff0978dbf5f50e301dc30d93ae7e92e21",
+      "container": "Matroska",
+      "codec": "FFV1",
+      "expected_streams": [
+        "Video"
+      ],
+      "duration_seconds": 0.2,
+      "expected_result": "open; select_audio => NoAudioStream"
+    }
+  ]
+}

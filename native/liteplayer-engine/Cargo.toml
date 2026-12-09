@@ -1,0 +1,12 @@
+[package]
+name = "liteplayer-engine"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "Deterministic native playback lifecycle owner for Audio Engine v2."
+
+[dependencies]
+liteplayer-core = { path = "../liteplayer-core" }
+
+[lints]
+workspace = true

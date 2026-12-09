@@ -1,0 +1,116 @@
+# ---- Python ----------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# ---- Virtual environments -------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ---- Test / tooling caches ------------------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# ---- Editors ---------------------------------------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ---- OS --------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Build artefacts and scratch files ------------------------------
+# The repo accumulated compiled C/C++ scratch files from the VS Code
+# "run active file" task (Untitled-1.exe, tempCodeRunnerFile.exe).
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+tempCodeRunnerFile.*
+Untitled-*
+target/
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+
+# ---- Logs ------------------------------------------------------------
+*.log
+logs/
+*.pid
+*.sock
+*.socket
+
+# ---- LitePlayer runtime data ----------------------------------------
+# Caches and config now live in the per-user app-data directory (see
+# utils/paths.py). These entries cover legacy in-tree data and portable
+# installs, which keep their data next to the executable.
+cache/
+data/
+config.json
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite-journal
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite3
+.migrated
+portable.flag
+
+# Local secrets: Genius / Last.fm / Spotify tokens must never be committed.
+.env
+.env.*
+secrets.json
+.secrets/
+credentials.json
+*.secret
+
+# Keep shareable environment templates in the project.
+!.env.example
+!.env.sample
+
+# Third-party lyrics credentials (never distribute).
+.syncedlyrics/
+
+# PERF0 generated datasets and disposable isolated profiles
+perf/work/
+perf/results/
+
+# Reproducible test, benchmark, and visual evidence.
+reports/
+# Ignore all of tests/artifacts/ except the two small inspector fixtures that
+# liteplayer-runtime tests open. Git cannot re-include a file inside an
+# excluded directory, so every parent level is re-included explicitly.
+tests/artifacts/*
+!tests/artifacts/audio_engine_v3/
+tests/artifacts/audio_engine_v3/*
+!tests/artifacts/audio_engine_v3/ae3.0-r1/
+tests/artifacts/audio_engine_v3/ae3.0-r1/*
+!tests/artifacts/audio_engine_v3/ae3.0-r1/fixtures/
+tests/artifacts/audio_engine_v3/ae3.0-r1/fixtures/*
+!tests/artifacts/audio_engine_v3/ae3.0-r1/fixtures/silence441-96-5.m4a
+!tests/artifacts/audio_engine_v3/ae3.0-r1/fixtures/silence441-96-30.m4a
+prototypes/**/screenshots/
+backups/

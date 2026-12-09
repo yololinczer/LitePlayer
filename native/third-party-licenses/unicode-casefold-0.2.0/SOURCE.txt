@@ -1,0 +1,8 @@
+Crate metadata: license = "MIT/Apache-2.0", authors = ["Chris Wong <lambda.fairy@gmail.com>"],
+repository = https://github.com/lfairy/unicode-casefold (now lambda-fairy/unicode-casefold).
+Neither the published crate nor the upstream repository contains a license file
+or a copyright notice (checked 2026-12-08).
+LitePlayer uses this crate under Apache-2.0, one of the two licenses its author
+declared. LICENSE-APACHE is the unmodified Apache License 2.0 text from
+https://www.apache.org/licenses/LICENSE-2.0.txt. No copyright line is added:
+upstream states none.

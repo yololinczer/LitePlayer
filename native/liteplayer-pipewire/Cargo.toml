@@ -1,0 +1,22 @@
+[package]
+name = "liteplayer-pipewire"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "Thread-confined native PipeWire output for finite canonical PCM batches."
+
+[features]
+diagnostics = []
+
+[dependencies]
+liteplayer-core = { path = "../liteplayer-core" }
+liteplayer-audio = { path = "../liteplayer-audio" }
+pipewire-sys = { version = "=0.10.1", default-features = false }
+libspa-sys = { version = "=0.10.1", default-features = false, features = ["v0_3_65"] }
+
+[build-dependencies]
+cc = "=1.8.0"
+pkg-config = "=0.3.34"
+
+[lints]
+workspace = true

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=LitePlayer
+Comment=Play local music and authorized online sources
+Exec=liteplayer
+Icon=io.github.lwin.LitePlayer
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+StartupNotify=true

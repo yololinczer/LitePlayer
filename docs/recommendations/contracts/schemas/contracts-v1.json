@@ -1,0 +1,2448 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:liteplayer:recommendations:contracts:1",
+  "title": "REC-CONTRACTS-0 version 1 wire records",
+  "description": "Wire shape. Normative field and cross-record invariants are in ../README.md and core/recommendation_contracts.py. Unknown payload fields must remain deletable.",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "EventTime"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/EventTime"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "EventEnvelope"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/EventEnvelope"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "IngestionReceipt"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/IngestionReceipt"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "AttentionFacts"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/AttentionFacts"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "UserCommand"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/UserCommand"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "PlaybackStarted"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/PlaybackStarted"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "PlaybackProgress"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/PlaybackProgress"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "PlaybackSeek"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/PlaybackSeek"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "TechnicalPlaybackEvent"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/TechnicalPlaybackEvent"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "PlaybackEnded"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/PlaybackEnded"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "ProviderPayload"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/ProviderPayload"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "Observation"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/Observation"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "DerivedListen"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/DerivedListen"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "IdentityAssertion"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/IdentityAssertion"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "IdentityAssignment"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/IdentityAssignment"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "IdentityRedirect"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/IdentityRedirect"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "IdentityRevision"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/IdentityRevision"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "LibraryMutation"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/LibraryMutation"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "PlaylistItem"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/PlaylistItem"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "PlaylistMutation"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/PlaylistMutation"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "LearningExclusion"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/LearningExclusion"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "ProviderPolicy"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/ProviderPolicy"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "Lineage"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/Lineage"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "TrainingManifest"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/TrainingManifest"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "FeatureContext"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/FeatureContext"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "RecommendationRequest"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/RecommendationRequest"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "RecommendationSlate"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/RecommendationSlate"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "RecommendationImpression"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/RecommendationImpression"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "Outcome"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "data": {
+          "$ref": "#/$defs/Outcome"
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "data"
+      ],
+      "additionalProperties": false
+    }
+  ],
+  "$defs": {
+    "EventTime": {
+      "type": "object",
+      "properties": {
+        "wall_time_utc": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "format": "date-time"
+        },
+        "utc_offset_at_event": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "timestamp_semantics": {
+          "type": "string"
+        },
+        "monotonic_time_ns": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "clock_epoch_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "device_sequence": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "clock_confidence": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "uncertainty_ms": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "provider_original_timestamp": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "wall_time_utc",
+        "utc_offset_at_event",
+        "timestamp_semantics"
+      ],
+      "additionalProperties": true
+    },
+    "EventEnvelope": {
+      "type": "object",
+      "properties": {
+        "event_id": {
+          "type": "string"
+        },
+        "device_id": {
+          "type": "string"
+        },
+        "event_schema_version": {
+          "type": "integer"
+        },
+        "app_version": {
+          "type": "string"
+        },
+        "time": {
+          "$ref": "#/$defs/EventTime"
+        },
+        "known_at_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "learning_scope": {
+          "type": "string",
+          "enum": [
+            "NORMAL",
+            "PRIVATE",
+            "GUEST",
+            "DO_NOT_LEARN"
+          ]
+        },
+        "provider_partition": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "event_id",
+        "device_id",
+        "event_schema_version",
+        "app_version",
+        "time",
+        "known_at_utc",
+        "learning_scope"
+      ],
+      "additionalProperties": true
+    },
+    "IngestionReceipt": {
+      "type": "object",
+      "properties": {
+        "event_id": {
+          "type": "string"
+        },
+        "replica_id": {
+          "type": "string"
+        },
+        "known_at_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "knowledge_revision": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "event_id",
+        "replica_id",
+        "known_at_utc",
+        "knowledge_revision"
+      ],
+      "additionalProperties": true
+    },
+    "AttentionFacts": {
+      "type": "object",
+      "properties": {
+        "muted": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "volume_bucket": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "volume_definition_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "output_device_class": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "time_since_last_direct_user_interaction_ms": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "autoplay_depth": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "repeat_mode": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "shuffle_enabled": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "shuffle_pool_size": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "shuffle_cycle_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [],
+      "additionalProperties": true
+    },
+    "UserCommand": {
+      "type": "object",
+      "properties": {
+        "envelope": {
+          "$ref": "#/$defs/EventEnvelope"
+        },
+        "command_id": {
+          "type": "string"
+        },
+        "command_type": {
+          "type": "string",
+          "enum": [
+            "PLAY",
+            "PAUSE",
+            "RESUME",
+            "NEXT",
+            "PREVIOUS",
+            "STOP",
+            "SEEK",
+            "QUEUE_ADD",
+            "QUEUE_REMOVE",
+            "QUEUE_MOVE",
+            "PLAY_NEXT",
+            "CLEAR_QUEUE",
+            "SHUFFLE_CHANGE",
+            "REPEAT_CHANGE",
+            "LIKE",
+            "UNLIKE",
+            "NOT_NOW",
+            "LESS_LIKE_THIS",
+            "NEVER_RECOMMEND",
+            "PRIVATE_SESSION_CHANGE",
+            "LEARNING_SCOPE_CHANGE"
+          ]
+        },
+        "origin": {
+          "type": "string",
+          "enum": [
+            "ui",
+            "keyboard",
+            "media_key",
+            "remote",
+            "external_remote",
+            "system",
+            "autoplay",
+            "recommendation_surface",
+            "queue_engine",
+            "provider",
+            "unknown"
+          ]
+        },
+        "target_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "target_playback_instance_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "requested_position_ms": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "queue_revision": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "value_json": {
+          "type": "string"
+        },
+        "supersedes_command_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "envelope",
+        "command_id",
+        "command_type",
+        "origin"
+      ],
+      "additionalProperties": true
+    },
+    "PlaybackStarted": {
+      "type": "object",
+      "properties": {
+        "envelope": {
+          "$ref": "#/$defs/EventEnvelope"
+        },
+        "playback_instance_id": {
+          "type": "string"
+        },
+        "representation_ref": {
+          "type": "string"
+        },
+        "trigger": {
+          "type": "string"
+        },
+        "started_position_ms": {
+          "type": "integer"
+        },
+        "queue_entry_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "logical_play_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "provider_payload_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "surface": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_context_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "caused_by_command_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "impression_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "attention": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/AttentionFacts"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "envelope",
+        "playback_instance_id",
+        "representation_ref",
+        "trigger",
+        "started_position_ms"
+      ],
+      "additionalProperties": true
+    },
+    "PlaybackProgress": {
+      "type": "object",
+      "properties": {
+        "envelope": {
+          "$ref": "#/$defs/EventEnvelope"
+        },
+        "playback_instance_id": {
+          "type": "string"
+        },
+        "measurement_epoch_id": {
+          "type": "string"
+        },
+        "presented_media_ms_total": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "position_ms": {
+          "type": "integer"
+        },
+        "presentation_basis": {
+          "type": "string"
+        },
+        "attention": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/AttentionFacts"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "envelope",
+        "playback_instance_id",
+        "measurement_epoch_id",
+        "presented_media_ms_total",
+        "position_ms",
+        "presentation_basis"
+      ],
+      "additionalProperties": true
+    },
+    "PlaybackSeek": {
+      "type": "object",
+      "properties": {
+        "envelope": {
+          "$ref": "#/$defs/EventEnvelope"
+        },
+        "playback_instance_id": {
+          "type": "string"
+        },
+        "from_position_ms": {
+          "type": "integer"
+        },
+        "to_position_ms": {
+          "type": "integer"
+        },
+        "direction": {
+          "type": "string"
+        },
+        "caused_by_command_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "envelope",
+        "playback_instance_id",
+        "from_position_ms",
+        "to_position_ms",
+        "direction",
+        "caused_by_command_id"
+      ],
+      "additionalProperties": true
+    },
+    "TechnicalPlaybackEvent": {
+      "type": "object",
+      "properties": {
+        "envelope": {
+          "$ref": "#/$defs/EventEnvelope"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "BUFFERING_STARTED",
+            "BUFFERING_ENDED",
+            "STALL_DETECTED",
+            "RECOVERY_STARTED",
+            "RECOVERY_SUCCEEDED",
+            "RECOVERY_FAILED",
+            "SOURCE_UNAVAILABLE",
+            "BACKEND_ERROR",
+            "SOURCE_ERROR",
+            "OUTPUT_LOST",
+            "SERVER_LOST",
+            "OS_SUSPEND",
+            "OS_RESUME",
+            "APP_SHUTDOWN",
+            "APP_CRASH_RECOVERY",
+            "SLEEP_TIMER",
+            "DRM_REGION_FAILURE"
+          ]
+        },
+        "playback_instance_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "error_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "caused_by_command_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "envelope",
+        "kind"
+      ],
+      "additionalProperties": true
+    },
+    "PlaybackEnded": {
+      "type": "object",
+      "properties": {
+        "envelope": {
+          "$ref": "#/$defs/EventEnvelope"
+        },
+        "playback_instance_id": {
+          "type": "string"
+        },
+        "end_reason": {
+          "type": "string",
+          "enum": [
+            "NATURAL_END",
+            "USER_NEXT",
+            "USER_STOP",
+            "USER_REPLACED",
+            "AUTOPLAY_TRANSITION",
+            "QUEUE_TRANSITION",
+            "SOURCE_UNAVAILABLE",
+            "SOURCE_ERROR",
+            "BACKEND_ERROR",
+            "OUTPUT_LOST",
+            "SERVER_LOST",
+            "APP_SHUTDOWN",
+            "OS_SUSPEND",
+            "SLEEP_TIMER",
+            "DRM_REGION_FAILURE",
+            "RECOVERY_FAILED",
+            "CANCELLED",
+            "UNATTRIBUTED",
+            "UNKNOWN"
+          ]
+        },
+        "final_position_ms": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "listened_ms": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "presentation_basis": {
+          "type": "string"
+        },
+        "measurement_epoch_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "caused_by_command_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "technical_error_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "envelope",
+        "playback_instance_id",
+        "end_reason",
+        "final_position_ms",
+        "listened_ms",
+        "presentation_basis"
+      ],
+      "additionalProperties": true
+    },
+    "ProviderPayload": {
+      "type": "object",
+      "properties": {
+        "payload_id": {
+          "type": "string"
+        },
+        "provider": {
+          "type": "string"
+        },
+        "provider_policy_version": {
+          "type": "string"
+        },
+        "raw_provider_identity_json": {
+          "type": "string"
+        },
+        "raw_metadata_snapshot_json": {
+          "type": "string"
+        },
+        "partition_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "payload_id",
+        "provider",
+        "provider_policy_version",
+        "raw_provider_identity_json",
+        "raw_metadata_snapshot_json",
+        "partition_id"
+      ],
+      "additionalProperties": true
+    },
+    "Observation": {
+      "type": "object",
+      "properties": {
+        "envelope": {
+          "$ref": "#/$defs/EventEnvelope"
+        },
+        "observation_id": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "idempotency_key": {
+          "type": "string"
+        },
+        "provenance_json": {
+          "type": "string"
+        },
+        "fidelity": {
+          "type": "string"
+        },
+        "observation_kind": {
+          "type": "string"
+        },
+        "representation_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "provider_payload_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_event_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "import_batch_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin_observation_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "aggregate_json": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "envelope",
+        "observation_id",
+        "source",
+        "idempotency_key",
+        "provenance_json",
+        "fidelity",
+        "observation_kind"
+      ],
+      "additionalProperties": true
+    },
+    "DerivedListen": {
+      "type": "object",
+      "properties": {
+        "listen_id": {
+          "type": "string"
+        },
+        "builder_version": {
+          "type": "string"
+        },
+        "observation_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "canonical_start_utc": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "format": "date-time"
+        },
+        "canonical_end_utc": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "format": "date-time"
+        },
+        "confidence": {
+          "type": "number"
+        },
+        "learning_scope": {
+          "type": "string",
+          "enum": [
+            "NORMAL",
+            "PRIVATE",
+            "GUEST",
+            "DO_NOT_LEARN"
+          ]
+        },
+        "identity_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "resolver_version": {
+          "type": "string"
+        },
+        "identity_mapping_version": {
+          "type": "string"
+        },
+        "lineage_ref": {
+          "type": "string"
+        },
+        "built_at_utc": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "listen_id",
+        "builder_version",
+        "observation_ids",
+        "canonical_start_utc",
+        "canonical_end_utc",
+        "confidence",
+        "learning_scope",
+        "identity_ref",
+        "resolver_version",
+        "identity_mapping_version",
+        "lineage_ref",
+        "built_at_utc"
+      ],
+      "additionalProperties": true
+    },
+    "IdentityAssertion": {
+      "type": "object",
+      "properties": {
+        "envelope": {
+          "$ref": "#/$defs/EventEnvelope"
+        },
+        "assertion_id": {
+          "type": "string"
+        },
+        "assertion_type": {
+          "type": "string"
+        },
+        "left_anchor_ref": {
+          "type": "string"
+        },
+        "right_anchor_ref": {
+          "type": "string"
+        },
+        "retracts_assertion_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "envelope",
+        "assertion_id",
+        "assertion_type",
+        "left_anchor_ref",
+        "right_anchor_ref"
+      ],
+      "additionalProperties": true
+    },
+    "IdentityAssignment": {
+      "type": "object",
+      "properties": {
+        "representation_ref": {
+          "type": "string"
+        },
+        "entity_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "representation_ref",
+        "entity_id"
+      ],
+      "additionalProperties": true
+    },
+    "IdentityRedirect": {
+      "type": "object",
+      "properties": {
+        "source_entity_id": {
+          "type": "string"
+        },
+        "target_entity_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "source_entity_id",
+        "target_entity_id"
+      ],
+      "additionalProperties": true
+    },
+    "IdentityRevision": {
+      "type": "object",
+      "properties": {
+        "envelope": {
+          "$ref": "#/$defs/EventEnvelope"
+        },
+        "revision_id": {
+          "type": "string"
+        },
+        "operation": {
+          "type": "string"
+        },
+        "representation_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "source_entity_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "target_entity_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "assignments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/IdentityAssignment"
+          }
+        },
+        "redirect_updates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/IdentityRedirect"
+          }
+        },
+        "resolver_version": {
+          "type": "string"
+        },
+        "identity_mapping_version": {
+          "type": "string"
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "effective_at_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "supersedes_revision_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "envelope",
+        "revision_id",
+        "operation",
+        "representation_refs",
+        "source_entity_ids",
+        "target_entity_ids",
+        "assignments",
+        "redirect_updates",
+        "resolver_version",
+        "identity_mapping_version",
+        "evidence_refs",
+        "effective_at_utc"
+      ],
+      "additionalProperties": true
+    },
+    "LibraryMutation": {
+      "type": "object",
+      "properties": {
+        "envelope": {
+          "$ref": "#/$defs/EventEnvelope"
+        },
+        "mutation_type": {
+          "type": "string"
+        },
+        "target_ref": {
+          "type": "string"
+        },
+        "caused_by_command_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "mutation_time_unknown": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "envelope",
+        "mutation_type",
+        "target_ref"
+      ],
+      "additionalProperties": true
+    },
+    "PlaylistItem": {
+      "type": "object",
+      "properties": {
+        "item_occurrence_id": {
+          "type": "string"
+        },
+        "representation_ref": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "item_occurrence_id",
+        "representation_ref"
+      ],
+      "additionalProperties": true
+    },
+    "PlaylistMutation": {
+      "type": "object",
+      "properties": {
+        "envelope": {
+          "$ref": "#/$defs/EventEnvelope"
+        },
+        "mutation_type": {
+          "type": "string"
+        },
+        "playlist_id": {
+          "type": "string"
+        },
+        "playlist_revision": {
+          "type": "string"
+        },
+        "parent_revisions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "item_occurrence_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "representation_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "before_occurrence_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "after_occurrence_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "mutation_time_unknown": {
+          "type": "boolean"
+        },
+        "snapshot_payload_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "caused_by_command_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "resolved_items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/PlaylistItem"
+          }
+        }
+      },
+      "required": [
+        "envelope",
+        "mutation_type",
+        "playlist_id",
+        "playlist_revision",
+        "parent_revisions"
+      ],
+      "additionalProperties": true
+    },
+    "LearningExclusion": {
+      "type": "object",
+      "properties": {
+        "envelope": {
+          "$ref": "#/$defs/EventEnvelope"
+        },
+        "exclusion_id": {
+          "type": "string"
+        },
+        "from_utc": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "format": "date-time"
+        },
+        "until_utc": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "format": "date-time"
+        },
+        "event_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "device_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "envelope",
+        "exclusion_id",
+        "from_utc",
+        "until_utc",
+        "event_ids"
+      ],
+      "additionalProperties": true
+    },
+    "ProviderPolicy": {
+      "type": "object",
+      "properties": {
+        "provider": {
+          "type": "string"
+        },
+        "provider_policy_version": {
+          "type": "string"
+        },
+        "effective_at_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "known_at_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "may_persist": {
+          "type": "string"
+        },
+        "may_use_for_personalization": {
+          "type": "string"
+        },
+        "may_use_for_training": {
+          "type": "string"
+        },
+        "may_use_cross_user": {
+          "type": "string"
+        },
+        "may_export": {
+          "type": "string"
+        },
+        "may_sync_cloud": {
+          "type": "string"
+        },
+        "conditions_json": {
+          "type": "string"
+        },
+        "authority_ref": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "provider",
+        "provider_policy_version",
+        "effective_at_utc",
+        "known_at_utc",
+        "may_persist",
+        "may_use_for_personalization",
+        "may_use_for_training",
+        "may_use_cross_user",
+        "may_export",
+        "may_sync_cloud"
+      ],
+      "additionalProperties": true
+    },
+    "Lineage": {
+      "type": "object",
+      "properties": {
+        "artifact_id": {
+          "type": "string"
+        },
+        "artifact_kind": {
+          "type": "string"
+        },
+        "input_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "partition_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "policy_versions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "feature_builder_version": {
+          "type": "string"
+        },
+        "resolver_version": {
+          "type": "string"
+        },
+        "identity_mapping_version": {
+          "type": "string"
+        },
+        "outcome_builder_version": {
+          "type": "string"
+        },
+        "built_at_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "input_manifest_ref": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "artifact_id",
+        "artifact_kind",
+        "input_refs",
+        "partition_ids",
+        "policy_versions",
+        "feature_builder_version",
+        "resolver_version",
+        "identity_mapping_version",
+        "outcome_builder_version",
+        "built_at_utc",
+        "input_manifest_ref"
+      ],
+      "additionalProperties": true
+    },
+    "TrainingManifest": {
+      "type": "object",
+      "properties": {
+        "model_id": {
+          "type": "string"
+        },
+        "lineage_ref": {
+          "type": "string"
+        },
+        "training_data_partitions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "policy_versions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "feature_code_version": {
+          "type": "string"
+        },
+        "resolver_version": {
+          "type": "string"
+        },
+        "identity_mapping_version": {
+          "type": "string"
+        },
+        "outcome_builder_version": {
+          "type": "string"
+        },
+        "training_timestamp_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "input_manifest_ref": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "model_id",
+        "lineage_ref",
+        "training_data_partitions",
+        "policy_versions",
+        "feature_code_version",
+        "resolver_version",
+        "identity_mapping_version",
+        "outcome_builder_version",
+        "training_timestamp_utc",
+        "input_manifest_ref"
+      ],
+      "additionalProperties": true
+    },
+    "FeatureContext": {
+      "type": "object",
+      "properties": {
+        "as_of_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "identity_mode": {
+          "type": "string",
+          "enum": [
+            "identity_as_known_at_T",
+            "latest_identity_applied_to_past"
+          ]
+        },
+        "feature_builder_version": {
+          "type": "string"
+        },
+        "resolver_version": {
+          "type": "string"
+        },
+        "identity_mapping_version": {
+          "type": "string"
+        },
+        "outcome_builder_version": {
+          "type": "string"
+        },
+        "policy_version": {
+          "type": "string"
+        },
+        "knowledge_cutoff_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "knowledge_replica_id": {
+          "type": "string"
+        },
+        "knowledge_revision": {
+          "type": "integer"
+        },
+        "policy_mode": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "as_of_utc",
+        "identity_mode",
+        "feature_builder_version",
+        "resolver_version",
+        "identity_mapping_version",
+        "outcome_builder_version",
+        "policy_version",
+        "knowledge_cutoff_utc",
+        "knowledge_replica_id",
+        "knowledge_revision"
+      ],
+      "additionalProperties": true
+    },
+    "RecommendationRequest": {
+      "type": "object",
+      "properties": {
+        "envelope": {
+          "$ref": "#/$defs/EventEnvelope"
+        },
+        "request_id": {
+          "type": "string"
+        },
+        "surface": {
+          "type": "string"
+        },
+        "objective_id": {
+          "type": "string"
+        },
+        "context_ref": {
+          "type": "string"
+        },
+        "model_version": {
+          "type": "string"
+        },
+        "policy_version": {
+          "type": "string"
+        },
+        "feature_context": {
+          "$ref": "#/$defs/FeatureContext"
+        }
+      },
+      "required": [
+        "envelope",
+        "request_id",
+        "surface",
+        "objective_id",
+        "context_ref",
+        "model_version",
+        "policy_version",
+        "feature_context"
+      ],
+      "additionalProperties": true
+    },
+    "RecommendationSlate": {
+      "type": "object",
+      "properties": {
+        "envelope": {
+          "$ref": "#/$defs/EventEnvelope"
+        },
+        "slate_id": {
+          "type": "string"
+        },
+        "request_id": {
+          "type": "string"
+        },
+        "candidate_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "eligible_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "final_positions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "selection_mode": {
+          "type": "string"
+        },
+        "support_definition_ref": {
+          "type": "string"
+        },
+        "sampling_policy_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "constraint_snapshot_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "envelope",
+        "slate_id",
+        "request_id",
+        "candidate_refs",
+        "eligible_refs",
+        "final_positions",
+        "selection_mode",
+        "support_definition_ref"
+      ],
+      "additionalProperties": true
+    },
+    "RecommendationImpression": {
+      "type": "object",
+      "properties": {
+        "envelope": {
+          "$ref": "#/$defs/EventEnvelope"
+        },
+        "impression_id": {
+          "type": "string"
+        },
+        "slate_id": {
+          "type": "string"
+        },
+        "request_id": {
+          "type": "string"
+        },
+        "candidate_ref": {
+          "type": "string"
+        },
+        "candidate_source": {
+          "type": "string"
+        },
+        "reason_code": {
+          "type": "string"
+        },
+        "position": {
+          "type": "integer"
+        },
+        "scorer_version": {
+          "type": "string"
+        },
+        "policy_version": {
+          "type": "string"
+        },
+        "propensity": {
+          "type": "number"
+        },
+        "propensity_semantics": {
+          "type": "string"
+        },
+        "exposure_state": {
+          "type": "string"
+        },
+        "feature_context": {
+          "$ref": "#/$defs/FeatureContext"
+        },
+        "support_definition_ref": {
+          "type": "string"
+        },
+        "score": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "feature_snapshot_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "envelope",
+        "impression_id",
+        "slate_id",
+        "request_id",
+        "candidate_ref",
+        "candidate_source",
+        "reason_code",
+        "position",
+        "scorer_version",
+        "policy_version",
+        "propensity",
+        "propensity_semantics",
+        "exposure_state",
+        "feature_context",
+        "support_definition_ref"
+      ],
+      "additionalProperties": true
+    },
+    "Outcome": {
+      "type": "object",
+      "properties": {
+        "outcome_id": {
+          "type": "string"
+        },
+        "logical_play_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "outcome_builder_version": {
+          "type": "string"
+        },
+        "label_class": {
+          "type": "string",
+          "enum": [
+            "STRONG_POSITIVE",
+            "WEAK_POSITIVE",
+            "PASSIVE",
+            "WEAK_NEGATIVE",
+            "STRONG_NEGATIVE",
+            "EXCLUDED",
+            "UNATTRIBUTED",
+            "CENSORED"
+          ]
+        },
+        "confidence": {
+          "type": "number"
+        },
+        "supporting_event_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "lineage_ref": {
+          "type": "string"
+        },
+        "built_at_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "target_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "excluded_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "suspect_burst": {
+          "type": "boolean"
+        },
+        "fatigue": {
+          "type": "string"
+        },
+        "cooldown": {
+          "type": "string"
+        },
+        "taste_negative": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "outcome_id",
+        "logical_play_id",
+        "outcome_builder_version",
+        "label_class",
+        "confidence",
+        "supporting_event_ids",
+        "lineage_ref",
+        "built_at_utc"
+      ],
+      "additionalProperties": true
+    }
+  }
+}

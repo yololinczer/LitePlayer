@@ -1,0 +1,51 @@
+# LitePlayer runtime dependencies
+#
+# Python 3.11 or newer is required (the code uses `X | Y` annotations at
+# runtime in dataclasses, `typing.Self`-era idioms and `dataclass(slots=True)`).
+#
+# Install:  pip install -r requirements.txt
+#
+# Upper bounds are deliberate. PyQt6 and python-vlc both wrap native
+# libraries whose ABI has broken across minor releases before, so the
+# ranges below pin to a tested major line rather than tracking latest.
+
+# ---- GUI -------------------------------------------------------------
+# PyQt6 provides QtMultimedia bindings; PyQt6-Qt6 supplies the Qt libraries.
+# The Qt/FFmpeg fallback also requires native media plugins/codecs on the host.
+PyQt6>=6.6.0,<6.9
+PyQt6-Qt6>=6.6.0,<6.9
+PyQt6-sip>=13.6,<14
+
+# ---- Audio playback --------------------------------------------------
+# python-vlc is the primary backend and supplies the native 10-band
+# equalizer. It is a *binding only*: VLC itself must be installed
+# system-wide (https://www.videolan.org/vlc/) or libvlc will not load
+# and the player silently falls back to Qt with no working equalizer.
+python-vlc>=3.0.20,<4.0
+
+# ---- DSP -------------------------------------------------------------
+# Required by audio/equalizer.py: numpy backs the gain smoothing helpers
+# and scipy.signal.lfilter backs DSPEqualizerBackend. The previous
+# requirements.txt omitted both even though equalizer.py imported them,
+# so the DSP backend raised RuntimeError on any clean install.
+numpy>=1.26,<3.0
+scipy>=1.11,<2.0
+
+# ---- Metadata --------------------------------------------------------
+mutagen>=1.47.0,<2.0
+
+# ---- Streaming / search ---------------------------------------------
+# yt-dlp is intentionally unpinned at the top: it breaks whenever the
+# upstream site changes, and an old pin is the usual cause of "nothing
+# plays any more". Upgrade it freely.
+yt-dlp>=2024.8.0
+ytmusicapi>=1.8.0,<2.0
+requests>=2.31.0,<3.0
+beautifulsoup4>=4.12.0,<5.0
+
+# ---- Lyrics ----------------------------------------------------------
+syncedlyrics>=0.1.0,<1.0
+lyricsgenius>=3.0.0,<4.0
+
+# ---- Integrations ----------------------------------------------------
+pypresence>=4.3.0,<5.0

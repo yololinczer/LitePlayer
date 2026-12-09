@@ -1,0 +1,786 @@
+[
+  {
+    "matcher": "exact",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "unmapped",
+    "expected_action": "auto_map"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "same_auto",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "same_user",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "same_legacy",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "other_auto",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "other_user",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "user_rejected",
+    "expected_action": "reject"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "unmapped",
+    "expected_action": "needs_review"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "same_auto",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "same_user",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "same_legacy",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "other_auto",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "other_user",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "user_rejected",
+    "expected_action": "reject"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "unmapped",
+    "expected_action": "needs_review"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "same_auto",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "same_user",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "same_legacy",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "other_auto",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "other_user",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "user_rejected",
+    "expected_action": "reject"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "unmapped",
+    "expected_action": "needs_review"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "same_auto",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "same_user",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "same_legacy",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "other_auto",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "other_user",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "exact",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "user_rejected",
+    "expected_action": "reject"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "unmapped",
+    "expected_action": "auto_map"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "same_auto",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "same_user",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "same_legacy",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "other_auto",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "other_user",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "user_rejected",
+    "expected_action": "reject"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "unmapped",
+    "expected_action": "needs_review"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "same_auto",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "same_user",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "same_legacy",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "other_auto",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "other_user",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "user_rejected",
+    "expected_action": "reject"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "unmapped",
+    "expected_action": "needs_review"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "same_auto",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "same_user",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "same_legacy",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "other_auto",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "other_user",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "user_rejected",
+    "expected_action": "reject"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "unmapped",
+    "expected_action": "needs_review"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "same_auto",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "same_user",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "same_legacy",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "other_auto",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "other_user",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "strong",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "user_rejected",
+    "expected_action": "reject"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "unmapped",
+    "expected_action": "needs_review"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "same_auto",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "same_user",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "same_legacy",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "other_auto",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "other_user",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "user_rejected",
+    "expected_action": "reject"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "unmapped",
+    "expected_action": "needs_review"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "same_auto",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "same_user",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "same_legacy",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "other_auto",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "other_user",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "user_rejected",
+    "expected_action": "reject"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "unmapped",
+    "expected_action": "needs_review"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "same_auto",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "same_user",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "same_legacy",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "other_auto",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "other_user",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "user_rejected",
+    "expected_action": "reject"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "unmapped",
+    "expected_action": "needs_review"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "same_auto",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "same_user",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "same_legacy",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "other_auto",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "other_user",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "uncertain",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "user_rejected",
+    "expected_action": "reject"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "unmapped",
+    "expected_action": "reject"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "same_auto",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "same_user",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "same_legacy",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "other_auto",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "other_user",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": false,
+    "contradictions": false,
+    "state": "user_rejected",
+    "expected_action": "reject"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "unmapped",
+    "expected_action": "reject"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "same_auto",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "same_user",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "same_legacy",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "other_auto",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "other_user",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": false,
+    "contradictions": true,
+    "state": "user_rejected",
+    "expected_action": "reject"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "unmapped",
+    "expected_action": "reject"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "same_auto",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "same_user",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "same_legacy",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "other_auto",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "other_user",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": true,
+    "contradictions": false,
+    "state": "user_rejected",
+    "expected_action": "reject"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "unmapped",
+    "expected_action": "reject"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "same_auto",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "same_user",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "same_legacy",
+    "expected_action": "keep_existing"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "other_auto",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "other_user",
+    "expected_action": "conflict"
+  },
+  {
+    "matcher": "reject",
+    "anomaly": true,
+    "contradictions": true,
+    "state": "user_rejected",
+    "expected_action": "reject"
+  }
+]

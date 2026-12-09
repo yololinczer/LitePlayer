@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "capabilities": [
+    "search",
+    "metadata",
+    "playback",
+    "library_read",
+    "playlist_read",
+    "playlist_write"
+  ],
+  "providers": [
+    {
+      "provider": "local",
+      "support": {
+        "search": "supported",
+        "metadata": "supported",
+        "playback": "supported",
+        "library_read": "supported",
+        "playlist_read": "unsupported",
+        "playlist_write": "unsupported"
+      },
+      "references": {
+        "search": [
+          "services/library_service.py:320",
+          "core/local_library.py:115"
+        ],
+        "metadata": [
+          "services/library_service.py:87",
+          "core/track_adapters.py:canonical_from_local_track"
+        ],
+        "playback": [
+          "ui/main_window.py:2298",
+          "core/track_adapters.py:legacy_track_from_canonical"
+        ],
+        "library_read": [
+          "core/local_library.py:130",
+          "services/library_service.py:316"
+        ],
+        "playlist_read": [
+          "integrations/playlist_manager.py:41"
+        ],
+        "playlist_write": [
+          "integrations/playlist_manager.py:57"
+        ]
+      }
+    },
+    {
+      "provider": "ytmusic",
+      "support": {
+        "search": "supported",
+        "metadata": "supported",
+        "playback": "supported",
+        "library_read": "unsupported",
+        "playlist_read": "supported",
+        "playlist_write": "unsupported"
+      },
+      "references": {
+        "search": [
+          "services/streamer.py:514",
+          "services/streamer.py:120"
+        ],
+        "metadata": [
+          "services/streamer.py:617",
+          "integrations/search_integration.py:345"
+        ],
+        "playback": [
+          "core/track_adapters.py:legacy_track_from_canonical",
+          "services/streamer.py:951"
+        ],
+        "library_read": [
+          "services/streamer.py:529"
+        ],
+        "playlist_read": [
+          "integrations/search_integration.py:408",
+          "integrations/search_integration.py:468"
+        ],
+        "playlist_write": [
+          "integrations/playlist_manager.py:57"
+        ]
+      }
+    },
+    {
+      "provider": "youtube",
+      "support": {
+        "search": "unsupported",
+        "metadata": "supported",
+        "playback": "supported",
+        "library_read": "unsupported",
+        "playlist_read": "supported",
+        "playlist_write": "unsupported"
+      },
+      "references": {
+        "search": [
+          "services/streamer.py:120",
+          "services/streamer.py:453",
+          "services/streamer.py:817"
+        ],
+        "metadata": [
+          "services/streamer.py:998",
+          "core/track_adapters.py:canonical_from_legacy_track"
+        ],
+        "playback": [
+          "services/streamer.py:951"
+        ],
+        "library_read": [
+          "services/streamer.py:951"
+        ],
+        "playlist_read": [
+          "integrations/search_integration.py:408",
+          "integrations/search_integration.py:468"
+        ],
+        "playlist_write": [
+          "integrations/playlist_manager.py:57"
+        ]
+      }
+    },
+    {
+      "provider": "spotify",
+      "support": {
+        "search": "unknown",
+        "metadata": "unknown",
+        "playback": "unknown",
+        "library_read": "unknown",
+        "playlist_read": "unknown",
+        "playlist_write": "unknown"
+      },
+      "references": {
+        "search": [
+          "core/canonical_tracks.py:17",
+          "core/track_adapters.py:legacy_track_from_canonical"
+        ],
+        "metadata": [
+          "core/canonical_tracks.py:17",
+          "core/track_adapters.py:legacy_track_from_canonical"
+        ],
+        "playback": [
+          "core/canonical_tracks.py:17",
+          "core/track_adapters.py:legacy_track_from_canonical"
+        ],
+        "library_read": [
+          "core/canonical_tracks.py:17",
+          "core/track_adapters.py:legacy_track_from_canonical"
+        ],
+        "playlist_read": [
+          "core/canonical_tracks.py:17",
+          "core/track_adapters.py:legacy_track_from_canonical"
+        ],
+        "playlist_write": [
+          "core/canonical_tracks.py:17",
+          "core/track_adapters.py:legacy_track_from_canonical"
+        ]
+      }
+    }
+  ]
+}

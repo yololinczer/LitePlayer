@@ -1,0 +1,1868 @@
+{
+  "kind": "retained host observations, diagnostic only",
+  "cases": {
+    "compressible-fsync-0": {
+      "source_sha256": "668fa5c486bd512a783df56646607c8f66dee03cd2d5ecaa8ce1947f03cf6d0b",
+      "observations": [
+        {
+          "stage": "ready",
+          "proc": {
+            "rchar": 1347756,
+            "wchar": 149,
+            "syscr": 223,
+            "syscw": 3,
+            "read_bytes": 45056,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "immediate_after_io",
+          "proc": {
+            "rchar": 1347871,
+            "wchar": 8388969,
+            "syscr": 226,
+            "syscw": 6,
+            "read_bytes": 45056,
+            "write_bytes": 8388608,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "terminal",
+          "proc": {
+            "rchar": 1347986,
+            "wchar": 8389132,
+            "syscr": 229,
+            "syscw": 8,
+            "read_bytes": 45056,
+            "write_bytes": 8388608,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "diagnostic_fsync",
+          "proc": {
+            "rchar": 1348101,
+            "wchar": 8389292,
+            "syscr": 232,
+            "syscw": 10,
+            "read_bytes": 45056,
+            "write_bytes": 8421376,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {
+              "8:0": {
+                "rbytes": 0,
+                "wbytes": 299008,
+                "rios": 0,
+                "wios": 68,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {
+              "8:0": {
+                "rbytes": 0,
+                "wbytes": 299008,
+                "rios": 0,
+                "wios": 68,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        }
+      ],
+      "child": null,
+      "after_exit": {
+        "pids_current": 0,
+        "io": {
+          "8:0": {
+            "rbytes": 0,
+            "wbytes": 299008,
+            "rios": 0,
+            "wios": 68,
+            "dbytes": 0,
+            "dios": 0
+          }
+        }
+      },
+      "after_external_fsync": {
+        "io": {
+          "8:0": {
+            "rbytes": 0,
+            "wbytes": 299008,
+            "rios": 0,
+            "wios": 68,
+            "dbytes": 0,
+            "dios": 0
+          }
+        }
+      },
+      "worker_reports": [
+        {
+          "stage": "READY"
+        },
+        {
+          "stage": "WROTE",
+          "actual_syscall_bytes": 8388608,
+          "child_pid": null
+        },
+        {
+          "stage": "TERMINAL"
+        },
+        {
+          "stage": "FSYNC"
+        }
+      ]
+    },
+    "compressible-fsync-1": {
+      "source_sha256": "843d641c62f9cc7f314a77088cf0125f3755355fb4c3cd8acf121a904b903517",
+      "observations": [
+        {
+          "stage": "ready",
+          "proc": {
+            "rchar": 1347755,
+            "wchar": 145,
+            "syscr": 223,
+            "syscw": 3,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "immediate_after_io",
+          "proc": {
+            "rchar": 1347866,
+            "wchar": 8388961,
+            "syscr": 226,
+            "syscw": 6,
+            "read_bytes": 0,
+            "write_bytes": 8388608,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "terminal",
+          "proc": {
+            "rchar": 1347977,
+            "wchar": 8389120,
+            "syscr": 229,
+            "syscw": 8,
+            "read_bytes": 0,
+            "write_bytes": 8388608,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "diagnostic_fsync",
+          "proc": {
+            "rchar": 1348088,
+            "wchar": 8389276,
+            "syscr": 232,
+            "syscw": 10,
+            "read_bytes": 0,
+            "write_bytes": 8404992,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {
+              "8:0": {
+                "rbytes": 0,
+                "wbytes": 331776,
+                "rios": 0,
+                "wios": 70,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {
+              "8:0": {
+                "rbytes": 0,
+                "wbytes": 331776,
+                "rios": 0,
+                "wios": 70,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        }
+      ],
+      "child": null,
+      "after_exit": {
+        "pids_current": 0,
+        "io": {
+          "8:0": {
+            "rbytes": 0,
+            "wbytes": 331776,
+            "rios": 0,
+            "wios": 70,
+            "dbytes": 0,
+            "dios": 0
+          }
+        }
+      },
+      "after_external_fsync": {
+        "io": {
+          "8:0": {
+            "rbytes": 0,
+            "wbytes": 331776,
+            "rios": 0,
+            "wios": 70,
+            "dbytes": 0,
+            "dios": 0
+          }
+        }
+      },
+      "worker_reports": [
+        {
+          "stage": "READY"
+        },
+        {
+          "stage": "WROTE",
+          "actual_syscall_bytes": 8388608,
+          "child_pid": null
+        },
+        {
+          "stage": "TERMINAL"
+        },
+        {
+          "stage": "FSYNC"
+        }
+      ]
+    },
+    "compressible-fsync-2": {
+      "source_sha256": "ebd692a011b6939eec51a5288eb95567177c14a3bd08c43e3186c90da28746dc",
+      "observations": [
+        {
+          "stage": "ready",
+          "proc": {
+            "rchar": 1347749,
+            "wchar": 145,
+            "syscr": 223,
+            "syscw": 3,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "immediate_after_io",
+          "proc": {
+            "rchar": 1347860,
+            "wchar": 8388961,
+            "syscr": 226,
+            "syscw": 6,
+            "read_bytes": 0,
+            "write_bytes": 8388608,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "terminal",
+          "proc": {
+            "rchar": 1347971,
+            "wchar": 8389120,
+            "syscr": 229,
+            "syscw": 8,
+            "read_bytes": 0,
+            "write_bytes": 8388608,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "diagnostic_fsync",
+          "proc": {
+            "rchar": 1348082,
+            "wchar": 8389276,
+            "syscr": 232,
+            "syscw": 10,
+            "read_bytes": 0,
+            "write_bytes": 8454144,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {
+              "8:0": {
+                "rbytes": 0,
+                "wbytes": 331776,
+                "rios": 0,
+                "wios": 70,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {
+              "8:0": {
+                "rbytes": 0,
+                "wbytes": 331776,
+                "rios": 0,
+                "wios": 70,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        }
+      ],
+      "child": null,
+      "after_exit": {
+        "pids_current": 0,
+        "io": {
+          "8:0": {
+            "rbytes": 0,
+            "wbytes": 331776,
+            "rios": 0,
+            "wios": 70,
+            "dbytes": 0,
+            "dios": 0
+          }
+        }
+      },
+      "after_external_fsync": {
+        "io": {
+          "8:0": {
+            "rbytes": 0,
+            "wbytes": 331776,
+            "rios": 0,
+            "wios": 70,
+            "dbytes": 0,
+            "dios": 0
+          }
+        }
+      },
+      "worker_reports": [
+        {
+          "stage": "READY"
+        },
+        {
+          "stage": "WROTE",
+          "actual_syscall_bytes": 8388608,
+          "child_pid": null
+        },
+        {
+          "stage": "TERMINAL"
+        },
+        {
+          "stage": "FSYNC"
+        }
+      ]
+    },
+    "delete": {
+      "source_sha256": "18308b0b82931890277116dd74ecfae013a8daa819555c050d482b71e31fdb2b",
+      "observations": [
+        {
+          "stage": "ready",
+          "proc": {
+            "rchar": 1347749,
+            "wchar": 145,
+            "syscr": 223,
+            "syscw": 3,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "immediate_after_io",
+          "proc": {
+            "rchar": 1347860,
+            "wchar": 8388961,
+            "syscr": 226,
+            "syscw": 6,
+            "read_bytes": 0,
+            "write_bytes": 8388608,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "terminal",
+          "proc": {
+            "rchar": 1347971,
+            "wchar": 8389120,
+            "syscr": 229,
+            "syscw": 8,
+            "read_bytes": 0,
+            "write_bytes": 8388608,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "diagnostic_fsync",
+          "proc": {
+            "rchar": 1348082,
+            "wchar": 8389276,
+            "syscr": 232,
+            "syscw": 10,
+            "read_bytes": 0,
+            "write_bytes": 8388608,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        }
+      ],
+      "child": null,
+      "after_exit": {
+        "pids_current": 0,
+        "io": {}
+      },
+      "after_external_fsync": null,
+      "worker_reports": [
+        {
+          "stage": "READY"
+        },
+        {
+          "stage": "WROTE",
+          "actual_syscall_bytes": 8388608,
+          "child_pid": null
+        },
+        {
+          "stage": "TERMINAL"
+        },
+        {
+          "stage": "FSYNC"
+        }
+      ]
+    },
+    "large-buffered": {
+      "source_sha256": "43bd3e2151ee9f4b8835e1cabd37e4a4634dc37064534f7893a41517d9d32dc5",
+      "observations": [
+        {
+          "stage": "ready",
+          "proc": {
+            "rchar": 1347755,
+            "wchar": 145,
+            "syscr": 223,
+            "syscw": 3,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "immediate_after_io",
+          "proc": {
+            "rchar": 1347866,
+            "wchar": 8388961,
+            "syscr": 226,
+            "syscw": 6,
+            "read_bytes": 0,
+            "write_bytes": 8388608,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "terminal",
+          "proc": {
+            "rchar": 1347977,
+            "wchar": 8389120,
+            "syscr": 229,
+            "syscw": 8,
+            "read_bytes": 0,
+            "write_bytes": 8388608,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        }
+      ],
+      "child": null,
+      "after_exit": {
+        "pids_current": 0,
+        "io": {}
+      },
+      "after_external_fsync": {
+        "io": {
+          "8:0": {
+            "rbytes": 0,
+            "wbytes": 8388608,
+            "rios": 0,
+            "wios": 2,
+            "dbytes": 0,
+            "dios": 0
+          }
+        }
+      },
+      "worker_reports": [
+        {
+          "stage": "READY"
+        },
+        {
+          "stage": "WROTE",
+          "actual_syscall_bytes": 8388608,
+          "child_pid": null
+        },
+        {
+          "stage": "TERMINAL"
+        }
+      ]
+    },
+    "pure-io-child": {
+      "source_sha256": "bc9b671340c1459e832ed1e4b5625328202945b0a39d186b6bd4d8f76d6b5a57",
+      "observations": [
+        {
+          "stage": "ready",
+          "proc": {
+            "rchar": 1347752,
+            "wchar": 145,
+            "syscr": 223,
+            "syscw": 3,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "immediate_after_io",
+          "proc": {
+            "rchar": 5542479,
+            "wchar": 350,
+            "syscr": 231,
+            "syscw": 5,
+            "read_bytes": 3145728,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {
+              "8:0": {
+                "rbytes": 3145728,
+                "wbytes": 0,
+                "rios": 6,
+                "wios": 0,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 2
+          },
+          "after": {
+            "io": {
+              "8:0": {
+                "rbytes": 3145728,
+                "wbytes": 0,
+                "rios": 6,
+                "wios": 0,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 2
+          }
+        },
+        {
+          "stage": "terminal",
+          "proc": {
+            "rchar": 5542586,
+            "wchar": 505,
+            "syscr": 234,
+            "syscw": 7,
+            "read_bytes": 3145728,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {
+              "8:0": {
+                "rbytes": 3145728,
+                "wbytes": 0,
+                "rios": 6,
+                "wios": 0,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 2
+          },
+          "after": {
+            "io": {
+              "8:0": {
+                "rbytes": 3145728,
+                "wbytes": 0,
+                "rios": 6,
+                "wios": 0,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 2
+          }
+        }
+      ],
+      "child": {
+        "pid": 29262,
+        "reaped": true,
+        "absent_from_proc": true,
+        "pss_bytes": null,
+        "uss_bytes": null,
+        "context_switches": null
+      },
+      "after_exit": {
+        "pids_current": 0,
+        "io": {
+          "8:0": {
+            "rbytes": 3145728,
+            "wbytes": 0,
+            "rios": 6,
+            "wios": 0,
+            "dbytes": 0,
+            "dios": 0
+          }
+        }
+      },
+      "after_external_fsync": {
+        "io": {
+          "8:0": {
+            "rbytes": 3145728,
+            "wbytes": 0,
+            "rios": 6,
+            "wios": 0,
+            "dbytes": 0,
+            "dios": 0
+          }
+        }
+      },
+      "worker_reports": [
+        {
+          "stage": "READY"
+        },
+        {
+          "stage": "WROTE",
+          "actual_syscall_bytes": 4194304,
+          "child_pid": 29262
+        },
+        {
+          "stage": "TERMINAL"
+        }
+      ]
+    },
+    "random-fsync-0": {
+      "source_sha256": "db505c49ae0a750122b162dcd21e3b933b3be97415cabe78ebecad16271239f7",
+      "observations": [
+        {
+          "stage": "ready",
+          "proc": {
+            "rchar": 1347749,
+            "wchar": 145,
+            "syscr": 223,
+            "syscw": 3,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "immediate_after_io",
+          "proc": {
+            "rchar": 1347860,
+            "wchar": 8388961,
+            "syscr": 226,
+            "syscw": 6,
+            "read_bytes": 0,
+            "write_bytes": 8388608,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "terminal",
+          "proc": {
+            "rchar": 1347971,
+            "wchar": 8389120,
+            "syscr": 229,
+            "syscw": 8,
+            "read_bytes": 0,
+            "write_bytes": 8388608,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "diagnostic_fsync",
+          "proc": {
+            "rchar": 1348082,
+            "wchar": 8389276,
+            "syscr": 232,
+            "syscw": 10,
+            "read_bytes": 0,
+            "write_bytes": 8437760,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {
+              "8:0": {
+                "rbytes": 0,
+                "wbytes": 8458240,
+                "rios": 0,
+                "wios": 8,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {
+              "8:0": {
+                "rbytes": 0,
+                "wbytes": 8458240,
+                "rios": 0,
+                "wios": 8,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        }
+      ],
+      "child": null,
+      "after_exit": {
+        "pids_current": 0,
+        "io": {
+          "8:0": {
+            "rbytes": 0,
+            "wbytes": 8458240,
+            "rios": 0,
+            "wios": 8,
+            "dbytes": 0,
+            "dios": 0
+          }
+        }
+      },
+      "after_external_fsync": {
+        "io": {
+          "8:0": {
+            "rbytes": 0,
+            "wbytes": 8458240,
+            "rios": 0,
+            "wios": 8,
+            "dbytes": 0,
+            "dios": 0
+          }
+        }
+      },
+      "worker_reports": [
+        {
+          "stage": "READY"
+        },
+        {
+          "stage": "WROTE",
+          "actual_syscall_bytes": 8388608,
+          "child_pid": null
+        },
+        {
+          "stage": "TERMINAL"
+        },
+        {
+          "stage": "FSYNC"
+        }
+      ]
+    },
+    "random-fsync-1": {
+      "source_sha256": "93203b6f5b75c5f78cb90c2aeea51f2371f82b56caadb305592bfb40e2fdbd14",
+      "observations": [
+        {
+          "stage": "ready",
+          "proc": {
+            "rchar": 1347749,
+            "wchar": 145,
+            "syscr": 223,
+            "syscw": 3,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "immediate_after_io",
+          "proc": {
+            "rchar": 1347860,
+            "wchar": 8388961,
+            "syscr": 226,
+            "syscw": 6,
+            "read_bytes": 0,
+            "write_bytes": 8388608,
+            "cancelled_write_bytes": 0
+          },
+          "before": null,
+          "after": {
+            "io": {
+              "8:0": {
+                "rbytes": 0,
+                "wbytes": 4194304,
+                "rios": 0,
+                "wios": 1,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "terminal",
+          "proc": {
+            "rchar": 1347971,
+            "wchar": 8389120,
+            "syscr": 229,
+            "syscw": 8,
+            "read_bytes": 0,
+            "write_bytes": 8388608,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {
+              "8:0": {
+                "rbytes": 0,
+                "wbytes": 8388608,
+                "rios": 0,
+                "wios": 2,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {
+              "8:0": {
+                "rbytes": 0,
+                "wbytes": 8388608,
+                "rios": 0,
+                "wios": 2,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "diagnostic_fsync",
+          "proc": {
+            "rchar": 1348082,
+            "wchar": 8389276,
+            "syscr": 232,
+            "syscw": 10,
+            "read_bytes": 0,
+            "write_bytes": 8437760,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {
+              "8:0": {
+                "rbytes": 0,
+                "wbytes": 8474624,
+                "rios": 0,
+                "wios": 9,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {
+              "8:0": {
+                "rbytes": 0,
+                "wbytes": 8474624,
+                "rios": 0,
+                "wios": 9,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        }
+      ],
+      "child": null,
+      "after_exit": {
+        "pids_current": 0,
+        "io": {
+          "8:0": {
+            "rbytes": 0,
+            "wbytes": 8474624,
+            "rios": 0,
+            "wios": 9,
+            "dbytes": 0,
+            "dios": 0
+          }
+        }
+      },
+      "after_external_fsync": {
+        "io": {
+          "8:0": {
+            "rbytes": 0,
+            "wbytes": 8474624,
+            "rios": 0,
+            "wios": 9,
+            "dbytes": 0,
+            "dios": 0
+          }
+        }
+      },
+      "worker_reports": [
+        {
+          "stage": "READY"
+        },
+        {
+          "stage": "WROTE",
+          "actual_syscall_bytes": 8388608,
+          "child_pid": null
+        },
+        {
+          "stage": "TERMINAL"
+        },
+        {
+          "stage": "FSYNC"
+        }
+      ]
+    },
+    "random-fsync-2": {
+      "source_sha256": "2a70a38bad83bf0e322035be6ab1e0cd57f2eb8dac9d726e897c1f9ef890ea0f",
+      "observations": [
+        {
+          "stage": "ready",
+          "proc": {
+            "rchar": 1347749,
+            "wchar": 145,
+            "syscr": 223,
+            "syscw": 3,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "immediate_after_io",
+          "proc": {
+            "rchar": 1347860,
+            "wchar": 8388961,
+            "syscr": 226,
+            "syscw": 6,
+            "read_bytes": 0,
+            "write_bytes": 8388608,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "terminal",
+          "proc": {
+            "rchar": 1347971,
+            "wchar": 8389120,
+            "syscr": 229,
+            "syscw": 8,
+            "read_bytes": 0,
+            "write_bytes": 8388608,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "diagnostic_fsync",
+          "proc": {
+            "rchar": 1348082,
+            "wchar": 8389276,
+            "syscr": 232,
+            "syscw": 10,
+            "read_bytes": 0,
+            "write_bytes": 8437760,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {
+              "8:0": {
+                "rbytes": 0,
+                "wbytes": 8491008,
+                "rios": 0,
+                "wios": 10,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {
+              "8:0": {
+                "rbytes": 0,
+                "wbytes": 8491008,
+                "rios": 0,
+                "wios": 10,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        }
+      ],
+      "child": null,
+      "after_exit": {
+        "pids_current": 0,
+        "io": {
+          "8:0": {
+            "rbytes": 0,
+            "wbytes": 8491008,
+            "rios": 0,
+            "wios": 10,
+            "dbytes": 0,
+            "dios": 0
+          }
+        }
+      },
+      "after_external_fsync": {
+        "io": {
+          "8:0": {
+            "rbytes": 0,
+            "wbytes": 8491008,
+            "rios": 0,
+            "wios": 10,
+            "dbytes": 0,
+            "dios": 0
+          }
+        }
+      },
+      "worker_reports": [
+        {
+          "stage": "READY"
+        },
+        {
+          "stage": "WROTE",
+          "actual_syscall_bytes": 8388608,
+          "child_pid": null
+        },
+        {
+          "stage": "TERMINAL"
+        },
+        {
+          "stage": "FSYNC"
+        }
+      ]
+    },
+    "random-fsync-3": {
+      "source_sha256": "531299828a40a21008af7e70f543dcb4fb23cd54db3ee0776e3370dae1da5de6",
+      "observations": [
+        {
+          "stage": "ready",
+          "proc": {
+            "rchar": 1347755,
+            "wchar": 145,
+            "syscr": 223,
+            "syscw": 3,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "immediate_after_io",
+          "proc": {
+            "rchar": 1347866,
+            "wchar": 8388961,
+            "syscr": 226,
+            "syscw": 6,
+            "read_bytes": 0,
+            "write_bytes": 8388608,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "terminal",
+          "proc": {
+            "rchar": 1347977,
+            "wchar": 8389120,
+            "syscr": 229,
+            "syscw": 8,
+            "read_bytes": 0,
+            "write_bytes": 8388608,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "diagnostic_fsync",
+          "proc": {
+            "rchar": 1348088,
+            "wchar": 8389276,
+            "syscr": 232,
+            "syscw": 10,
+            "read_bytes": 0,
+            "write_bytes": 8404992,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {
+              "8:0": {
+                "rbytes": 0,
+                "wbytes": 8425472,
+                "rios": 0,
+                "wios": 6,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {
+              "8:0": {
+                "rbytes": 0,
+                "wbytes": 8425472,
+                "rios": 0,
+                "wios": 6,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        }
+      ],
+      "child": null,
+      "after_exit": {
+        "pids_current": 0,
+        "io": {
+          "8:0": {
+            "rbytes": 0,
+            "wbytes": 8425472,
+            "rios": 0,
+            "wios": 6,
+            "dbytes": 0,
+            "dios": 0
+          }
+        }
+      },
+      "after_external_fsync": {
+        "io": {
+          "8:0": {
+            "rbytes": 0,
+            "wbytes": 8425472,
+            "rios": 0,
+            "wios": 6,
+            "dbytes": 0,
+            "dios": 0
+          }
+        }
+      },
+      "worker_reports": [
+        {
+          "stage": "READY"
+        },
+        {
+          "stage": "WROTE",
+          "actual_syscall_bytes": 8388608,
+          "child_pid": null
+        },
+        {
+          "stage": "TERMINAL"
+        },
+        {
+          "stage": "FSYNC"
+        }
+      ]
+    },
+    "root-read-control": {
+      "source_sha256": "76e2df534f9f739041ad127cd2dc51bf3e8e6d7acbd66d9f0f8268ecd0ef82b1",
+      "observations": [
+        {
+          "stage": "ready",
+          "proc": {
+            "rchar": 1347752,
+            "wchar": 145,
+            "syscr": 223,
+            "syscw": 3,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "immediate_after_io",
+          "proc": {
+            "rchar": 5542163,
+            "wchar": 349,
+            "syscr": 230,
+            "syscw": 5,
+            "read_bytes": 3145728,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {
+              "8:0": {
+                "rbytes": 3145728,
+                "wbytes": 0,
+                "rios": 6,
+                "wios": 0,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {
+              "8:0": {
+                "rbytes": 3145728,
+                "wbytes": 0,
+                "rios": 6,
+                "wios": 0,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "terminal",
+          "proc": {
+            "rchar": 5542270,
+            "wchar": 504,
+            "syscr": 233,
+            "syscw": 7,
+            "read_bytes": 3145728,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {
+              "8:0": {
+                "rbytes": 3145728,
+                "wbytes": 0,
+                "rios": 6,
+                "wios": 0,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {
+              "8:0": {
+                "rbytes": 3145728,
+                "wbytes": 0,
+                "rios": 6,
+                "wios": 0,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        }
+      ],
+      "child": null,
+      "after_exit": {
+        "pids_current": 0,
+        "io": {
+          "8:0": {
+            "rbytes": 3145728,
+            "wbytes": 0,
+            "rios": 6,
+            "wios": 0,
+            "dbytes": 0,
+            "dios": 0
+          }
+        }
+      },
+      "after_external_fsync": {
+        "io": {
+          "8:0": {
+            "rbytes": 3145728,
+            "wbytes": 0,
+            "rios": 6,
+            "wios": 0,
+            "dbytes": 0,
+            "dios": 0
+          }
+        }
+      },
+      "worker_reports": [
+        {
+          "stage": "READY"
+        },
+        {
+          "stage": "WROTE",
+          "actual_syscall_bytes": 4194304,
+          "child_pid": null
+        },
+        {
+          "stage": "TERMINAL"
+        }
+      ]
+    },
+    "small-buffered": {
+      "source_sha256": "202e653dfa22d30feb35ba3973cae68ce09d27e3b5224130e13cfe90d3d9cfd7",
+      "observations": [
+        {
+          "stage": "ready",
+          "proc": {
+            "rchar": 1347749,
+            "wchar": 145,
+            "syscr": 223,
+            "syscw": 3,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "immediate_after_io",
+          "proc": {
+            "rchar": 1347864,
+            "wchar": 8388965,
+            "syscr": 226,
+            "syscw": 32646,
+            "read_bytes": 0,
+            "write_bytes": 8388608,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "terminal",
+          "proc": {
+            "rchar": 1347979,
+            "wchar": 8389128,
+            "syscr": 229,
+            "syscw": 32648,
+            "read_bytes": 0,
+            "write_bytes": 8388608,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        }
+      ],
+      "child": null,
+      "after_exit": {
+        "pids_current": 0,
+        "io": {}
+      },
+      "after_external_fsync": {
+        "io": {
+          "8:0": {
+            "rbytes": 0,
+            "wbytes": 262144,
+            "rios": 0,
+            "wios": 64,
+            "dbytes": 0,
+            "dios": 0
+          }
+        }
+      },
+      "worker_reports": [
+        {
+          "stage": "READY"
+        },
+        {
+          "stage": "WROTE",
+          "actual_syscall_bytes": 8388608,
+          "child_pid": null
+        },
+        {
+          "stage": "TERMINAL"
+        }
+      ]
+    },
+    "truncate": {
+      "source_sha256": "3c6ba0b2c68a1275553f30d7469e0d1e093075d5ef59c7498f9e7e01d01694f5",
+      "observations": [
+        {
+          "stage": "ready",
+          "proc": {
+            "rchar": 1347752,
+            "wchar": 145,
+            "syscr": 223,
+            "syscw": 3,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "immediate_after_io",
+          "proc": {
+            "rchar": 1347863,
+            "wchar": 8388961,
+            "syscr": 226,
+            "syscw": 6,
+            "read_bytes": 0,
+            "write_bytes": 8388608,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "terminal",
+          "proc": {
+            "rchar": 1347974,
+            "wchar": 8389120,
+            "syscr": 229,
+            "syscw": 8,
+            "read_bytes": 0,
+            "write_bytes": 8388608,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {},
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        },
+        {
+          "stage": "diagnostic_fsync",
+          "proc": {
+            "rchar": 1348085,
+            "wchar": 8389276,
+            "syscr": 232,
+            "syscw": 10,
+            "read_bytes": 0,
+            "write_bytes": 8404992,
+            "cancelled_write_bytes": 0
+          },
+          "before": {
+            "io": {
+              "8:0": {
+                "rbytes": 0,
+                "wbytes": 69632,
+                "rios": 0,
+                "wios": 6,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 1
+          },
+          "after": {
+            "io": {
+              "8:0": {
+                "rbytes": 0,
+                "wbytes": 69632,
+                "rios": 0,
+                "wios": 6,
+                "dbytes": 0,
+                "dios": 0
+              }
+            },
+            "pids_current": 1,
+            "pids_peak": 1
+          }
+        }
+      ],
+      "child": null,
+      "after_exit": {
+        "pids_current": 0,
+        "io": {
+          "8:0": {
+            "rbytes": 0,
+            "wbytes": 69632,
+            "rios": 0,
+            "wios": 6,
+            "dbytes": 0,
+            "dios": 0
+          }
+        }
+      },
+      "after_external_fsync": {
+        "io": {
+          "8:0": {
+            "rbytes": 0,
+            "wbytes": 69632,
+            "rios": 0,
+            "wios": 6,
+            "dbytes": 0,
+            "dios": 0
+          }
+        }
+      },
+      "worker_reports": [
+        {
+          "stage": "READY"
+        },
+        {
+          "stage": "WROTE",
+          "actual_syscall_bytes": 8388608,
+          "child_pid": null
+        },
+        {
+          "stage": "TERMINAL"
+        },
+        {
+          "stage": "FSYNC"
+        }
+      ]
+    }
+  }
+}

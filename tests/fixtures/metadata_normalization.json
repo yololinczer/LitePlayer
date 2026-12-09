@@ -1,0 +1,3461 @@
+[
+  {
+    "id": "production-001",
+    "category": "production",
+    "operation": "title",
+    "input": "Live (Remix)",
+    "expected": {
+      "title": "live (remix)",
+      "title_core": "live",
+      "featured_artists": [],
+      "version_hints": [
+        "remix"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "remix"
+      ]
+    },
+    "provenance": "tests/test_canonical_foundation.py:test_ytmusic_real_dataclass_and_raw_search_payload"
+  },
+  {
+    "id": "production-002",
+    "category": "production",
+    "operation": "title",
+    "input": "Song (Live)",
+    "expected": {
+      "title": "song (live)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "live"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "live"
+      ]
+    },
+    "provenance": "tests/test_lyrics_scenarios.py:test_metadata_artist_version_and_duration_are_separate_cache_keys"
+  },
+  {
+    "id": "production-003",
+    "category": "production",
+    "operation": "title",
+    "input": "Song Radio Edit",
+    "expected": {
+      "title": "song radio edit",
+      "title_core": "song radio edit",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "tests/test_lyrics_scenarios.py:test_lrclib_get_and_search_reject_other_artist_version_duration"
+  },
+  {
+    "id": "production-004",
+    "category": "production",
+    "operation": "title",
+    "input": "音楽 🎵",
+    "expected": {
+      "title": "音楽 🎵",
+      "title_core": "音楽 🎵",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "tests/test_canonical_foundation.py:test_local_adapter_uses_existing_path_not_metadata"
+  },
+  {
+    "id": "production-005",
+    "category": "production",
+    "operation": "features",
+    "input": "Artist feat. Guest, Other",
+    "expected": [
+      "artist",
+      [
+        "guest, other"
+      ]
+    ],
+    "provenance": "tests/test_recommendation_scenarios.py:test_artist_normalization_case_spaces_and_earliest_collaboration"
+  },
+  {
+    "id": "production-006",
+    "category": "production",
+    "operation": "features",
+    "input": "Artist ft. Guest",
+    "expected": [
+      "artist",
+      [
+        "guest"
+      ]
+    ],
+    "provenance": "tests/test_recommendation_scenarios.py:test_artist_normalization_case_spaces_and_earliest_collaboration"
+  },
+  {
+    "id": "production-007",
+    "category": "production",
+    "operation": "artist",
+    "input": "ARTIST - Topic",
+    "expected": "artist - topic",
+    "provenance": "tests/test_recommendation_scenarios.py:test_artist_normalization_case_spaces_and_earliest_collaboration"
+  },
+  {
+    "id": "production-008",
+    "category": "production",
+    "operation": "artist",
+    "input": "Artist & Other",
+    "expected": "artist & other",
+    "provenance": "tests/test_recommendation_scenarios.py:test_artist_normalization_case_spaces_and_earliest_collaboration"
+  },
+  {
+    "id": "production-009",
+    "category": "production",
+    "operation": "artist",
+    "input": "A, B",
+    "expected": "a, b",
+    "provenance": "tests/test_canonical_foundation.py:test_categorized_search_preserves_ms_and_artist_display_as_one_name"
+  },
+  {
+    "id": "production-010",
+    "category": "production",
+    "operation": "artist",
+    "input": "Björk",
+    "expected": "björk",
+    "provenance": "tests/test_canonical_foundation.py:test_local_adapter_uses_existing_path_not_metadata"
+  },
+  {
+    "id": "production-011",
+    "category": "production",
+    "operation": "album",
+    "input": "Album",
+    "expected": "album",
+    "provenance": "tests/test_canonical_foundation.py:test_ytmusic_real_dataclass_and_raw_search_payload"
+  },
+  {
+    "id": "production-012",
+    "category": "production",
+    "operation": "duration",
+    "input": "3:12",
+    "expected": 192000,
+    "provenance": "tests/test_canonical_foundation.py:test_ytmusic_real_dataclass_and_raw_search_payload",
+    "unit": "clock"
+  },
+  {
+    "id": "production-013",
+    "category": "production",
+    "operation": "duration",
+    "input": 2.5,
+    "expected": 2500,
+    "provenance": "tests/test_canonical_foundation.py:test_local_adapter_uses_existing_path_not_metadata",
+    "unit": "seconds"
+  },
+  {
+    "id": "production-014",
+    "category": "production",
+    "operation": "duration",
+    "input": 123456,
+    "expected": 123456,
+    "provenance": "tests/test_canonical_foundation.py:test_categorized_search_preserves_ms_and_artist_display_as_one_name",
+    "unit": "milliseconds"
+  },
+  {
+    "id": "adversarial-015",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "Live Forever",
+    "expected": {
+      "title": "live forever",
+      "title_core": "live forever",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-016",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "Cover Me",
+    "expected": {
+      "title": "cover me",
+      "title_core": "cover me",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-017",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "Demo",
+    "expected": {
+      "title": "demo",
+      "title_core": "demo",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-018",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "Acoustic",
+    "expected": {
+      "title": "acoustic",
+      "title_core": "acoustic",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-019",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "Remix",
+    "expected": {
+      "title": "remix",
+      "title_core": "remix",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-020",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "Edit",
+    "expected": {
+      "title": "edit",
+      "title_core": "edit",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-021",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "Remix to Ignition",
+    "expected": {
+      "title": "remix to ignition",
+      "title_core": "remix to ignition",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-022",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "The Sound of Silence - Live?",
+    "expected": {
+      "title": "the sound of silence - live?",
+      "title_core": "the sound of silence - live?",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-023",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "Live",
+    "expected": {
+      "title": "live",
+      "title_core": "live",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-024",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "Instrumental",
+    "expected": {
+      "title": "instrumental",
+      "title_core": "instrumental",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-025",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "Karaoke",
+    "expected": {
+      "title": "karaoke",
+      "title_core": "karaoke",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-026",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "Nightcore",
+    "expected": {
+      "title": "nightcore",
+      "title_core": "nightcore",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-027",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "Reverb",
+    "expected": {
+      "title": "reverb",
+      "title_core": "reverb",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-028",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "Session",
+    "expected": {
+      "title": "session",
+      "title_core": "session",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-029",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "Concert",
+    "expected": {
+      "title": "concert",
+      "title_core": "concert",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-030",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "Audio",
+    "expected": {
+      "title": "audio",
+      "title_core": "audio",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-031",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "Lyrics",
+    "expected": {
+      "title": "lyrics",
+      "title_core": "lyrics",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-032",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "HD",
+    "expected": {
+      "title": "hd",
+      "title_core": "hd",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-033",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "4K",
+    "expected": {
+      "title": "4k",
+      "title_core": "4k",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-034",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "(Live)",
+    "expected": {
+      "title": "(live)",
+      "title_core": "(live)",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-035",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "[Remix]",
+    "expected": {
+      "title": "[remix]",
+      "title_core": "[remix]",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-036",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "{Demo}",
+    "expected": {
+      "title": "{demo}",
+      "title_core": "{demo}",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-037",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "Song (Live Forever)",
+    "expected": {
+      "title": "song (live forever)",
+      "title_core": "song (live forever)",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-038",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "Song (Cover Me)",
+    "expected": {
+      "title": "song (cover me)",
+      "title_core": "song (cover me)",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-039",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "Song (From \"Movie\")",
+    "expected": {
+      "title": "song (from \"movie\")",
+      "title_core": "song (from \"movie\")",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "adversarial-040",
+    "category": "adversarial",
+    "operation": "title",
+    "input": "Song [Part II]",
+    "expected": {
+      "title": "song [part ii]",
+      "title_core": "song [part ii]",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": []
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-041",
+    "category": "version",
+    "operation": "title",
+    "input": "Song (Live at Wembley, 1986)",
+    "expected": {
+      "title": "song (live at wembley, 1986)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "live"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "live at wembley, 1986"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-042",
+    "category": "version",
+    "operation": "title",
+    "input": "Song [Live at Wembley, 1986]",
+    "expected": {
+      "title": "song [live at wembley, 1986]",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "live"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "live at wembley, 1986"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-043",
+    "category": "version",
+    "operation": "title",
+    "input": "Song {Live at Wembley, 1986}",
+    "expected": {
+      "title": "song {live at wembley, 1986}",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "live"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "live at wembley, 1986"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-044",
+    "category": "version",
+    "operation": "title",
+    "input": "Song (Live Version)",
+    "expected": {
+      "title": "song (live version)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "live"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "live version"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-045",
+    "category": "version",
+    "operation": "title",
+    "input": "Song [Live Version]",
+    "expected": {
+      "title": "song [live version]",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "live"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "live version"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-046",
+    "category": "version",
+    "operation": "title",
+    "input": "Song {Live Version}",
+    "expected": {
+      "title": "song {live version}",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "live"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "live version"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-047",
+    "category": "version",
+    "operation": "title",
+    "input": "Song (Remix)",
+    "expected": {
+      "title": "song (remix)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "remix"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "remix"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-048",
+    "category": "version",
+    "operation": "title",
+    "input": "Song [Remix]",
+    "expected": {
+      "title": "song [remix]",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "remix"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "remix"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-049",
+    "category": "version",
+    "operation": "title",
+    "input": "Song {Remix}",
+    "expected": {
+      "title": "song {remix}",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "remix"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "remix"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-050",
+    "category": "version",
+    "operation": "title",
+    "input": "Song (Tiësto Remix)",
+    "expected": {
+      "title": "song (tiësto remix)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "remix"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "tiësto remix"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-051",
+    "category": "version",
+    "operation": "title",
+    "input": "Song [Tiësto Remix]",
+    "expected": {
+      "title": "song [tiësto remix]",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "remix"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "tiësto remix"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-052",
+    "category": "version",
+    "operation": "title",
+    "input": "Song {Tiësto Remix}",
+    "expected": {
+      "title": "song {tiësto remix}",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "remix"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "tiësto remix"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-053",
+    "category": "version",
+    "operation": "title",
+    "input": "Song (Acoustic)",
+    "expected": {
+      "title": "song (acoustic)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "acoustic"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "acoustic"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-054",
+    "category": "version",
+    "operation": "title",
+    "input": "Song [Acoustic]",
+    "expected": {
+      "title": "song [acoustic]",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "acoustic"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "acoustic"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-055",
+    "category": "version",
+    "operation": "title",
+    "input": "Song {Acoustic}",
+    "expected": {
+      "title": "song {acoustic}",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "acoustic"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "acoustic"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-056",
+    "category": "version",
+    "operation": "title",
+    "input": "Song (Instrumental Version)",
+    "expected": {
+      "title": "song (instrumental version)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "instrumental"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "instrumental version"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-057",
+    "category": "version",
+    "operation": "title",
+    "input": "Song [Instrumental Version]",
+    "expected": {
+      "title": "song [instrumental version]",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "instrumental"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "instrumental version"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-058",
+    "category": "version",
+    "operation": "title",
+    "input": "Song {Instrumental Version}",
+    "expected": {
+      "title": "song {instrumental version}",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "instrumental"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "instrumental version"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-059",
+    "category": "version",
+    "operation": "title",
+    "input": "Song (Karaoke)",
+    "expected": {
+      "title": "song (karaoke)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "karaoke"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "karaoke"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-060",
+    "category": "version",
+    "operation": "title",
+    "input": "Song [Karaoke]",
+    "expected": {
+      "title": "song [karaoke]",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "karaoke"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "karaoke"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-061",
+    "category": "version",
+    "operation": "title",
+    "input": "Song {Karaoke}",
+    "expected": {
+      "title": "song {karaoke}",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "karaoke"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "karaoke"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-062",
+    "category": "version",
+    "operation": "title",
+    "input": "Song (Cover)",
+    "expected": {
+      "title": "song (cover)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "cover"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "cover"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-063",
+    "category": "version",
+    "operation": "title",
+    "input": "Song [Cover]",
+    "expected": {
+      "title": "song [cover]",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "cover"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "cover"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-064",
+    "category": "version",
+    "operation": "title",
+    "input": "Song {Cover}",
+    "expected": {
+      "title": "song {cover}",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "cover"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "cover"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-065",
+    "category": "version",
+    "operation": "title",
+    "input": "Song (Slowed)",
+    "expected": {
+      "title": "song (slowed)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "slowed"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "slowed"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-066",
+    "category": "version",
+    "operation": "title",
+    "input": "Song [Slowed]",
+    "expected": {
+      "title": "song [slowed]",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "slowed"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "slowed"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-067",
+    "category": "version",
+    "operation": "title",
+    "input": "Song {Slowed}",
+    "expected": {
+      "title": "song {slowed}",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "slowed"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "slowed"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-068",
+    "category": "version",
+    "operation": "title",
+    "input": "Song (Slowed + Reverb)",
+    "expected": {
+      "title": "song (slowed + reverb)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "slowed",
+        "reverb"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "slowed + reverb"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-069",
+    "category": "version",
+    "operation": "title",
+    "input": "Song [Slowed + Reverb]",
+    "expected": {
+      "title": "song [slowed + reverb]",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "slowed",
+        "reverb"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "slowed + reverb"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-070",
+    "category": "version",
+    "operation": "title",
+    "input": "Song {Slowed + Reverb}",
+    "expected": {
+      "title": "song {slowed + reverb}",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "slowed",
+        "reverb"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "slowed + reverb"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-071",
+    "category": "version",
+    "operation": "title",
+    "input": "Song (Sped Up)",
+    "expected": {
+      "title": "song (sped up)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "sped up"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "sped up"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-072",
+    "category": "version",
+    "operation": "title",
+    "input": "Song [Sped Up]",
+    "expected": {
+      "title": "song [sped up]",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "sped up"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "sped up"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-073",
+    "category": "version",
+    "operation": "title",
+    "input": "Song {Sped Up}",
+    "expected": {
+      "title": "song {sped up}",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "sped up"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "sped up"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-074",
+    "category": "version",
+    "operation": "title",
+    "input": "Song (Nightcore)",
+    "expected": {
+      "title": "song (nightcore)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "nightcore"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "nightcore"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-075",
+    "category": "version",
+    "operation": "title",
+    "input": "Song [Nightcore]",
+    "expected": {
+      "title": "song [nightcore]",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "nightcore"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "nightcore"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-076",
+    "category": "version",
+    "operation": "title",
+    "input": "Song {Nightcore}",
+    "expected": {
+      "title": "song {nightcore}",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "nightcore"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "nightcore"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-077",
+    "category": "version",
+    "operation": "title",
+    "input": "Song (Reverb)",
+    "expected": {
+      "title": "song (reverb)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "reverb"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "reverb"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-078",
+    "category": "version",
+    "operation": "title",
+    "input": "Song [Reverb]",
+    "expected": {
+      "title": "song [reverb]",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "reverb"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "reverb"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-079",
+    "category": "version",
+    "operation": "title",
+    "input": "Song {Reverb}",
+    "expected": {
+      "title": "song {reverb}",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "reverb"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "reverb"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-080",
+    "category": "version",
+    "operation": "title",
+    "input": "Song (Remastered 2011)",
+    "expected": {
+      "title": "song (remastered 2011)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "remaster"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "remastered 2011"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-081",
+    "category": "version",
+    "operation": "title",
+    "input": "Song [Remastered 2011]",
+    "expected": {
+      "title": "song [remastered 2011]",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "remaster"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "remastered 2011"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-082",
+    "category": "version",
+    "operation": "title",
+    "input": "Song {Remastered 2011}",
+    "expected": {
+      "title": "song {remastered 2011}",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "remaster"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "remastered 2011"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-083",
+    "category": "version",
+    "operation": "title",
+    "input": "Song (2011 Remaster)",
+    "expected": {
+      "title": "song (2011 remaster)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "remaster"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "2011 remaster"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-084",
+    "category": "version",
+    "operation": "title",
+    "input": "Song [2011 Remaster]",
+    "expected": {
+      "title": "song [2011 remaster]",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "remaster"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "2011 remaster"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-085",
+    "category": "version",
+    "operation": "title",
+    "input": "Song {2011 Remaster}",
+    "expected": {
+      "title": "song {2011 remaster}",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "remaster"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "2011 remaster"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-086",
+    "category": "version",
+    "operation": "title",
+    "input": "Song (Edit)",
+    "expected": {
+      "title": "song (edit)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "edit"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "edit"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-087",
+    "category": "version",
+    "operation": "title",
+    "input": "Song [Edit]",
+    "expected": {
+      "title": "song [edit]",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "edit"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "edit"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-088",
+    "category": "version",
+    "operation": "title",
+    "input": "Song {Edit}",
+    "expected": {
+      "title": "song {edit}",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "edit"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "edit"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-089",
+    "category": "version",
+    "operation": "title",
+    "input": "Song (Demo)",
+    "expected": {
+      "title": "song (demo)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "demo"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "demo"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-090",
+    "category": "version",
+    "operation": "title",
+    "input": "Song [Demo]",
+    "expected": {
+      "title": "song [demo]",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "demo"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "demo"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-091",
+    "category": "version",
+    "operation": "title",
+    "input": "Song {Demo}",
+    "expected": {
+      "title": "song {demo}",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "demo"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "demo"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-092",
+    "category": "version",
+    "operation": "title",
+    "input": "Song (Radio Edit)",
+    "expected": {
+      "title": "song (radio edit)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "radio edit"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "radio edit"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-093",
+    "category": "version",
+    "operation": "title",
+    "input": "Song [Radio Edit]",
+    "expected": {
+      "title": "song [radio edit]",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "radio edit"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "radio edit"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-094",
+    "category": "version",
+    "operation": "title",
+    "input": "Song {Radio Edit}",
+    "expected": {
+      "title": "song {radio edit}",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "radio edit"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "radio edit"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-095",
+    "category": "version",
+    "operation": "title",
+    "input": "Song (Session)",
+    "expected": {
+      "title": "song (session)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "session"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "session"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-096",
+    "category": "version",
+    "operation": "title",
+    "input": "Song [Session]",
+    "expected": {
+      "title": "song [session]",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "session"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "session"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-097",
+    "category": "version",
+    "operation": "title",
+    "input": "Song {Session}",
+    "expected": {
+      "title": "song {session}",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "session"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "session"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-098",
+    "category": "version",
+    "operation": "title",
+    "input": "Song (Concert)",
+    "expected": {
+      "title": "song (concert)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "concert"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "concert"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-099",
+    "category": "version",
+    "operation": "title",
+    "input": "Song [Concert]",
+    "expected": {
+      "title": "song [concert]",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "concert"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "concert"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-100",
+    "category": "version",
+    "operation": "title",
+    "input": "Song {Concert}",
+    "expected": {
+      "title": "song {concert}",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "concert"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "concert"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-101",
+    "category": "version",
+    "operation": "title",
+    "input": "Song (Live Acoustic Session)",
+    "expected": {
+      "title": "song (live acoustic session)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "live",
+        "acoustic",
+        "session"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "live acoustic session"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-102",
+    "category": "version",
+    "operation": "title",
+    "input": "Song [Live Acoustic Session]",
+    "expected": {
+      "title": "song [live acoustic session]",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "live",
+        "acoustic",
+        "session"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "live acoustic session"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "version-103",
+    "category": "version",
+    "operation": "title",
+    "input": "Song {Live Acoustic Session}",
+    "expected": {
+      "title": "song {live acoustic session}",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [
+        "live",
+        "acoustic",
+        "session"
+      ],
+      "noise_hints": [],
+      "qualifiers": [
+        "live acoustic session"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-104",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song (Official Audio)",
+    "expected": {
+      "title": "song (official audio)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "official audio"
+      ],
+      "qualifiers": [
+        "official audio"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-105",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song - Official Audio",
+    "expected": {
+      "title": "song - official audio",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "official audio"
+      ],
+      "qualifiers": [
+        "official audio"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-106",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song (Official Video)",
+    "expected": {
+      "title": "song (official video)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "official video"
+      ],
+      "qualifiers": [
+        "official video"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-107",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song - Official Video",
+    "expected": {
+      "title": "song - official video",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "official video"
+      ],
+      "qualifiers": [
+        "official video"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-108",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song (Official Music Video)",
+    "expected": {
+      "title": "song (official music video)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "official music video"
+      ],
+      "qualifiers": [
+        "official music video"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-109",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song - Official Music Video",
+    "expected": {
+      "title": "song - official music video",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "official music video"
+      ],
+      "qualifiers": [
+        "official music video"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-110",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song (Music Video)",
+    "expected": {
+      "title": "song (music video)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "music video"
+      ],
+      "qualifiers": [
+        "music video"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-111",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song - Music Video",
+    "expected": {
+      "title": "song - music video",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "music video"
+      ],
+      "qualifiers": [
+        "music video"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-112",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song (Lyric Video)",
+    "expected": {
+      "title": "song (lyric video)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "lyric video"
+      ],
+      "qualifiers": [
+        "lyric video"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-113",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song - Lyric Video",
+    "expected": {
+      "title": "song - lyric video",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "lyric video"
+      ],
+      "qualifiers": [
+        "lyric video"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-114",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song (Lyrics Video)",
+    "expected": {
+      "title": "song (lyrics video)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "lyrics video"
+      ],
+      "qualifiers": [
+        "lyrics video"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-115",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song - Lyrics Video",
+    "expected": {
+      "title": "song - lyrics video",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "lyrics video"
+      ],
+      "qualifiers": [
+        "lyrics video"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-116",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song (Lyrics)",
+    "expected": {
+      "title": "song (lyrics)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "lyrics"
+      ],
+      "qualifiers": [
+        "lyrics"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-117",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song - Lyrics",
+    "expected": {
+      "title": "song - lyrics",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "lyrics"
+      ],
+      "qualifiers": [
+        "lyrics"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-118",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song (Audio)",
+    "expected": {
+      "title": "song (audio)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "audio"
+      ],
+      "qualifiers": [
+        "audio"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-119",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song - Audio",
+    "expected": {
+      "title": "song - audio",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "audio"
+      ],
+      "qualifiers": [
+        "audio"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-120",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song (Video)",
+    "expected": {
+      "title": "song (video)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "video"
+      ],
+      "qualifiers": [
+        "video"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-121",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song - Video",
+    "expected": {
+      "title": "song - video",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "video"
+      ],
+      "qualifiers": [
+        "video"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-122",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song (Visualizer)",
+    "expected": {
+      "title": "song (visualizer)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "visualizer"
+      ],
+      "qualifiers": [
+        "visualizer"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-123",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song - Visualizer",
+    "expected": {
+      "title": "song - visualizer",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "visualizer"
+      ],
+      "qualifiers": [
+        "visualizer"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-124",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song (HD)",
+    "expected": {
+      "title": "song (hd)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "hd"
+      ],
+      "qualifiers": [
+        "hd"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-125",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song - HD",
+    "expected": {
+      "title": "song - hd",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "hd"
+      ],
+      "qualifiers": [
+        "hd"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-126",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song (4K)",
+    "expected": {
+      "title": "song (4k)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "4k"
+      ],
+      "qualifiers": [
+        "4k"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-127",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song - 4K",
+    "expected": {
+      "title": "song - 4k",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "4k"
+      ],
+      "qualifiers": [
+        "4k"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-128",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song (HQ)",
+    "expected": {
+      "title": "song (hq)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "hq"
+      ],
+      "qualifiers": [
+        "hq"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-129",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song - HQ",
+    "expected": {
+      "title": "song - hq",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "hq"
+      ],
+      "qualifiers": [
+        "hq"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-130",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song (Official)",
+    "expected": {
+      "title": "song (official)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "official"
+      ],
+      "qualifiers": [
+        "official"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-131",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song - Official",
+    "expected": {
+      "title": "song - official",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "official"
+      ],
+      "qualifiers": [
+        "official"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-132",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song (MV)",
+    "expected": {
+      "title": "song (mv)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "mv"
+      ],
+      "qualifiers": [
+        "mv"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-133",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song - MV",
+    "expected": {
+      "title": "song - mv",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "mv"
+      ],
+      "qualifiers": [
+        "mv"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-134",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song (YouTube)",
+    "expected": {
+      "title": "song (youtube)",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "youtube"
+      ],
+      "qualifiers": [
+        "youtube"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "noise-135",
+    "category": "noise",
+    "operation": "title",
+    "input": "Song - YouTube",
+    "expected": {
+      "title": "song - youtube",
+      "title_core": "song",
+      "featured_artists": [],
+      "version_hints": [],
+      "noise_hints": [
+        "youtube"
+      ],
+      "qualifiers": [
+        "youtube"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "feature-136",
+    "category": "feature",
+    "operation": "title",
+    "input": "Song (feat. Guest)",
+    "expected": {
+      "title": "song (feat. guest)",
+      "title_core": "song",
+      "featured_artists": [
+        "guest"
+      ],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": [
+        "feat. guest"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "feature-137",
+    "category": "feature",
+    "operation": "title",
+    "input": "Song feat. Guest",
+    "expected": {
+      "title": "song feat. guest",
+      "title_core": "song",
+      "featured_artists": [
+        "guest"
+      ],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": [
+        "feat. guest"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "feature-138",
+    "category": "feature",
+    "operation": "features",
+    "input": "Artist feat. Guest",
+    "expected": [
+      "artist",
+      [
+        "guest"
+      ]
+    ],
+    "provenance": "synthetic"
+  },
+  {
+    "id": "feature-139",
+    "category": "feature",
+    "operation": "title",
+    "input": "Song (feat Guest)",
+    "expected": {
+      "title": "song (feat guest)",
+      "title_core": "song",
+      "featured_artists": [
+        "guest"
+      ],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": [
+        "feat guest"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "feature-140",
+    "category": "feature",
+    "operation": "title",
+    "input": "Song feat Guest",
+    "expected": {
+      "title": "song feat guest",
+      "title_core": "song",
+      "featured_artists": [
+        "guest"
+      ],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": [
+        "feat guest"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "feature-141",
+    "category": "feature",
+    "operation": "features",
+    "input": "Artist feat Guest",
+    "expected": [
+      "artist",
+      [
+        "guest"
+      ]
+    ],
+    "provenance": "synthetic"
+  },
+  {
+    "id": "feature-142",
+    "category": "feature",
+    "operation": "title",
+    "input": "Song (ft. Guest)",
+    "expected": {
+      "title": "song (ft. guest)",
+      "title_core": "song",
+      "featured_artists": [
+        "guest"
+      ],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": [
+        "ft. guest"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "feature-143",
+    "category": "feature",
+    "operation": "title",
+    "input": "Song ft. Guest",
+    "expected": {
+      "title": "song ft. guest",
+      "title_core": "song",
+      "featured_artists": [
+        "guest"
+      ],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": [
+        "ft. guest"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "feature-144",
+    "category": "feature",
+    "operation": "features",
+    "input": "Artist ft. Guest",
+    "expected": [
+      "artist",
+      [
+        "guest"
+      ]
+    ],
+    "provenance": "synthetic"
+  },
+  {
+    "id": "feature-145",
+    "category": "feature",
+    "operation": "title",
+    "input": "Song (ft Guest)",
+    "expected": {
+      "title": "song (ft guest)",
+      "title_core": "song",
+      "featured_artists": [
+        "guest"
+      ],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": [
+        "ft guest"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "feature-146",
+    "category": "feature",
+    "operation": "title",
+    "input": "Song ft Guest",
+    "expected": {
+      "title": "song ft guest",
+      "title_core": "song",
+      "featured_artists": [
+        "guest"
+      ],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": [
+        "ft guest"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "feature-147",
+    "category": "feature",
+    "operation": "features",
+    "input": "Artist ft Guest",
+    "expected": [
+      "artist",
+      [
+        "guest"
+      ]
+    ],
+    "provenance": "synthetic"
+  },
+  {
+    "id": "feature-148",
+    "category": "feature",
+    "operation": "title",
+    "input": "Song (featuring Guest)",
+    "expected": {
+      "title": "song (featuring guest)",
+      "title_core": "song",
+      "featured_artists": [
+        "guest"
+      ],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": [
+        "featuring guest"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "feature-149",
+    "category": "feature",
+    "operation": "title",
+    "input": "Song featuring Guest",
+    "expected": {
+      "title": "song featuring guest",
+      "title_core": "song",
+      "featured_artists": [
+        "guest"
+      ],
+      "version_hints": [],
+      "noise_hints": [],
+      "qualifiers": [
+        "featuring guest"
+      ]
+    },
+    "provenance": "synthetic"
+  },
+  {
+    "id": "feature-150",
+    "category": "feature",
+    "operation": "features",
+    "input": "Artist featuring Guest",
+    "expected": [
+      "artist",
+      [
+        "guest"
+      ]
+    ],
+    "provenance": "synthetic"
+  },
+  {
+    "id": "artist-adversarial-151",
+    "category": "artist-adversarial",
+    "operation": "artist",
+    "input": "Earth, Wind & Fire",
+    "expected": "earth, wind & fire",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "artist-adversarial-152",
+    "category": "artist-adversarial",
+    "operation": "artist",
+    "input": "Tyler, The Creator",
+    "expected": "tyler, the creator",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "artist-adversarial-153",
+    "category": "artist-adversarial",
+    "operation": "artist",
+    "input": "AC/DC",
+    "expected": "ac/dc",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "artist-adversarial-154",
+    "category": "artist-adversarial",
+    "operation": "artist",
+    "input": "Simon & Garfunkel",
+    "expected": "simon & garfunkel",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "artist-adversarial-155",
+    "category": "artist-adversarial",
+    "operation": "artist",
+    "input": "P!nk",
+    "expected": "p!nk",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "artist-adversarial-156",
+    "category": "artist-adversarial",
+    "operation": "artist",
+    "input": "will.i.am",
+    "expected": "will.i.am",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "artist-adversarial-157",
+    "category": "artist-adversarial",
+    "operation": "artist",
+    "input": "Ke$ha",
+    "expected": "ke$ha",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "artist-adversarial-158",
+    "category": "artist-adversarial",
+    "operation": "artist",
+    "input": "blink-182",
+    "expected": "blink-182",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "artist-adversarial-159",
+    "category": "artist-adversarial",
+    "operation": "artist",
+    "input": "!!!",
+    "expected": "!!!",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "artist-adversarial-160",
+    "category": "artist-adversarial",
+    "operation": "artist",
+    "input": "?",
+    "expected": "?",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "artist-adversarial-161",
+    "category": "artist-adversarial",
+    "operation": "artist",
+    "input": "The xx",
+    "expected": "the xx",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "artist-adversarial-162",
+    "category": "artist-adversarial",
+    "operation": "artist",
+    "input": "X Japan",
+    "expected": "x japan",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "artist-adversarial-163",
+    "category": "artist-adversarial",
+    "operation": "artist",
+    "input": "A x B",
+    "expected": "a x b",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "artist-adversarial-164",
+    "category": "artist-adversarial",
+    "operation": "artist",
+    "input": "A × B",
+    "expected": "a × b",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "artist-adversarial-165",
+    "category": "artist-adversarial",
+    "operation": "artist",
+    "input": "A; B",
+    "expected": "a; b",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "artist-adversarial-166",
+    "category": "artist-adversarial",
+    "operation": "artist",
+    "input": "Artist with Guest",
+    "expected": "artist with guest",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "structured-167",
+    "category": "structured",
+    "operation": "artists",
+    "input": [
+      "A",
+      "B"
+    ],
+    "expected": [
+      [
+        "a",
+        "b"
+      ],
+      []
+    ],
+    "provenance": "synthetic"
+  },
+  {
+    "id": "structured-168",
+    "category": "structured",
+    "operation": "artists",
+    "input": [
+      "B",
+      "A",
+      "B"
+    ],
+    "expected": [
+      [
+        "b",
+        "a"
+      ],
+      []
+    ],
+    "provenance": "synthetic"
+  },
+  {
+    "id": "structured-169",
+    "category": "structured",
+    "operation": "artists",
+    "input": [
+      "Artist feat. Guest",
+      "Other"
+    ],
+    "expected": [
+      [
+        "artist",
+        "other"
+      ],
+      [
+        "guest"
+      ]
+    ],
+    "provenance": "synthetic"
+  },
+  {
+    "id": "structured-170",
+    "category": "structured",
+    "operation": "artists",
+    "input": "Earth, Wind & Fire",
+    "expected": [
+      [
+        "earth, wind & fire"
+      ],
+      []
+    ],
+    "provenance": "synthetic"
+  },
+  {
+    "id": "structured-171",
+    "category": "structured",
+    "operation": "artists",
+    "input": [
+      "AC/DC",
+      "P!nk"
+    ],
+    "expected": [
+      [
+        "ac/dc",
+        "p!nk"
+      ],
+      []
+    ],
+    "provenance": "synthetic"
+  },
+  {
+    "id": "structured-172",
+    "category": "structured",
+    "operation": "artists",
+    "input": "A, B",
+    "expected": [
+      [
+        "a, b"
+      ],
+      []
+    ],
+    "provenance": "synthetic"
+  },
+  {
+    "id": "structured-173",
+    "category": "structured",
+    "operation": "artists",
+    "input": [
+      "Ёлка",
+      "Björk"
+    ],
+    "expected": [
+      [
+        "ёлка",
+        "björk"
+      ],
+      []
+    ],
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-174",
+    "category": "international",
+    "operation": "text",
+    "input": "Ёлка",
+    "expected": "ёлка",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-175",
+    "category": "international",
+    "operation": "text",
+    "input": "Мумий Тролль",
+    "expected": "мумий тролль",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-176",
+    "category": "international",
+    "operation": "text",
+    "input": "Москва",
+    "expected": "москва",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-177",
+    "category": "international",
+    "operation": "text",
+    "input": "Moskva",
+    "expected": "moskva",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-178",
+    "category": "international",
+    "operation": "text",
+    "input": "Beyoncé",
+    "expected": "beyoncé",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-179",
+    "category": "international",
+    "operation": "text",
+    "input": "Beyonce",
+    "expected": "beyonce",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-180",
+    "category": "international",
+    "operation": "text",
+    "input": "Björk",
+    "expected": "björk",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-181",
+    "category": "international",
+    "operation": "text",
+    "input": "Sigur Rós",
+    "expected": "sigur rós",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-182",
+    "category": "international",
+    "operation": "text",
+    "input": "宇多田ヒカル",
+    "expected": "宇多田ヒカル",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-183",
+    "category": "international",
+    "operation": "text",
+    "input": "방탄소년단",
+    "expected": "방탄소년단",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-184",
+    "category": "international",
+    "operation": "text",
+    "input": "夜に駆ける",
+    "expected": "夜に駆ける",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-185",
+    "category": "international",
+    "operation": "text",
+    "input": "你好，世界",
+    "expected": "你好,世界",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-186",
+    "category": "international",
+    "operation": "text",
+    "input": "أغنية",
+    "expected": "أغنية",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-187",
+    "category": "international",
+    "operation": "text",
+    "input": "مي‌روم",
+    "expected": "مي‌روم",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-188",
+    "category": "international",
+    "operation": "text",
+    "input": "Family 👩‍👩‍👧‍👦",
+    "expected": "family 👩‍👩‍👧‍👦",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-189",
+    "category": "international",
+    "operation": "text",
+    "input": "♥️",
+    "expected": "♥️",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-190",
+    "category": "international",
+    "operation": "text",
+    "input": "Café",
+    "expected": "café",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-191",
+    "category": "international",
+    "operation": "text",
+    "input": "Straße",
+    "expected": "strasse",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-192",
+    "category": "international",
+    "operation": "text",
+    "input": "İSTANBUL",
+    "expected": "i̇stanbul",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-193",
+    "category": "international",
+    "operation": "text",
+    "input": "Σίσυφος",
+    "expected": "σίσυφοσ",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-194",
+    "category": "international",
+    "operation": "text",
+    "input": "Ｆｕｌｌ Ｗｉｄｔｈ",
+    "expected": "full width",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-195",
+    "category": "international",
+    "operation": "text",
+    "input": "ﬁnal",
+    "expected": "final",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-196",
+    "category": "international",
+    "operation": "text",
+    "input": "①",
+    "expected": "1",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-197",
+    "category": "international",
+    "operation": "text",
+    "input": "ǰ",
+    "expected": "ǰ",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "international-198",
+    "category": "international",
+    "operation": "text",
+    "input": "音楽 🎵",
+    "expected": "音楽 🎵",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "text-199",
+    "category": "text",
+    "operation": "text",
+    "input": "  Song\tTitle\n",
+    "expected": "song title",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "text-200",
+    "category": "text",
+    "operation": "text",
+    "input": "A  B",
+    "expected": "a b",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "text-201",
+    "category": "text",
+    "operation": "text",
+    "input": "﻿A​B⁠",
+    "expected": "ab",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "text-202",
+    "category": "text",
+    "operation": "text",
+    "input": "Don’t",
+    "expected": "don't",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "text-203",
+    "category": "text",
+    "operation": "text",
+    "input": "‘Song’",
+    "expected": "'song'",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "text-204",
+    "category": "text",
+    "operation": "text",
+    "input": "“Song”",
+    "expected": "\"song\"",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "text-205",
+    "category": "text",
+    "operation": "text",
+    "input": "A — B",
+    "expected": "a - b",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "text-206",
+    "category": "text",
+    "operation": "text",
+    "input": "A–B",
+    "expected": "a-b",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "text-207",
+    "category": "text",
+    "operation": "text",
+    "input": "A‑B",
+    "expected": "a-b",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "text-208",
+    "category": "text",
+    "operation": "text",
+    "input": "A−B",
+    "expected": "a-b",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "text-209",
+    "category": "text",
+    "operation": "text",
+    "input": "Song（Live）",
+    "expected": "song(live)",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "text-210",
+    "category": "text",
+    "operation": "text",
+    "input": "!!!",
+    "expected": "!!!",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "text-211",
+    "category": "text",
+    "operation": "text",
+    "input": "P!nk",
+    "expected": "p!nk",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "text-212",
+    "category": "text",
+    "operation": "text",
+    "input": "will.i.am",
+    "expected": "will.i.am",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "text-213",
+    "category": "text",
+    "operation": "text",
+    "input": "AC/DC",
+    "expected": "ac/dc",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "text-214",
+    "category": "text",
+    "operation": "text",
+    "input": "  ",
+    "expected": "",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "album-215",
+    "category": "album",
+    "operation": "album",
+    "input": "Album (Deluxe)",
+    "expected": "album (deluxe)",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "album-216",
+    "category": "album",
+    "operation": "album",
+    "input": "Expanded Edition",
+    "expected": "expanded edition",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "album-217",
+    "category": "album",
+    "operation": "album",
+    "input": "Anniversary",
+    "expected": "anniversary",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "album-218",
+    "category": "album",
+    "operation": "album",
+    "input": "Remastered 2011",
+    "expected": "remastered 2011",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "album-219",
+    "category": "album",
+    "operation": "album",
+    "input": "Special Edition",
+    "expected": "special edition",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "album-220",
+    "category": "album",
+    "operation": "album",
+    "input": "Álbum",
+    "expected": "álbum",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "album-221",
+    "category": "album",
+    "operation": "album",
+    "input": "The Album",
+    "expected": "the album",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "album-222",
+    "category": "album",
+    "operation": "album",
+    "input": "Part II",
+    "expected": "part ii",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "album-223",
+    "category": "album",
+    "operation": "album",
+    "input": "Two & 2",
+    "expected": "two & 2",
+    "provenance": "synthetic"
+  },
+  {
+    "id": "album-224",
+    "category": "album",
+    "operation": "album",
+    "input": "",
+    "expected": null,
+    "provenance": "synthetic"
+  },
+  {
+    "id": "duration-225",
+    "category": "duration",
+    "operation": "duration",
+    "input": 185,
+    "expected": 185000,
+    "provenance": "synthetic",
+    "unit": "seconds"
+  },
+  {
+    "id": "duration-226",
+    "category": "duration",
+    "operation": "duration",
+    "input": 185,
+    "expected": 185,
+    "provenance": "synthetic",
+    "unit": "milliseconds"
+  },
+  {
+    "id": "duration-227",
+    "category": "duration",
+    "operation": "duration",
+    "input": 185.25,
+    "expected": 185250,
+    "provenance": "synthetic",
+    "unit": "seconds"
+  },
+  {
+    "id": "duration-228",
+    "category": "duration",
+    "operation": "duration",
+    "input": "3:45",
+    "expected": 225000,
+    "provenance": "synthetic",
+    "unit": "clock"
+  },
+  {
+    "id": "duration-229",
+    "category": "duration",
+    "operation": "duration",
+    "input": "01:03:45",
+    "expected": 3825000,
+    "provenance": "synthetic",
+    "unit": "clock"
+  },
+  {
+    "id": "duration-230",
+    "category": "duration",
+    "operation": "duration",
+    "input": "00:12.340",
+    "expected": 12340,
+    "provenance": "synthetic",
+    "unit": "clock"
+  },
+  {
+    "id": "duration-231",
+    "category": "duration",
+    "operation": "duration",
+    "input": "0:00",
+    "expected": null,
+    "provenance": "synthetic",
+    "unit": "clock"
+  },
+  {
+    "id": "duration-232",
+    "category": "duration",
+    "operation": "duration",
+    "input": "00:60",
+    "expected": null,
+    "provenance": "synthetic",
+    "unit": "clock"
+  },
+  {
+    "id": "duration-233",
+    "category": "duration",
+    "operation": "duration",
+    "input": "1:2",
+    "expected": null,
+    "provenance": "synthetic",
+    "unit": "clock"
+  },
+  {
+    "id": "duration-234",
+    "category": "duration",
+    "operation": "duration",
+    "input": "bad",
+    "expected": null,
+    "provenance": "synthetic",
+    "unit": "clock"
+  },
+  {
+    "id": "duration-235",
+    "category": "duration",
+    "operation": "duration",
+    "input": "3:45",
+    "expected": null,
+    "provenance": "synthetic",
+    "unit": "seconds"
+  },
+  {
+    "id": "duration-236",
+    "category": "duration",
+    "operation": "duration",
+    "input": -1,
+    "expected": null,
+    "provenance": "synthetic",
+    "unit": "seconds"
+  },
+  {
+    "id": "duration-237",
+    "category": "duration",
+    "operation": "duration",
+    "input": 0,
+    "expected": null,
+    "provenance": "synthetic",
+    "unit": "milliseconds"
+  },
+  {
+    "id": "duration-238",
+    "category": "duration",
+    "operation": "duration",
+    "input": null,
+    "expected": null,
+    "provenance": "synthetic",
+    "unit": "seconds"
+  },
+  {
+    "id": "duration-239",
+    "category": "duration",
+    "operation": "duration",
+    "input": true,
+    "expected": null,
+    "provenance": "synthetic",
+    "unit": "seconds"
+  },
+  {
+    "id": "duration-240",
+    "category": "duration",
+    "operation": "duration",
+    "input": "NaN",
+    "expected": null,
+    "provenance": "synthetic",
+    "unit": "seconds"
+  },
+  {
+    "id": "duration-241",
+    "category": "duration",
+    "operation": "duration",
+    "input": "Infinity",
+    "expected": null,
+    "provenance": "synthetic",
+    "unit": "seconds"
+  },
+  {
+    "id": "duration-242",
+    "category": "duration",
+    "operation": "duration",
+    "input": "185.5",
+    "expected": 185500,
+    "provenance": "synthetic",
+    "unit": "seconds"
+  },
+  {
+    "id": "duration-243",
+    "category": "duration",
+    "operation": "duration",
+    "input": 1.001,
+    "expected": 1001,
+    "provenance": "synthetic",
+    "unit": "seconds"
+  },
+  {
+    "id": "duration-244",
+    "category": "duration",
+    "operation": "duration",
+    "input": 9223372036854775807,
+    "expected": 9223372036854775807,
+    "provenance": "synthetic",
+    "unit": "milliseconds"
+  },
+  {
+    "id": "duration-245",
+    "category": "duration",
+    "operation": "duration",
+    "input": "1e999",
+    "expected": null,
+    "provenance": "synthetic",
+    "unit": "seconds"
+  }
+]

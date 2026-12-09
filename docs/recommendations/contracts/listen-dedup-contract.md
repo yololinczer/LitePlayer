@@ -1,0 +1,11 @@
+# Derived listen clustering contract v1
+
+`DerivedListen` is a replaceable, versioned clustering of observations. It contains listen ID, builder version, exact observation memberships, nullable canonical time range, confidence, effective learning scope, optional resolved identity, resolver/mapping versions, lineage and build time. Membership and canonical time are interpretations; observations stay unchanged. Changed clustering yields a new build/revision and explicit supersession; listen IDs are not assumed timeless ground truth.
+
+Native instance/logical-play links and trustworthy origin IDs are strongest evidence. Provider event IDs deduplicate within their documented scope. Cross-source overlap, duration, compatible representation/recording identity, semantics and uncertainty can support clustering. A provider-reported end must first be normalized to a derived interval with provenance; do not compare it as a start.
+
+Never merge solely on track identity or a broad time bucket. Two native execution instances with a real replay boundary remain separate, even if intervals overlap from clock drift. Two same-source records with distinct occurrence IDs are not automatically duplicates. A chain of pairwise overlaps is not proof all observations are one listen; require compatible cluster-wide evidence. Ambiguous matches retain separate/uncertain memberships and cannot inflate confident listen counts. Aggregate observations never become detailed listens.
+
+Example: native play 12:00–12:04, provider export same interval, Last.fm reports end 12:04 with matching duration/origin → three observations, one derived listen if evidence supports it. A deliberate replay starting 12:05 → second listen. Missing duration/end semantics → uncertain, not a forced merge.
+
+Builder version records time-window/confidence thresholds and origin precedence. Provider purge removes restricted supporting membership and invalidates/rebuilds affected clusters; a surviving independent native observation may support a new listen. Erasure removes relevant observations and derived personal clusters. Split/merge identity changes require cluster rebuild; never mutate raw event identities to match today's resolver.

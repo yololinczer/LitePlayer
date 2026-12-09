@@ -1,0 +1,3 @@
+Upstream: https://github.com/DioxusLabs/taffy at commit 639f0acdd20f914f847abffbeaa903d66cae4882 (from .cargo_vcs_info.json)
+File: LICENSE.md copied unchanged from the repository root at that commit.
+The published crate contains no license file.

@@ -1,0 +1,5 @@
+#EXTM3U
+#EXT-X-TARGETDURATION:1
+#EXTINF:1,
+http://127.0.0.1:1/must-not-open.ts
+#EXT-X-ENDLIST

@@ -1,0 +1,8 @@
+Crate metadata: license = "WTFPL", authors = ["meh. <meh@schizofreni.co>",
+"Zhiming Wang <i@zhimingwang.org>"], repository =
+https://github.com/zmwangx/rust-ffmpeg-sys.
+Neither the published crate nor the upstream repository at commit
+ba293c6ffa4a5f2f745df024c96b54b5c94abd84 contains a license file or a
+copyright notice (checked 2026-12-08). WTFPL imposes no notice obligation.
+The crate only provides build-time generated bindings; FFmpeg itself is not
+part of LitePlayer and is loaded from the system at run time.

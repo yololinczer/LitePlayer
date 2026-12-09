@@ -1,0 +1,9206 @@
+[
+  {
+    "id": "001-adversarial",
+    "input": {
+      "title": "Live Forever"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "002-adversarial",
+    "input": {
+      "title": "Live Forever",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "003-adversarial",
+    "input": {
+      "title": "Cover Me"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "004-adversarial",
+    "input": {
+      "title": "Cover Me",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "005-adversarial",
+    "input": {
+      "title": "Demo"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "006-adversarial",
+    "input": {
+      "title": "Demo",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "007-adversarial",
+    "input": {
+      "title": "Remix"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "008-adversarial",
+    "input": {
+      "title": "Remix",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "009-adversarial",
+    "input": {
+      "title": "Acoustic"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "010-adversarial",
+    "input": {
+      "title": "Acoustic",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "011-adversarial",
+    "input": {
+      "title": "Edit"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "012-adversarial",
+    "input": {
+      "title": "Edit",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "013-adversarial",
+    "input": {
+      "title": "Radio"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "014-adversarial",
+    "input": {
+      "title": "Radio",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "015-adversarial",
+    "input": {
+      "title": "Nightcore"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "016-adversarial",
+    "input": {
+      "title": "Nightcore",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "017-adversarial",
+    "input": {
+      "title": "Reverb"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "018-adversarial",
+    "input": {
+      "title": "Reverb",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "019-adversarial",
+    "input": {
+      "title": "Instrumental"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "020-adversarial",
+    "input": {
+      "title": "Instrumental",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "021-adversarial",
+    "input": {
+      "title": "Concert"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "022-adversarial",
+    "input": {
+      "title": "Concert",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "023-adversarial",
+    "input": {
+      "title": "The Live Wire"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "024-adversarial",
+    "input": {
+      "title": "The Live Wire",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "025-adversarial",
+    "input": {
+      "title": "Life Is Live"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "026-adversarial",
+    "input": {
+      "title": "Life Is Live",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "027-adversarial",
+    "input": {
+      "title": "Karaoke"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "028-adversarial",
+    "input": {
+      "title": "Karaoke",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "029-adversarial",
+    "input": {
+      "title": "Session"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "030-adversarial",
+    "input": {
+      "title": "Session",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "031-adversarial",
+    "input": {
+      "title": "Slowed"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "032-adversarial",
+    "input": {
+      "title": "Slowed",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "033-adversarial",
+    "input": {
+      "title": "Sped Up"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "034-adversarial",
+    "input": {
+      "title": "Sped Up",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "035-adversarial",
+    "input": {
+      "title": "Remastered"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "036-adversarial",
+    "input": {
+      "title": "Remastered",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "037-adversarial",
+    "input": {
+      "title": "Radio Edit"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "038-adversarial",
+    "input": {
+      "title": "Radio Edit",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "039-adversarial",
+    "input": {
+      "title": "Live"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "040-adversarial",
+    "input": {
+      "title": "Live",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "041-adversarial",
+    "input": {
+      "title": "Cover"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "042-adversarial",
+    "input": {
+      "title": "Cover",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "043-adversarial",
+    "input": {
+      "title": "Album Mix"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "044-adversarial",
+    "input": {
+      "title": "Album Mix",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "045-adversarial",
+    "input": {
+      "title": "Special Version"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "046-adversarial",
+    "input": {
+      "title": "Special Version",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "047-adversarial",
+    "input": {
+      "title": "AC/DC"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "048-adversarial",
+    "input": {
+      "title": "AC/DC",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "049-adversarial",
+    "input": {
+      "title": "P!nk"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "050-adversarial",
+    "input": {
+      "title": "P!nk",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "051-adversarial",
+    "input": {
+      "title": "blink-182"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "052-adversarial",
+    "input": {
+      "title": "blink-182",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "053-adversarial",
+    "input": {
+      "title": "Earth, Wind & Fire"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "054-adversarial",
+    "input": {
+      "title": "Earth, Wind & Fire",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "055-adversarial",
+    "input": {
+      "title": "Beyoncé"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "056-adversarial",
+    "input": {
+      "title": "Beyoncé",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "057-adversarial",
+    "input": {
+      "title": "Москва"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "058-adversarial",
+    "input": {
+      "title": "Москва",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "059-adversarial",
+    "input": {
+      "title": "夜に駆ける"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "060-adversarial",
+    "input": {
+      "title": "夜に駆ける",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "061-adversarial",
+    "input": {
+      "title": "봄날"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "062-adversarial",
+    "input": {
+      "title": "봄날",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "063-adversarial",
+    "input": {
+      "title": "Family 👩‍👩‍👧‍👦"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "064-adversarial",
+    "input": {
+      "title": "Family 👩‍👩‍👧‍👦",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "065-adversarial",
+    "input": {
+      "title": "The Remix Song"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "066-adversarial",
+    "input": {
+      "title": "The Remix Song",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "067-adversarial",
+    "input": {
+      "title": "Acoustic Dreams"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "068-adversarial",
+    "input": {
+      "title": "Acoustic Dreams",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "069-adversarial",
+    "input": {
+      "title": "Demo Days"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "070-adversarial",
+    "input": {
+      "title": "Demo Days",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "071-adversarial",
+    "input": {
+      "title": "Reverb City"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "072-adversarial",
+    "input": {
+      "title": "Reverb City",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "073-adversarial",
+    "input": {
+      "title": "Cover Story"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "074-adversarial",
+    "input": {
+      "title": "Cover Story",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "075-adversarial",
+    "input": {
+      "title": "Session 9"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "076-adversarial",
+    "input": {
+      "title": "Session 9",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "077-adversarial",
+    "input": {
+      "title": "Live and Let Die"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "078-adversarial",
+    "input": {
+      "title": "Live and Let Die",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "079-adversarial",
+    "input": {
+      "title": "Original Mix"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "080-adversarial",
+    "input": {
+      "title": "Original Mix",
+      "artists": [
+        "Live Remix",
+        "Cover Band"
+      ],
+      "album": "Live at Wembley"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "081-noise",
+    "input": {
+      "title": "song (official audio)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "082-noise",
+    "input": {
+      "title": "song [official audio]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "083-noise",
+    "input": {
+      "title": "song - official audio",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "084-noise",
+    "input": {
+      "title": "song (official video)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "085-noise",
+    "input": {
+      "title": "song [official video]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "086-noise",
+    "input": {
+      "title": "song - official video",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "087-noise",
+    "input": {
+      "title": "song (official music video)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "088-noise",
+    "input": {
+      "title": "song [official music video]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "089-noise",
+    "input": {
+      "title": "song - official music video",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "090-noise",
+    "input": {
+      "title": "song (music video)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "091-noise",
+    "input": {
+      "title": "song [music video]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "092-noise",
+    "input": {
+      "title": "song - music video",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "093-noise",
+    "input": {
+      "title": "song (lyric video)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "094-noise",
+    "input": {
+      "title": "song [lyric video]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "095-noise",
+    "input": {
+      "title": "song - lyric video",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "096-noise",
+    "input": {
+      "title": "song (lyrics video)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "097-noise",
+    "input": {
+      "title": "song [lyrics video]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "098-noise",
+    "input": {
+      "title": "song - lyrics video",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "099-noise",
+    "input": {
+      "title": "song (lyrics)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "100-noise",
+    "input": {
+      "title": "song [lyrics]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "101-noise",
+    "input": {
+      "title": "song - lyrics",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "102-noise",
+    "input": {
+      "title": "song (visualizer)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "103-noise",
+    "input": {
+      "title": "song [visualizer]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "104-noise",
+    "input": {
+      "title": "song - visualizer",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "105-noise",
+    "input": {
+      "title": "song (hd)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "106-noise",
+    "input": {
+      "title": "song [hd]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "107-noise",
+    "input": {
+      "title": "song - hd",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "108-noise",
+    "input": {
+      "title": "song (hq)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "109-noise",
+    "input": {
+      "title": "song [hq]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "110-noise",
+    "input": {
+      "title": "song - hq",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "111-noise",
+    "input": {
+      "title": "song (4k)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "112-noise",
+    "input": {
+      "title": "song [4k]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "113-noise",
+    "input": {
+      "title": "song - 4k",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "114-noise",
+    "input": {
+      "title": "song (8d)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "115-noise",
+    "input": {
+      "title": "song [8d]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "116-noise",
+    "input": {
+      "title": "song - 8d",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "117-noise",
+    "input": {
+      "title": "song (8d audio)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "118-noise",
+    "input": {
+      "title": "song [8d audio]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "119-noise",
+    "input": {
+      "title": "song - 8d audio",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "120-noise",
+    "input": {
+      "title": "song (audio)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "121-noise",
+    "input": {
+      "title": "song [audio]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "122-noise",
+    "input": {
+      "title": "song - audio",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "123-noise",
+    "input": {
+      "title": "song (video)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "124-noise",
+    "input": {
+      "title": "song [video]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "125-noise",
+    "input": {
+      "title": "song - video",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "126-noise",
+    "input": {
+      "title": "song (official video / hd)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "127-noise",
+    "input": {
+      "title": "song [official video / hd]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "128-noise",
+    "input": {
+      "title": "song - official video / hd",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "noise",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "129-adversarial",
+    "input": {
+      "title": "song (live forever)"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "130-adversarial",
+    "input": {
+      "title": "song (cover me)"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "131-adversarial",
+    "input": {
+      "title": "song (demo days)"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "132-adversarial",
+    "input": {
+      "title": "song (remix city)"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "133-adversarial",
+    "input": {
+      "title": "song (acoustic dreams)"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "134-adversarial",
+    "input": {
+      "title": "song (radio silence)"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "135-adversarial",
+    "input": {
+      "title": "song (nightcore dreams)"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "136-adversarial",
+    "input": {
+      "title": "song (reverb city)"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "137-adversarial",
+    "input": {
+      "title": "song (original mix)"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "138-adversarial",
+    "input": {
+      "title": "song (from movie)"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "139-adversarial",
+    "input": {
+      "title": "song (deluxe edition)"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "140-adversarial",
+    "input": {
+      "title": "song (feat. live)"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "141-adversarial",
+    "input": {
+      "title": "song (ft. remix)"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "142-adversarial",
+    "input": {
+      "title": "song feat. cover"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "143-adversarial",
+    "input": {
+      "title": "song (live?)"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "144-adversarial",
+    "input": {
+      "title": "song (acoustic?)"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "145-adversarial",
+    "input": {
+      "title": "song (live]"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "146-adversarial",
+    "input": {
+      "title": "song [remix)"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "147-adversarial",
+    "input": {
+      "title": "song (live"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "148-adversarial",
+    "input": {
+      "title": "(live)"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "149-adversarial",
+    "input": {
+      "title": "song (nested (remix))"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "150-adversarial",
+    "input": {
+      "title": "song (from remix movie)"
+    },
+    "category": "adversarial",
+    "expected": {
+      "version_tags": [],
+      "confidence": "low",
+      "evidence": [],
+      "has_alternate_version_evidence": false,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "151-known",
+    "input": {
+      "title": "song (live)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "152-known",
+    "input": {
+      "title": "song [live]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "153-known",
+    "input": {
+      "title": "song - live",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "dash_qualifier",
+          "raw": "live",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "154-known",
+    "input": {
+      "title": "song (live version)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "155-known",
+    "input": {
+      "title": "song [live version]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "156-known",
+    "input": {
+      "title": "song - live version",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "dash_qualifier",
+          "raw": "live version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "157-known",
+    "input": {
+      "title": "song (live recording)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live recording",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "158-known",
+    "input": {
+      "title": "song [live recording]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live recording",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "159-known",
+    "input": {
+      "title": "song - live recording",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "dash_qualifier",
+          "raw": "live recording",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "160-known",
+    "input": {
+      "title": "song (live at wembley)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live at wembley",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "161-known",
+    "input": {
+      "title": "song [live at wembley]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live at wembley",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "162-known",
+    "input": {
+      "title": "song - live at wembley",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "dash_qualifier",
+          "raw": "live at wembley",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "163-known",
+    "input": {
+      "title": "song (live from abbey road)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live from abbey road",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "164-known",
+    "input": {
+      "title": "song [live from abbey road]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live from abbey road",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "165-known",
+    "input": {
+      "title": "song - live from abbey road",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "dash_qualifier",
+          "raw": "live from abbey road",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "166-known",
+    "input": {
+      "title": "song (live in berlin)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live in berlin",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "167-known",
+    "input": {
+      "title": "song [live in berlin]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live in berlin",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "168-known",
+    "input": {
+      "title": "song - live in berlin",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "dash_qualifier",
+          "raw": "live in berlin",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "169-known",
+    "input": {
+      "title": "song (live on radio)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live on radio",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "170-known",
+    "input": {
+      "title": "song [live on radio]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live on radio",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "171-known",
+    "input": {
+      "title": "song - live on radio",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "dash_qualifier",
+          "raw": "live on radio",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "172-known",
+    "input": {
+      "title": "song (live at remix club)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live at remix club",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "173-known",
+    "input": {
+      "title": "song [live at remix club]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live at remix club",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "174-known",
+    "input": {
+      "title": "song - live at remix club",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "dash_qualifier",
+          "raw": "live at remix club",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "175-known",
+    "input": {
+      "title": "song (concert)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "concert"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "concert",
+          "source": "bracket_qualifier",
+          "raw": "concert",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "176-known",
+    "input": {
+      "title": "song [concert]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "concert"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "concert",
+          "source": "bracket_qualifier",
+          "raw": "concert",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "177-known",
+    "input": {
+      "title": "song - concert",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "concert"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "concert",
+          "source": "dash_qualifier",
+          "raw": "concert",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "178-known",
+    "input": {
+      "title": "song (concert version)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "concert"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "concert",
+          "source": "bracket_qualifier",
+          "raw": "concert version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "179-known",
+    "input": {
+      "title": "song [concert version]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "concert"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "concert",
+          "source": "bracket_qualifier",
+          "raw": "concert version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "180-known",
+    "input": {
+      "title": "song - concert version",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "concert"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "concert",
+          "source": "dash_qualifier",
+          "raw": "concert version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "181-known",
+    "input": {
+      "title": "song (concert recording)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "concert"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "concert",
+          "source": "bracket_qualifier",
+          "raw": "concert recording",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "182-known",
+    "input": {
+      "title": "song [concert recording]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "concert"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "concert",
+          "source": "bracket_qualifier",
+          "raw": "concert recording",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "183-known",
+    "input": {
+      "title": "song - concert recording",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "concert"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "concert",
+          "source": "dash_qualifier",
+          "raw": "concert recording",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "184-known",
+    "input": {
+      "title": "song (in concert)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "concert"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "concert",
+          "source": "bracket_qualifier",
+          "raw": "in concert",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "185-known",
+    "input": {
+      "title": "song [in concert]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "concert"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "concert",
+          "source": "bracket_qualifier",
+          "raw": "in concert",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "186-known",
+    "input": {
+      "title": "song - in concert",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "concert"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "concert",
+          "source": "dash_qualifier",
+          "raw": "in concert",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "187-known",
+    "input": {
+      "title": "song (session)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "session"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "session",
+          "source": "bracket_qualifier",
+          "raw": "session",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "188-known",
+    "input": {
+      "title": "song [session]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "session"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "session",
+          "source": "bracket_qualifier",
+          "raw": "session",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "189-known",
+    "input": {
+      "title": "song - session",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "session"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "session",
+          "source": "dash_qualifier",
+          "raw": "session",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "190-known",
+    "input": {
+      "title": "song (bbc session)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "session"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "session",
+          "source": "bracket_qualifier",
+          "raw": "bbc session",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "191-known",
+    "input": {
+      "title": "song [bbc session]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "session"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "session",
+          "source": "bracket_qualifier",
+          "raw": "bbc session",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "192-known",
+    "input": {
+      "title": "song - bbc session",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "session"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "session",
+          "source": "dash_qualifier",
+          "raw": "bbc session",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "193-known",
+    "input": {
+      "title": "song (studio session)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "session"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "session",
+          "source": "bracket_qualifier",
+          "raw": "studio session",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "194-known",
+    "input": {
+      "title": "song [studio session]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "session"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "session",
+          "source": "bracket_qualifier",
+          "raw": "studio session",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "195-known",
+    "input": {
+      "title": "song - studio session",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "session"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "session",
+          "source": "dash_qualifier",
+          "raw": "studio session",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "196-known",
+    "input": {
+      "title": "song (acoustic)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "acoustic"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "acoustic",
+          "source": "bracket_qualifier",
+          "raw": "acoustic",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "197-known",
+    "input": {
+      "title": "song [acoustic]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "acoustic"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "acoustic",
+          "source": "bracket_qualifier",
+          "raw": "acoustic",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "198-known",
+    "input": {
+      "title": "song - acoustic",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "acoustic"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "acoustic",
+          "source": "dash_qualifier",
+          "raw": "acoustic",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "199-known",
+    "input": {
+      "title": "song (acoustic version)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "acoustic"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "acoustic",
+          "source": "bracket_qualifier",
+          "raw": "acoustic version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "200-known",
+    "input": {
+      "title": "song [acoustic version]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "acoustic"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "acoustic",
+          "source": "bracket_qualifier",
+          "raw": "acoustic version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "201-known",
+    "input": {
+      "title": "song - acoustic version",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "acoustic"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "acoustic",
+          "source": "dash_qualifier",
+          "raw": "acoustic version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "202-known",
+    "input": {
+      "title": "song (remix)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remix",
+          "source": "bracket_qualifier",
+          "raw": "remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "203-known",
+    "input": {
+      "title": "song [remix]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remix",
+          "source": "bracket_qualifier",
+          "raw": "remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "204-known",
+    "input": {
+      "title": "song - remix",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remix",
+          "source": "dash_qualifier",
+          "raw": "remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "205-known",
+    "input": {
+      "title": "song (remix version)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remix",
+          "source": "bracket_qualifier",
+          "raw": "remix version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "206-known",
+    "input": {
+      "title": "song [remix version]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remix",
+          "source": "bracket_qualifier",
+          "raw": "remix version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "207-known",
+    "input": {
+      "title": "song - remix version",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remix",
+          "source": "dash_qualifier",
+          "raw": "remix version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "208-known",
+    "input": {
+      "title": "song (tiësto remix)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remix",
+          "source": "bracket_qualifier",
+          "raw": "tiësto remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "209-known",
+    "input": {
+      "title": "song [tiësto remix]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remix",
+          "source": "bracket_qualifier",
+          "raw": "tiësto remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "210-known",
+    "input": {
+      "title": "song - tiësto remix",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remix",
+          "source": "dash_qualifier",
+          "raw": "tiësto remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "211-known",
+    "input": {
+      "title": "song (fred again.. remix)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remix",
+          "source": "bracket_qualifier",
+          "raw": "fred again.. remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "212-known",
+    "input": {
+      "title": "song [fred again.. remix]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remix",
+          "source": "bracket_qualifier",
+          "raw": "fred again.. remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "213-known",
+    "input": {
+      "title": "song - fred again.. remix",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remix",
+          "source": "dash_qualifier",
+          "raw": "fred again.. remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "214-known",
+    "input": {
+      "title": "song (extended remix)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remix",
+          "source": "bracket_qualifier",
+          "raw": "extended remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "215-known",
+    "input": {
+      "title": "song [extended remix]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remix",
+          "source": "bracket_qualifier",
+          "raw": "extended remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "216-known",
+    "input": {
+      "title": "song - extended remix",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remix",
+          "source": "dash_qualifier",
+          "raw": "extended remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "217-known",
+    "input": {
+      "title": "song (club remix)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remix",
+          "source": "bracket_qualifier",
+          "raw": "club remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "218-known",
+    "input": {
+      "title": "song [club remix]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remix",
+          "source": "bracket_qualifier",
+          "raw": "club remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "219-known",
+    "input": {
+      "title": "song - club remix",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remix",
+          "source": "dash_qualifier",
+          "raw": "club remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "220-known",
+    "input": {
+      "title": "song (live band remix)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remix",
+          "source": "bracket_qualifier",
+          "raw": "live band remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "221-known",
+    "input": {
+      "title": "song [live band remix]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remix",
+          "source": "bracket_qualifier",
+          "raw": "live band remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "222-known",
+    "input": {
+      "title": "song - live band remix",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remix",
+          "source": "dash_qualifier",
+          "raw": "live band remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "223-known",
+    "input": {
+      "title": "song (remaster)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remaster"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remaster",
+          "source": "bracket_qualifier",
+          "raw": "remaster",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "224-known",
+    "input": {
+      "title": "song [remaster]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remaster"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remaster",
+          "source": "bracket_qualifier",
+          "raw": "remaster",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "225-known",
+    "input": {
+      "title": "song - remaster",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remaster"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remaster",
+          "source": "dash_qualifier",
+          "raw": "remaster",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "226-known",
+    "input": {
+      "title": "song (remastered)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remaster"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remaster",
+          "source": "bracket_qualifier",
+          "raw": "remastered",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "227-known",
+    "input": {
+      "title": "song [remastered]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remaster"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remaster",
+          "source": "bracket_qualifier",
+          "raw": "remastered",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "228-known",
+    "input": {
+      "title": "song - remastered",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remaster"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remaster",
+          "source": "dash_qualifier",
+          "raw": "remastered",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "229-known",
+    "input": {
+      "title": "song (2011 remaster)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remaster"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remaster",
+          "source": "bracket_qualifier",
+          "raw": "2011 remaster",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "230-known",
+    "input": {
+      "title": "song [2011 remaster]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remaster"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remaster",
+          "source": "bracket_qualifier",
+          "raw": "2011 remaster",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "231-known",
+    "input": {
+      "title": "song - 2011 remaster",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remaster"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remaster",
+          "source": "dash_qualifier",
+          "raw": "2011 remaster",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "232-known",
+    "input": {
+      "title": "song (remastered 2011)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remaster"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remaster",
+          "source": "bracket_qualifier",
+          "raw": "remastered 2011",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "233-known",
+    "input": {
+      "title": "song [remastered 2011]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remaster"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remaster",
+          "source": "bracket_qualifier",
+          "raw": "remastered 2011",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "234-known",
+    "input": {
+      "title": "song - remastered 2011",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remaster"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remaster",
+          "source": "dash_qualifier",
+          "raw": "remastered 2011",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "235-known",
+    "input": {
+      "title": "song (digital remaster)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remaster"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remaster",
+          "source": "bracket_qualifier",
+          "raw": "digital remaster",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "236-known",
+    "input": {
+      "title": "song [digital remaster]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remaster"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remaster",
+          "source": "bracket_qualifier",
+          "raw": "digital remaster",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "237-known",
+    "input": {
+      "title": "song - digital remaster",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "remaster"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remaster",
+          "source": "dash_qualifier",
+          "raw": "digital remaster",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "238-known",
+    "input": {
+      "title": "song (edit)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "edit"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "edit",
+          "source": "bracket_qualifier",
+          "raw": "edit",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "239-known",
+    "input": {
+      "title": "song [edit]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "edit"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "edit",
+          "source": "bracket_qualifier",
+          "raw": "edit",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "240-known",
+    "input": {
+      "title": "song - edit",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "edit"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "edit",
+          "source": "dash_qualifier",
+          "raw": "edit",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "241-known",
+    "input": {
+      "title": "song (single edit)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "edit"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "edit",
+          "source": "bracket_qualifier",
+          "raw": "single edit",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "242-known",
+    "input": {
+      "title": "song [single edit]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "edit"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "edit",
+          "source": "bracket_qualifier",
+          "raw": "single edit",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "243-known",
+    "input": {
+      "title": "song - single edit",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "edit"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "edit",
+          "source": "dash_qualifier",
+          "raw": "single edit",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "244-known",
+    "input": {
+      "title": "song (extended edit)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "edit"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "edit",
+          "source": "bracket_qualifier",
+          "raw": "extended edit",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "245-known",
+    "input": {
+      "title": "song [extended edit]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "edit"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "edit",
+          "source": "bracket_qualifier",
+          "raw": "extended edit",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "246-known",
+    "input": {
+      "title": "song - extended edit",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "edit"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "edit",
+          "source": "dash_qualifier",
+          "raw": "extended edit",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "247-known",
+    "input": {
+      "title": "song (club edit)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "edit"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "edit",
+          "source": "bracket_qualifier",
+          "raw": "club edit",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "248-known",
+    "input": {
+      "title": "song [club edit]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "edit"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "edit",
+          "source": "bracket_qualifier",
+          "raw": "club edit",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "249-known",
+    "input": {
+      "title": "song - club edit",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "edit"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "edit",
+          "source": "dash_qualifier",
+          "raw": "club edit",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "250-known",
+    "input": {
+      "title": "song (radio edit)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "radio_edit"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "radio_edit",
+          "source": "bracket_qualifier",
+          "raw": "radio edit",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "251-known",
+    "input": {
+      "title": "song [radio edit]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "radio_edit"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "radio_edit",
+          "source": "bracket_qualifier",
+          "raw": "radio edit",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "252-known",
+    "input": {
+      "title": "song - radio edit",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "radio_edit"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "radio_edit",
+          "source": "dash_qualifier",
+          "raw": "radio edit",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "253-known",
+    "input": {
+      "title": "song (radio version)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "radio_edit"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "radio_edit",
+          "source": "bracket_qualifier",
+          "raw": "radio version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "254-known",
+    "input": {
+      "title": "song [radio version]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "radio_edit"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "radio_edit",
+          "source": "bracket_qualifier",
+          "raw": "radio version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "255-known",
+    "input": {
+      "title": "song - radio version",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "radio_edit"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "radio_edit",
+          "source": "dash_qualifier",
+          "raw": "radio version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "256-known",
+    "input": {
+      "title": "song (demo)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "demo"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "demo",
+          "source": "bracket_qualifier",
+          "raw": "demo",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "257-known",
+    "input": {
+      "title": "song [demo]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "demo"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "demo",
+          "source": "bracket_qualifier",
+          "raw": "demo",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "258-known",
+    "input": {
+      "title": "song - demo",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "demo"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "demo",
+          "source": "dash_qualifier",
+          "raw": "demo",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "259-known",
+    "input": {
+      "title": "song (demo version)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "demo"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "demo",
+          "source": "bracket_qualifier",
+          "raw": "demo version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "260-known",
+    "input": {
+      "title": "song [demo version]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "demo"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "demo",
+          "source": "bracket_qualifier",
+          "raw": "demo version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "261-known",
+    "input": {
+      "title": "song - demo version",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "demo"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "demo",
+          "source": "dash_qualifier",
+          "raw": "demo version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "262-known",
+    "input": {
+      "title": "song (early demo)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "demo"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "demo",
+          "source": "bracket_qualifier",
+          "raw": "early demo",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "263-known",
+    "input": {
+      "title": "song [early demo]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "demo"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "demo",
+          "source": "bracket_qualifier",
+          "raw": "early demo",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "264-known",
+    "input": {
+      "title": "song - early demo",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "demo"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "demo",
+          "source": "dash_qualifier",
+          "raw": "early demo",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "265-known",
+    "input": {
+      "title": "song (instrumental)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "instrumental"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "instrumental",
+          "source": "bracket_qualifier",
+          "raw": "instrumental",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "266-known",
+    "input": {
+      "title": "song [instrumental]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "instrumental"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "instrumental",
+          "source": "bracket_qualifier",
+          "raw": "instrumental",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "267-known",
+    "input": {
+      "title": "song - instrumental",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "instrumental"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "instrumental",
+          "source": "dash_qualifier",
+          "raw": "instrumental",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "268-known",
+    "input": {
+      "title": "song (instrumental version)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "instrumental"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "instrumental",
+          "source": "bracket_qualifier",
+          "raw": "instrumental version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "269-known",
+    "input": {
+      "title": "song [instrumental version]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "instrumental"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "instrumental",
+          "source": "bracket_qualifier",
+          "raw": "instrumental version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "270-known",
+    "input": {
+      "title": "song - instrumental version",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "instrumental"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "instrumental",
+          "source": "dash_qualifier",
+          "raw": "instrumental version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "271-known",
+    "input": {
+      "title": "song (karaoke)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "karaoke"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "karaoke",
+          "source": "bracket_qualifier",
+          "raw": "karaoke",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "272-known",
+    "input": {
+      "title": "song [karaoke]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "karaoke"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "karaoke",
+          "source": "bracket_qualifier",
+          "raw": "karaoke",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "273-known",
+    "input": {
+      "title": "song - karaoke",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "karaoke"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "karaoke",
+          "source": "dash_qualifier",
+          "raw": "karaoke",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "274-known",
+    "input": {
+      "title": "song (karaoke version)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "karaoke"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "karaoke",
+          "source": "bracket_qualifier",
+          "raw": "karaoke version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "275-known",
+    "input": {
+      "title": "song [karaoke version]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "karaoke"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "karaoke",
+          "source": "bracket_qualifier",
+          "raw": "karaoke version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "276-known",
+    "input": {
+      "title": "song - karaoke version",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "karaoke"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "karaoke",
+          "source": "dash_qualifier",
+          "raw": "karaoke version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "277-known",
+    "input": {
+      "title": "song (cover)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "cover"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "cover",
+          "source": "bracket_qualifier",
+          "raw": "cover",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "278-known",
+    "input": {
+      "title": "song [cover]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "cover"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "cover",
+          "source": "bracket_qualifier",
+          "raw": "cover",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "279-known",
+    "input": {
+      "title": "song - cover",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "cover"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "cover",
+          "source": "dash_qualifier",
+          "raw": "cover",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "280-known",
+    "input": {
+      "title": "song (cover version)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "cover"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "cover",
+          "source": "bracket_qualifier",
+          "raw": "cover version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "281-known",
+    "input": {
+      "title": "song [cover version]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "cover"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "cover",
+          "source": "bracket_qualifier",
+          "raw": "cover version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "282-known",
+    "input": {
+      "title": "song - cover version",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "cover"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "cover",
+          "source": "dash_qualifier",
+          "raw": "cover version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "283-known",
+    "input": {
+      "title": "song (björk cover)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "cover"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "cover",
+          "source": "bracket_qualifier",
+          "raw": "björk cover",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "284-known",
+    "input": {
+      "title": "song [björk cover]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "cover"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "cover",
+          "source": "bracket_qualifier",
+          "raw": "björk cover",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "285-known",
+    "input": {
+      "title": "song - björk cover",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "cover"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "cover",
+          "source": "dash_qualifier",
+          "raw": "björk cover",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "286-known",
+    "input": {
+      "title": "song (slowed)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "slowed"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "bracket_qualifier",
+          "raw": "slowed",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "287-known",
+    "input": {
+      "title": "song [slowed]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "slowed"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "bracket_qualifier",
+          "raw": "slowed",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "288-known",
+    "input": {
+      "title": "song - slowed",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "slowed"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "dash_qualifier",
+          "raw": "slowed",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "289-known",
+    "input": {
+      "title": "song (slowed down)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "slowed"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "bracket_qualifier",
+          "raw": "slowed down",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "290-known",
+    "input": {
+      "title": "song [slowed down]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "slowed"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "bracket_qualifier",
+          "raw": "slowed down",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "291-known",
+    "input": {
+      "title": "song - slowed down",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "slowed"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "dash_qualifier",
+          "raw": "slowed down",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "292-known",
+    "input": {
+      "title": "song (slowed version)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "slowed"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "bracket_qualifier",
+          "raw": "slowed version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "293-known",
+    "input": {
+      "title": "song [slowed version]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "slowed"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "bracket_qualifier",
+          "raw": "slowed version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "294-known",
+    "input": {
+      "title": "song - slowed version",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "slowed"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "dash_qualifier",
+          "raw": "slowed version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "295-known",
+    "input": {
+      "title": "song (sped up)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "sped_up"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "sped_up",
+          "source": "bracket_qualifier",
+          "raw": "sped up",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "296-known",
+    "input": {
+      "title": "song [sped up]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "sped_up"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "sped_up",
+          "source": "bracket_qualifier",
+          "raw": "sped up",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "297-known",
+    "input": {
+      "title": "song - sped up",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "sped_up"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "sped_up",
+          "source": "dash_qualifier",
+          "raw": "sped up",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "298-known",
+    "input": {
+      "title": "song (speed up version)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "sped_up"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "sped_up",
+          "source": "bracket_qualifier",
+          "raw": "speed up version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "299-known",
+    "input": {
+      "title": "song [speed up version]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "sped_up"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "sped_up",
+          "source": "bracket_qualifier",
+          "raw": "speed up version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "300-known",
+    "input": {
+      "title": "song - speed up version",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "sped_up"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "sped_up",
+          "source": "dash_qualifier",
+          "raw": "speed up version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "301-known",
+    "input": {
+      "title": "song (nightcore)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "nightcore"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "nightcore",
+          "source": "bracket_qualifier",
+          "raw": "nightcore",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "302-known",
+    "input": {
+      "title": "song [nightcore]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "nightcore"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "nightcore",
+          "source": "bracket_qualifier",
+          "raw": "nightcore",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "303-known",
+    "input": {
+      "title": "song - nightcore",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "nightcore"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "nightcore",
+          "source": "dash_qualifier",
+          "raw": "nightcore",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "304-known",
+    "input": {
+      "title": "song (nightcore version)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "nightcore"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "nightcore",
+          "source": "bracket_qualifier",
+          "raw": "nightcore version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "305-known",
+    "input": {
+      "title": "song [nightcore version]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "nightcore"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "nightcore",
+          "source": "bracket_qualifier",
+          "raw": "nightcore version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "306-known",
+    "input": {
+      "title": "song - nightcore version",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "nightcore"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "nightcore",
+          "source": "dash_qualifier",
+          "raw": "nightcore version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "307-known",
+    "input": {
+      "title": "song (reverb)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "reverb"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "reverb",
+          "source": "bracket_qualifier",
+          "raw": "reverb",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "308-known",
+    "input": {
+      "title": "song [reverb]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "reverb"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "reverb",
+          "source": "bracket_qualifier",
+          "raw": "reverb",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "309-known",
+    "input": {
+      "title": "song - reverb",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "reverb"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "reverb",
+          "source": "dash_qualifier",
+          "raw": "reverb",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "310-known",
+    "input": {
+      "title": "song (reverbed)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "reverb"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "reverb",
+          "source": "bracket_qualifier",
+          "raw": "reverbed",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "311-known",
+    "input": {
+      "title": "song [reverbed]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "reverb"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "reverb",
+          "source": "bracket_qualifier",
+          "raw": "reverbed",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "312-known",
+    "input": {
+      "title": "song - reverbed",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "known",
+    "expected": {
+      "version_tags": [
+        "reverb"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "reverb",
+          "source": "dash_qualifier",
+          "raw": "reverbed",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "313-multi_label",
+    "input": {
+      "title": "song (slowed + reverb)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "slowed",
+        "reverb"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "bracket_qualifier",
+          "raw": "slowed + reverb",
+          "confidence": "high"
+        },
+        {
+          "tag": "reverb",
+          "source": "bracket_qualifier",
+          "raw": "slowed + reverb",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "314-multi_label",
+    "input": {
+      "title": "song [slowed + reverb]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "slowed",
+        "reverb"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "bracket_qualifier",
+          "raw": "slowed + reverb",
+          "confidence": "high"
+        },
+        {
+          "tag": "reverb",
+          "source": "bracket_qualifier",
+          "raw": "slowed + reverb",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "315-multi_label",
+    "input": {
+      "title": "song - slowed + reverb",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "slowed",
+        "reverb"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "dash_qualifier",
+          "raw": "slowed + reverb",
+          "confidence": "high"
+        },
+        {
+          "tag": "reverb",
+          "source": "dash_qualifier",
+          "raw": "slowed + reverb",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "316-multi_label",
+    "input": {
+      "title": "song (acoustic live)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "live",
+        "acoustic"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "acoustic live",
+          "confidence": "high"
+        },
+        {
+          "tag": "acoustic",
+          "source": "bracket_qualifier",
+          "raw": "acoustic live",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "317-multi_label",
+    "input": {
+      "title": "song [acoustic live]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "live",
+        "acoustic"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "acoustic live",
+          "confidence": "high"
+        },
+        {
+          "tag": "acoustic",
+          "source": "bracket_qualifier",
+          "raw": "acoustic live",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "318-multi_label",
+    "input": {
+      "title": "song - acoustic live",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "live",
+        "acoustic"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "dash_qualifier",
+          "raw": "acoustic live",
+          "confidence": "high"
+        },
+        {
+          "tag": "acoustic",
+          "source": "dash_qualifier",
+          "raw": "acoustic live",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "319-multi_label",
+    "input": {
+      "title": "song (live remix)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "live",
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live remix",
+          "confidence": "high"
+        },
+        {
+          "tag": "remix",
+          "source": "bracket_qualifier",
+          "raw": "live remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "320-multi_label",
+    "input": {
+      "title": "song [live remix]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "live",
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live remix",
+          "confidence": "high"
+        },
+        {
+          "tag": "remix",
+          "source": "bracket_qualifier",
+          "raw": "live remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "321-multi_label",
+    "input": {
+      "title": "song - live remix",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "live",
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "dash_qualifier",
+          "raw": "live remix",
+          "confidence": "high"
+        },
+        {
+          "tag": "remix",
+          "source": "dash_qualifier",
+          "raw": "live remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "322-multi_label",
+    "input": {
+      "title": "song (remastered radio edit)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "remaster",
+        "radio_edit"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remaster",
+          "source": "bracket_qualifier",
+          "raw": "remastered radio edit",
+          "confidence": "high"
+        },
+        {
+          "tag": "radio_edit",
+          "source": "bracket_qualifier",
+          "raw": "remastered radio edit",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "323-multi_label",
+    "input": {
+      "title": "song [remastered radio edit]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "remaster",
+        "radio_edit"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remaster",
+          "source": "bracket_qualifier",
+          "raw": "remastered radio edit",
+          "confidence": "high"
+        },
+        {
+          "tag": "radio_edit",
+          "source": "bracket_qualifier",
+          "raw": "remastered radio edit",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "324-multi_label",
+    "input": {
+      "title": "song - remastered radio edit",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "remaster",
+        "radio_edit"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remaster",
+          "source": "dash_qualifier",
+          "raw": "remastered radio edit",
+          "confidence": "high"
+        },
+        {
+          "tag": "radio_edit",
+          "source": "dash_qualifier",
+          "raw": "remastered radio edit",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "325-multi_label",
+    "input": {
+      "title": "song (acoustic instrumental)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "acoustic",
+        "instrumental"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "acoustic",
+          "source": "bracket_qualifier",
+          "raw": "acoustic instrumental",
+          "confidence": "high"
+        },
+        {
+          "tag": "instrumental",
+          "source": "bracket_qualifier",
+          "raw": "acoustic instrumental",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "326-multi_label",
+    "input": {
+      "title": "song [acoustic instrumental]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "acoustic",
+        "instrumental"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "acoustic",
+          "source": "bracket_qualifier",
+          "raw": "acoustic instrumental",
+          "confidence": "high"
+        },
+        {
+          "tag": "instrumental",
+          "source": "bracket_qualifier",
+          "raw": "acoustic instrumental",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "327-multi_label",
+    "input": {
+      "title": "song - acoustic instrumental",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "acoustic",
+        "instrumental"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "acoustic",
+          "source": "dash_qualifier",
+          "raw": "acoustic instrumental",
+          "confidence": "high"
+        },
+        {
+          "tag": "instrumental",
+          "source": "dash_qualifier",
+          "raw": "acoustic instrumental",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "328-multi_label",
+    "input": {
+      "title": "song (live session)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "live",
+        "session"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live session",
+          "confidence": "high"
+        },
+        {
+          "tag": "session",
+          "source": "bracket_qualifier",
+          "raw": "live session",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "329-multi_label",
+    "input": {
+      "title": "song [live session]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "live",
+        "session"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live session",
+          "confidence": "high"
+        },
+        {
+          "tag": "session",
+          "source": "bracket_qualifier",
+          "raw": "live session",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "330-multi_label",
+    "input": {
+      "title": "song - live session",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "live",
+        "session"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "dash_qualifier",
+          "raw": "live session",
+          "confidence": "high"
+        },
+        {
+          "tag": "session",
+          "source": "dash_qualifier",
+          "raw": "live session",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "331-multi_label",
+    "input": {
+      "title": "song (acoustic session)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "session",
+        "acoustic"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "session",
+          "source": "bracket_qualifier",
+          "raw": "acoustic session",
+          "confidence": "high"
+        },
+        {
+          "tag": "acoustic",
+          "source": "bracket_qualifier",
+          "raw": "acoustic session",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "332-multi_label",
+    "input": {
+      "title": "song [acoustic session]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "session",
+        "acoustic"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "session",
+          "source": "bracket_qualifier",
+          "raw": "acoustic session",
+          "confidence": "high"
+        },
+        {
+          "tag": "acoustic",
+          "source": "bracket_qualifier",
+          "raw": "acoustic session",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "333-multi_label",
+    "input": {
+      "title": "song - acoustic session",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "session",
+        "acoustic"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "session",
+          "source": "dash_qualifier",
+          "raw": "acoustic session",
+          "confidence": "high"
+        },
+        {
+          "tag": "acoustic",
+          "source": "dash_qualifier",
+          "raw": "acoustic session",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "334-multi_label",
+    "input": {
+      "title": "song (live / acoustic)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "live",
+        "acoustic"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live / acoustic",
+          "confidence": "high"
+        },
+        {
+          "tag": "acoustic",
+          "source": "bracket_qualifier",
+          "raw": "live / acoustic",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "335-multi_label",
+    "input": {
+      "title": "song [live / acoustic]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "live",
+        "acoustic"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live / acoustic",
+          "confidence": "high"
+        },
+        {
+          "tag": "acoustic",
+          "source": "bracket_qualifier",
+          "raw": "live / acoustic",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "336-multi_label",
+    "input": {
+      "title": "song - live / acoustic",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "live",
+        "acoustic"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "dash_qualifier",
+          "raw": "live / acoustic",
+          "confidence": "high"
+        },
+        {
+          "tag": "acoustic",
+          "source": "dash_qualifier",
+          "raw": "live / acoustic",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "337-multi_label",
+    "input": {
+      "title": "song (acoustic & instrumental)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "acoustic",
+        "instrumental"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "acoustic",
+          "source": "bracket_qualifier",
+          "raw": "acoustic & instrumental",
+          "confidence": "high"
+        },
+        {
+          "tag": "instrumental",
+          "source": "bracket_qualifier",
+          "raw": "acoustic & instrumental",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "338-multi_label",
+    "input": {
+      "title": "song [acoustic & instrumental]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "acoustic",
+        "instrumental"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "acoustic",
+          "source": "bracket_qualifier",
+          "raw": "acoustic & instrumental",
+          "confidence": "high"
+        },
+        {
+          "tag": "instrumental",
+          "source": "bracket_qualifier",
+          "raw": "acoustic & instrumental",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "339-multi_label",
+    "input": {
+      "title": "song - acoustic & instrumental",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "acoustic",
+        "instrumental"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "acoustic",
+          "source": "dash_qualifier",
+          "raw": "acoustic & instrumental",
+          "confidence": "high"
+        },
+        {
+          "tag": "instrumental",
+          "source": "dash_qualifier",
+          "raw": "acoustic & instrumental",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "340-multi_label",
+    "input": {
+      "title": "song (live, remix)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "live",
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live, remix",
+          "confidence": "high"
+        },
+        {
+          "tag": "remix",
+          "source": "bracket_qualifier",
+          "raw": "live, remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "341-multi_label",
+    "input": {
+      "title": "song [live, remix]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "live",
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live, remix",
+          "confidence": "high"
+        },
+        {
+          "tag": "remix",
+          "source": "bracket_qualifier",
+          "raw": "live, remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "342-multi_label",
+    "input": {
+      "title": "song - live, remix",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "multi_label",
+    "expected": {
+      "version_tags": [
+        "live",
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "dash_qualifier",
+          "raw": "live, remix",
+          "confidence": "high"
+        },
+        {
+          "tag": "remix",
+          "source": "dash_qualifier",
+          "raw": "live, remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "343-international",
+    "input": {
+      "title": "Москва (live)"
+    },
+    "category": "international",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "344-international",
+    "input": {
+      "title": "夜に駆ける (remix)"
+    },
+    "category": "international",
+    "expected": {
+      "version_tags": [
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remix",
+          "source": "bracket_qualifier",
+          "raw": "remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "345-international",
+    "input": {
+      "title": "봄날 (live)"
+    },
+    "category": "international",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "346-international",
+    "input": {
+      "title": "Beyoncé (acoustic)"
+    },
+    "category": "international",
+    "expected": {
+      "version_tags": [
+        "acoustic"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "acoustic",
+          "source": "bracket_qualifier",
+          "raw": "acoustic",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "347-international",
+    "input": {
+      "title": "Été - radio edit"
+    },
+    "category": "international",
+    "expected": {
+      "version_tags": [
+        "radio_edit"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "radio_edit",
+          "source": "dash_qualifier",
+          "raw": "radio edit",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "348-international",
+    "input": {
+      "title": "Песня (slowed + reverb)"
+    },
+    "category": "international",
+    "expected": {
+      "version_tags": [
+        "slowed",
+        "reverb"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "bracket_qualifier",
+          "raw": "slowed + reverb",
+          "confidence": "high"
+        },
+        {
+          "tag": "reverb",
+          "source": "bracket_qualifier",
+          "raw": "slowed + reverb",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "349-international",
+    "input": {
+      "title": "Canción (remastered 2011)"
+    },
+    "category": "international",
+    "expected": {
+      "version_tags": [
+        "remaster"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remaster",
+          "source": "bracket_qualifier",
+          "raw": "remastered 2011",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "350-international",
+    "input": {
+      "title": "Musik (tiësto remix)"
+    },
+    "category": "international",
+    "expected": {
+      "version_tags": [
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remix",
+          "source": "bracket_qualifier",
+          "raw": "tiësto remix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "351-unknown",
+    "input": {
+      "title": "song (special version)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "bracket_qualifier",
+          "raw": "special version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "352-unknown",
+    "input": {
+      "title": "song [special version]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "bracket_qualifier",
+          "raw": "special version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "353-unknown",
+    "input": {
+      "title": "song - special version",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "dash_qualifier",
+          "raw": "special version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "354-unknown",
+    "input": {
+      "title": "song (alternate version)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "bracket_qualifier",
+          "raw": "alternate version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "355-unknown",
+    "input": {
+      "title": "song [alternate version]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "bracket_qualifier",
+          "raw": "alternate version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "356-unknown",
+    "input": {
+      "title": "song - alternate version",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "dash_qualifier",
+          "raw": "alternate version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "357-unknown",
+    "input": {
+      "title": "song (alternate mix)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "bracket_qualifier",
+          "raw": "alternate mix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "358-unknown",
+    "input": {
+      "title": "song [alternate mix]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "bracket_qualifier",
+          "raw": "alternate mix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "359-unknown",
+    "input": {
+      "title": "song - alternate mix",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "dash_qualifier",
+          "raw": "alternate mix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "360-unknown",
+    "input": {
+      "title": "song (version 2)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "bracket_qualifier",
+          "raw": "version 2",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "361-unknown",
+    "input": {
+      "title": "song [version 2]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "bracket_qualifier",
+          "raw": "version 2",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "362-unknown",
+    "input": {
+      "title": "song - version 2",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "dash_qualifier",
+          "raw": "version 2",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "363-unknown",
+    "input": {
+      "title": "song (new version)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "bracket_qualifier",
+          "raw": "new version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "364-unknown",
+    "input": {
+      "title": "song [new version]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "bracket_qualifier",
+          "raw": "new version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "365-unknown",
+    "input": {
+      "title": "song - new version",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "dash_qualifier",
+          "raw": "new version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "366-unknown",
+    "input": {
+      "title": "song (2024 version)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "bracket_qualifier",
+          "raw": "2024 version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "367-unknown",
+    "input": {
+      "title": "song [2024 version]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "bracket_qualifier",
+          "raw": "2024 version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "368-unknown",
+    "input": {
+      "title": "song - 2024 version",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "dash_qualifier",
+          "raw": "2024 version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "369-unknown",
+    "input": {
+      "title": "song (piano version)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "bracket_qualifier",
+          "raw": "piano version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "370-unknown",
+    "input": {
+      "title": "song [piano version]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "bracket_qualifier",
+          "raw": "piano version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "371-unknown",
+    "input": {
+      "title": "song - piano version",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "dash_qualifier",
+          "raw": "piano version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "372-unknown",
+    "input": {
+      "title": "song (extended mix)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "bracket_qualifier",
+          "raw": "extended mix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "373-unknown",
+    "input": {
+      "title": "song [extended mix]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "bracket_qualifier",
+          "raw": "extended mix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "374-unknown",
+    "input": {
+      "title": "song - extended mix",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "dash_qualifier",
+          "raw": "extended mix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "375-unknown",
+    "input": {
+      "title": "song (album mix)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "bracket_qualifier",
+          "raw": "album mix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "376-unknown",
+    "input": {
+      "title": "song [album mix]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "bracket_qualifier",
+          "raw": "album mix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "377-unknown",
+    "input": {
+      "title": "song - album mix",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "dash_qualifier",
+          "raw": "album mix",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "378-unknown",
+    "input": {
+      "title": "song (mix)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "low",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "bracket_qualifier",
+          "raw": "mix",
+          "confidence": "low"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "379-unknown",
+    "input": {
+      "title": "song [mix]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "low",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "bracket_qualifier",
+          "raw": "mix",
+          "confidence": "low"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "380-unknown",
+    "input": {
+      "title": "song - mix",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "unknown",
+    "expected": {
+      "version_tags": [
+        "unknown"
+      ],
+      "confidence": "low",
+      "evidence": [
+        {
+          "tag": "unknown",
+          "source": "dash_qualifier",
+          "raw": "mix",
+          "confidence": "low"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "381-conflict",
+    "input": {
+      "title": "song (slowed sped up)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "conflict",
+    "expected": {
+      "version_tags": [
+        "slowed",
+        "sped_up"
+      ],
+      "confidence": "low",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "bracket_qualifier",
+          "raw": "slowed sped up",
+          "confidence": "high"
+        },
+        {
+          "tag": "sped_up",
+          "source": "bracket_qualifier",
+          "raw": "slowed sped up",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": true
+    }
+  },
+  {
+    "id": "382-conflict",
+    "input": {
+      "title": "song [slowed sped up]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "conflict",
+    "expected": {
+      "version_tags": [
+        "slowed",
+        "sped_up"
+      ],
+      "confidence": "low",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "bracket_qualifier",
+          "raw": "slowed sped up",
+          "confidence": "high"
+        },
+        {
+          "tag": "sped_up",
+          "source": "bracket_qualifier",
+          "raw": "slowed sped up",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": true
+    }
+  },
+  {
+    "id": "383-conflict",
+    "input": {
+      "title": "song - slowed sped up",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "conflict",
+    "expected": {
+      "version_tags": [
+        "slowed",
+        "sped_up"
+      ],
+      "confidence": "low",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "dash_qualifier",
+          "raw": "slowed sped up",
+          "confidence": "high"
+        },
+        {
+          "tag": "sped_up",
+          "source": "dash_qualifier",
+          "raw": "slowed sped up",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": true
+    }
+  },
+  {
+    "id": "384-conflict",
+    "input": {
+      "title": "song (slowed + sped up)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "conflict",
+    "expected": {
+      "version_tags": [
+        "slowed",
+        "sped_up"
+      ],
+      "confidence": "low",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "bracket_qualifier",
+          "raw": "slowed + sped up",
+          "confidence": "high"
+        },
+        {
+          "tag": "sped_up",
+          "source": "bracket_qualifier",
+          "raw": "slowed + sped up",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": true
+    }
+  },
+  {
+    "id": "385-conflict",
+    "input": {
+      "title": "song [slowed + sped up]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "conflict",
+    "expected": {
+      "version_tags": [
+        "slowed",
+        "sped_up"
+      ],
+      "confidence": "low",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "bracket_qualifier",
+          "raw": "slowed + sped up",
+          "confidence": "high"
+        },
+        {
+          "tag": "sped_up",
+          "source": "bracket_qualifier",
+          "raw": "slowed + sped up",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": true
+    }
+  },
+  {
+    "id": "386-conflict",
+    "input": {
+      "title": "song - slowed + sped up",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "conflict",
+    "expected": {
+      "version_tags": [
+        "slowed",
+        "sped_up"
+      ],
+      "confidence": "low",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "dash_qualifier",
+          "raw": "slowed + sped up",
+          "confidence": "high"
+        },
+        {
+          "tag": "sped_up",
+          "source": "dash_qualifier",
+          "raw": "slowed + sped up",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": true
+    }
+  },
+  {
+    "id": "387-conflict",
+    "input": {
+      "title": "song (sped up / slowed)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "conflict",
+    "expected": {
+      "version_tags": [
+        "slowed",
+        "sped_up"
+      ],
+      "confidence": "low",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "bracket_qualifier",
+          "raw": "sped up / slowed",
+          "confidence": "high"
+        },
+        {
+          "tag": "sped_up",
+          "source": "bracket_qualifier",
+          "raw": "sped up / slowed",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": true
+    }
+  },
+  {
+    "id": "388-conflict",
+    "input": {
+      "title": "song [sped up / slowed]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "conflict",
+    "expected": {
+      "version_tags": [
+        "slowed",
+        "sped_up"
+      ],
+      "confidence": "low",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "bracket_qualifier",
+          "raw": "sped up / slowed",
+          "confidence": "high"
+        },
+        {
+          "tag": "sped_up",
+          "source": "bracket_qualifier",
+          "raw": "sped up / slowed",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": true
+    }
+  },
+  {
+    "id": "389-conflict",
+    "input": {
+      "title": "song - sped up / slowed",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "conflict",
+    "expected": {
+      "version_tags": [
+        "slowed",
+        "sped_up"
+      ],
+      "confidence": "low",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "dash_qualifier",
+          "raw": "sped up / slowed",
+          "confidence": "high"
+        },
+        {
+          "tag": "sped_up",
+          "source": "dash_qualifier",
+          "raw": "sped up / slowed",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": true
+    }
+  },
+  {
+    "id": "390-conflict",
+    "input": {
+      "title": "song (slowed & speed up version)",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "conflict",
+    "expected": {
+      "version_tags": [
+        "slowed",
+        "sped_up"
+      ],
+      "confidence": "low",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "bracket_qualifier",
+          "raw": "slowed & speed up version",
+          "confidence": "high"
+        },
+        {
+          "tag": "sped_up",
+          "source": "bracket_qualifier",
+          "raw": "slowed & speed up version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": true
+    }
+  },
+  {
+    "id": "391-conflict",
+    "input": {
+      "title": "song [slowed & speed up version]",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "conflict",
+    "expected": {
+      "version_tags": [
+        "slowed",
+        "sped_up"
+      ],
+      "confidence": "low",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "bracket_qualifier",
+          "raw": "slowed & speed up version",
+          "confidence": "high"
+        },
+        {
+          "tag": "sped_up",
+          "source": "bracket_qualifier",
+          "raw": "slowed & speed up version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": true
+    }
+  },
+  {
+    "id": "392-conflict",
+    "input": {
+      "title": "song - slowed & speed up version",
+      "artists": [
+        "artist"
+      ]
+    },
+    "category": "conflict",
+    "expected": {
+      "version_tags": [
+        "slowed",
+        "sped_up"
+      ],
+      "confidence": "low",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "dash_qualifier",
+          "raw": "slowed & speed up version",
+          "confidence": "high"
+        },
+        {
+          "tag": "sped_up",
+          "source": "dash_qualifier",
+          "raw": "slowed & speed up version",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": true
+    }
+  },
+  {
+    "id": "393-mixed_noise",
+    "input": {
+      "title": "song (live + official audio)"
+    },
+    "category": "mixed_noise",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live + official audio",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "394-mixed_noise",
+    "input": {
+      "title": "song (acoustic / hd)"
+    },
+    "category": "mixed_noise",
+    "expected": {
+      "version_tags": [
+        "acoustic"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "acoustic",
+          "source": "bracket_qualifier",
+          "raw": "acoustic / hd",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "395-mixed_noise",
+    "input": {
+      "title": "song (remix & official video)"
+    },
+    "category": "mixed_noise",
+    "expected": {
+      "version_tags": [
+        "remix"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remix",
+          "source": "bracket_qualifier",
+          "raw": "remix & official video",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "396-mixed_noise",
+    "input": {
+      "title": "song (slowed + reverb + lyrics)"
+    },
+    "category": "mixed_noise",
+    "expected": {
+      "version_tags": [
+        "slowed",
+        "reverb"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "slowed",
+          "source": "bracket_qualifier",
+          "raw": "slowed + reverb + lyrics",
+          "confidence": "high"
+        },
+        {
+          "tag": "reverb",
+          "source": "bracket_qualifier",
+          "raw": "slowed + reverb + lyrics",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "397-mixed_noise",
+    "input": {
+      "title": "song (radio edit, hq)"
+    },
+    "category": "mixed_noise",
+    "expected": {
+      "version_tags": [
+        "radio_edit"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "radio_edit",
+          "source": "bracket_qualifier",
+          "raw": "radio edit, hq",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "398-mixed_noise",
+    "input": {
+      "title": "song (live at remix club, official video)"
+    },
+    "category": "mixed_noise",
+    "expected": {
+      "version_tags": [
+        "live"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "live",
+          "source": "bracket_qualifier",
+          "raw": "live at remix club, official video",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "399-mixed_noise",
+    "input": {
+      "title": "song (remaster / 4k)"
+    },
+    "category": "mixed_noise",
+    "expected": {
+      "version_tags": [
+        "remaster"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "remaster",
+          "source": "bracket_qualifier",
+          "raw": "remaster / 4k",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  },
+  {
+    "id": "400-mixed_noise",
+    "input": {
+      "title": "song (instrumental + 8d audio)"
+    },
+    "category": "mixed_noise",
+    "expected": {
+      "version_tags": [
+        "instrumental"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "tag": "instrumental",
+          "source": "bracket_qualifier",
+          "raw": "instrumental + 8d audio",
+          "confidence": "high"
+        }
+      ],
+      "has_alternate_version_evidence": true,
+      "has_conflict": false
+    }
+  }
+]

@@ -1,0 +1,86 @@
+// List rows: the one state system every music list uses (tracks, album and
+// playlist detail, queue). A row can be in several states at once; each
+// state owns a visual channel, so combinations stay readable:
+//
+//   hovered  – neutral overlay, stacked on top of selected/marked fills
+//   selected – the cursor row: stronger neutral fill
+//   focused  – keyboard focus: neutral ring, only while the keyboard drives
+//              the cursor (a mouse click never draws it)
+//   marked   – multi-selection: accent tint + check in the index column
+//   current  – the playing track: level glyph + accent-text title, no fill,
+//              no bar; `paused` swaps the glyph for a pause sign
+//   next     – the occurrence after current: hollow ring at the left edge
+//   offline  – muted title; screens add a text label ("Offline")
+//
+// Playing + selected = fill from `selected`, glyph and title from `current`.
+import { Theme, Type, Space, Radius, Stroke, Size } from "theme.slint";
+import { Icons } from "icons.slint";
+import { CaptionText } from "text.slint";
+
+export component RowSurface inherits Rectangle {
+    in property <bool> hovered;
+    in property <bool> selected;
+    in property <bool> focused;
+    in property <bool> marked;
+    in property <bool> current;
+    in property <bool> paused;
+    in property <bool> next;
+    in property <bool> offline;
+    in property <bool> dragging;
+    // Shared text colours, so no screen re-derives the state palette.
+    out property <color> title-color: root.current ? Theme.accent-text
+        : root.offline ? Theme.text-muted : Theme.text;
+    out property <color> meta-color: root.current ? Theme.accent-text : Theme.text-secondary;
+    border-radius: Radius.sm;
+    background: root.marked ? Theme.row-marked
+        : root.selected || root.dragging ? Theme.row-selected : transparent;
+    border-width: root.focused ? Stroke.focus : 0px;
+    border-color: Theme.focus;
+    Rectangle {
+        visible: root.hovered;
+        border-radius: parent.border-radius;
+        background: Theme.row-hover;
+    }
+    @children
+    Rectangle {
+        visible: root.next && !root.current;
+        x: Stroke.focus + Space.xxs;
+        y: (parent.height - self.height) / 2;
+        width: 7px;
+        height: self.width;
+        border-radius: self.width / 2;
+        border-width: 1.5px;
+        border-color: Theme.next;
+    }
+}
+
+// Leading index cell: number (or `label`, e.g. an album track number
+// "1.02"); check when marked; level glyph when playing, pause glyph when the
+// current track is paused.
+export component RowIndex inherits Rectangle {
+    in property <int> number;
+    in property <string> label;
+    in property <bool> marked;
+    in property <bool> current;
+    in property <bool> paused;
+    width: 32px;
+    CaptionText {
+        text: root.label != "" ? root.label : root.number;
+        visible: !root.marked && !root.current;
+        width: parent.width;
+        height: parent.height;
+        font-size: Type.secondary;
+        vertical-alignment: center;
+        horizontal-alignment: center;
+    }
+    Image {
+        visible: root.marked || root.current;
+        source: root.marked ? Icons.check : root.paused ? Icons.pause : Icons.now-playing;
+        colorize: Theme.accent;
+        width: Size.icon-sm;
+        height: Size.icon-sm;
+        x: (parent.width - self.width) / 2;
+        y: (parent.height - self.height) / 2;
+        accessible-role: none;
+    }
+}

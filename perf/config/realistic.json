@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "seed": 1701,
+  "workers": 2,
+  "memory_bytes_per_worker": 134217728,
+  "description": "Two fixed CPU burners with 128 MiB touched memory each; identical configuration for all apps. Not an actual browser/IDE. Separate series from ISOLATED."
+}

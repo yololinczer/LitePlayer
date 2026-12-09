@@ -1,0 +1,13 @@
+{
+  "status": "NOT_CONFIGURED — Gate A cannot yet be requested",
+  "candidates": {
+    "audacious": {"class": "classic lightweight", "available_at_audit": false},
+    "strawberry": {"class": "native modern", "available_at_audit": false},
+    "tauon": {"class": "Python", "available_at_audit": false},
+    "deadbeef": {"class": "classic fallback", "available_at_audit": false}
+  },
+  "required_setup": ["version", "installation/build", "theme", "library path and manifest SHA256", "indexed count", "audio output and volume", "scan status", "online services", "visualizations", "lyrics", "covers", "plugins", "startup behavior", "session restore", "isolated profile path", "readiness adapter identity"],
+  "fair_states": ["INDEXED_IDLE", "INDEXED_PLAYBACK", "SEARCH_READY", "LIBRARY_VISIBLE", "WINDOW_HIDDEN_PLAYBACK"],
+  "gate_a": {"confirmed_by_user": false, "confirmation_timestamp": null, "checks": ["launches correctly", "index complete", "music audible", "no wizard", "no background scan", "same audio output", "state comparable with LitePlayer"]},
+  "measurements": "NOT COMPARABLE until reliable readiness and input/count verification exist"
+}

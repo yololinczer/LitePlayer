@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PERF0 run v1",
+  "type": "object",
+  "required": ["schema_version", "run_id", "timestamp", "app", "version", "scenario", "dataset", "cache_mode", "mode", "environment", "metrics", "validity", "invalid_reason", "provenance"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "run_id": {"type": "string", "minLength": 1},
+    "timestamp": {"type": "string", "format": "date-time"},
+    "app": {"type": "string"},
+    "version": {"type": "string"},
+    "scenario": {"type": "string"},
+    "dataset": {"type": "integer", "minimum": 0},
+    "cache_mode": {"enum": ["COLD_OS", "WARM_OS", "WARM_APP", "N/A"]},
+    "mode": {"enum": ["ISOLATED", "REALISTIC_WORKLOAD", "UNCONTROLLED"]},
+    "environment": {"type": "object"},
+    "provenance": {"type": "object"},
+    "metrics": {"type": "object"},
+    "validity": {"enum": ["VALID", "INVALID", "WARMUP"]},
+    "invalid_reason": {"type": ["string", "null"]}
+  },
+  "allOf": [
+    {"if": {"properties": {"validity": {"const": "INVALID"}}}, "then": {"properties": {"invalid_reason": {"type": "string", "minLength": 1}}}},
+    {"if": {"properties": {"validity": {"const": "VALID"}}}, "then": {"properties": {"invalid_reason": {"type": "null"}}}}
+  ]
+}

@@ -1,0 +1,155 @@
+// Buttons. Every clickable control shares one state model (rest, hover,
+// pressed, focus, checked, disabled); variants only change the treatment.
+//
+//   primary   – the one main action in a context (accent fill)
+//   secondary – ordinary actions (raised surface + hairline border)
+//   ghost     – low-emphasis actions, toolbars, transport (no fill at rest)
+//
+// `checked` marks the active option of a toggle or segmented choice.
+import { Theme, Type, Space, Radius, Stroke, Size } from "theme.slint";
+
+export enum ButtonKind { primary, secondary, ghost }
+
+component ButtonBase inherits Rectangle {
+    in property <bool> enabled: true;
+    in property <ButtonKind> kind: ButtonKind.secondary;
+    in property <bool> checked;
+    out property <bool> hovered: touch.has-hover && root.enabled;
+    out property <bool> pressed: touch.pressed && root.enabled;
+    out property <bool> has-focus: keys.has-focus;
+    // Focus that came from a mouse click. The button still takes focus (so a
+    // click leaves the search field), but it is not a keyboard target:
+    // Space and Enter go on to the window (Space = play/pause) instead of
+    // clicking it again, and no focus ring is drawn. Tab or a programmatic
+    // `focus-button()` makes it a keyboard target again.
+    property <bool> pointer-focus;
+    property <bool> keyboard-focus: keys.has-focus && !root.pointer-focus;
+    out property <color> foreground: !root.enabled ? Theme.text-disabled
+        : root.kind == ButtonKind.primary ? Theme.on-accent
+        : root.checked ? Theme.accent-text : Theme.text;
+    callback clicked();
+    public function focus-button() { root.pointer-focus = false; keys.focus(); }
+
+    min-height: Size.control;
+    border-radius: Radius.md;
+    background: root.kind == ButtonKind.primary
+        ? (!root.enabled ? Theme.surface-hover : (root.pressed || root.hovered ? Theme.accent-hover : Theme.accent))
+        : root.checked ? Theme.accent-muted
+        : root.pressed ? Theme.surface-pressed
+        : root.hovered ? Theme.surface-hover
+        : root.kind == ButtonKind.secondary ? Theme.surface-raised : transparent;
+    border-width: root.keyboard-focus ? Stroke.focus
+        : (root.kind == ButtonKind.secondary && !root.checked ? Stroke.hairline : 0px);
+    border-color: root.keyboard-focus ? Theme.focus : Theme.border;
+    accessible-role: button;
+    accessible-enabled: root.enabled;
+    accessible-checked: root.checked;
+    forward-focus: keys;
+
+    keys := FocusScope {
+        enabled: root.enabled;
+        key-pressed(event) => {
+            if root.pointer-focus { return reject; }
+            if event.text == Key.Return || event.text == " " { root.clicked(); return accept; }
+            return reject;
+        }
+        focus-gained(reason) => { if reason == FocusReason.tab-navigation { root.pointer-focus = false; } }
+        focus-lost(reason) => { root.pointer-focus = false; }
+    }
+    @children
+    touch := TouchArea {
+        enabled: root.enabled;
+        clicked => { root.pointer-focus = true; keys.focus(); root.clicked(); }
+    }
+}
+
+// Text button with an optional leading icon.
+export component Button inherits ButtonBase {
+    in property <string> text;
+    in property <image> icon;
+    in property <bool> left;   // left-align the label (list-like choices)
+    min-width: 36px;
+    accessible-label: root.text;
+
+    HorizontalLayout {
+        padding-left: Space.md;
+        padding-right: Space.md;
+        spacing: Space.sm - 2px;
+        alignment: root.left ? LayoutAlignment.start : LayoutAlignment.center;
+        if root.icon.width > 0: Image {
+            source: root.icon;
+            colorize: root.foreground;
+            width: Size.icon;
+            image-fit: contain;
+            accessible-role: none;
+        }
+        Text {
+            text: root.text;
+            color: root.foreground;
+            font-size: Type.control;
+            font-weight: root.kind == ButtonKind.primary || root.checked ? Type.semibold : Type.medium;
+            vertical-alignment: center;
+            horizontal-alignment: root.left ? TextHorizontalAlignment.left : TextHorizontalAlignment.center;
+            overflow: elide;
+            horizontal-stretch: root.left ? 1 : 0;
+        }
+    }
+}
+
+// Square icon-only button; `label` is its accessible name.
+export component IconButton inherits ButtonBase {
+    in property <image> icon;
+    in property <string> label;
+    in property <length> icon-size: Size.icon;
+    kind: ButtonKind.ghost;
+    width: Size.control;
+    height: Size.control;
+    accessible-label: root.label;
+
+    Image {
+        source: root.icon;
+        colorize: root.kind == ButtonKind.primary || root.checked || !root.enabled ? root.foreground
+            : (root.hovered ? Theme.text : Theme.text-secondary);
+        width: root.icon-size;
+        height: root.icon-size;
+        x: (parent.width - self.width) / 2;
+        y: (parent.height - self.height) / 2;
+        image-fit: contain;
+        accessible-role: none;
+    }
+}
+
+// Sidebar destination. Active: accent-tinted fill, accent icon, strong label.
+export component NavItem inherits ButtonBase {
+    in property <string> text;
+    in property <image> icon;
+    in property <bool> active;
+    in property <bool> compact;
+    kind: ButtonKind.ghost;
+    checked: root.active;
+    height: Size.nav-item;
+    accessible-label: root.text;
+
+    HorizontalLayout {
+        padding-left: root.compact ? 0px : Space.md;
+        padding-right: root.compact ? 0px : Space.sm;
+        spacing: Space.md;
+        alignment: root.compact ? LayoutAlignment.center : LayoutAlignment.start;
+        Image {
+            source: root.icon;
+            colorize: root.active ? Theme.accent : (root.hovered ? Theme.text : Theme.text-secondary);
+            width: Size.icon;
+            image-fit: contain;
+            accessible-role: none;
+        }
+        if !root.compact: Text {
+            text: root.text;
+            color: root.active || root.hovered ? Theme.text : Theme.text-secondary;
+            font-size: Type.control;
+            font-weight: root.active ? Type.semibold : Type.medium;
+            vertical-alignment: center;
+            overflow: elide;
+            horizontal-stretch: 1;
+        }
+    }
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "dataset_sizes": [1000, 5000, 20000, 50000],
+  "startup": {"runs": 20, "cache_mode": "WARM_OS"},
+  "search": {"queries": 550, "paths": ["backend", "global_ui", "library_filter"]},
+  "scan": {"runs": 5, "path": "production-scanner-reimport"},
+  "rescan": {"runs": 10, "changed_files": [0, 1, 100, 1000]},
+  "delete": {"runs": 10, "files": 100},
+  "rename": {"runs": 10, "files": 100},
+  "navigation": {"operations": 200},
+  "queue": {"operations": 504, "sizes": [100, 1000, 10000]},
+  "scroll": {"duration_s": 10, "logical_pixels_per_tick": 120, "tick_ms": 16.6666667, "sizes": [1000, 20000, 50000]},
+  "idle_visible": {"windows": 10, "window_s": 5},
+  "idle_hidden": {"windows": 10, "window_s": 5},
+  "playback_visible": {"windows": 10, "window_s": 5},
+  "playback_hidden": {"windows": 10, "window_s": 5},
+  "hidden_soak": {"duration_s": 1800},
+  "playback_soak": {"duration_s": 3600},
+  "power": {"duration_s": 3600, "optional": true}
+}
