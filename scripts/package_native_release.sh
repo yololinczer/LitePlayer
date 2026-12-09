@@ -10,6 +10,24 @@ if [[ $target_dir != /* ]]; then
     target_dir="$PWD/$target_dir"
 fi
 
+# Keep the builder's paths out of the published binary: panic and tracing
+# metadata embed source paths of the crate registry, the checkout and the
+# build directory. CARGO_ENCODED_RUSTFLAGS (0x1f-separated) keeps paths with
+# spaces intact and extends flags already set in RUSTFLAGS. When several
+# prefixes match, rustc applies the last one, so the target directory (often
+# inside the checkout) comes after the checkout.
+cargo_home=${CARGO_HOME:-"$HOME/.cargo"}
+separator=$'\x1f'
+rust_flags=${CARGO_ENCODED_RUSTFLAGS:-}
+if [[ -z $rust_flags && -n ${RUSTFLAGS:-} ]]; then
+    read -r -a rust_words <<<"$RUSTFLAGS"
+    rust_flags=$(IFS=$separator; printf '%s' "${rust_words[*]}")
+fi
+for mapping in "$cargo_home=/cargo" "$root=/build" "$target_dir=/target"; do
+    rust_flags+="${rust_flags:+$separator}--remap-path-prefix=$mapping"
+done
+export CARGO_ENCODED_RUSTFLAGS=$rust_flags
+
 # ffmpeg-sys-next 9.0.1's CUDA stubs lack types required by FFmpeg 9.1.
 # LitePlayer only needs the audio bindings, so skip the CUDA-specific header.
 BINDGEN_EXTRA_CLANG_ARGS="${BINDGEN_EXTRA_CLANG_ARGS:+$BINDGEN_EXTRA_CLANG_ARGS }-DAVUTIL_HWCONTEXT_CUDA_H" \
