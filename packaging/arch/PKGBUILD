@@ -40,7 +40,7 @@ optdepends=(
 options=('!lto')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
 # Fill in with `updpkgsums` once the v0.6.0 tag is published.
-sha256sums=('SKIP')
+sha256sums=('7124684db2e0a09ba1bc43d9cf1f430b715c590a06e983b1fc752d8ac29c016d')
 
 _srcdir() {
   printf '%s\n' "$srcdir/LitePlayer-$pkgver"
